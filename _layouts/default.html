@@ -52,6 +52,10 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
     <script>
       anchors.add('.markdown-body h1, .markdown-body h2, .markdown-body h3, .markdown-body h4');
+      // kramdown keeps the GFM table escape \| inside code spans, so copied install commands would break.
+      document.querySelectorAll('.markdown-body td code').forEach(function (c) {
+        if (c.textContent.indexOf('\\|') > -1) c.textContent = c.textContent.replace(/\\\|/g, '|');
+      });
       fetch('https://api.github.com/repos/caglarsu/ai-coders-library')
         .then(function (r) { return r.ok ? r.json() : null; })
         .then(function (d) {
