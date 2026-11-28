@@ -2,7 +2,7 @@
 
 ### REA
 Link: https://github.com/morluto/rea
-Stars: ★ 481.7k
+Stars: ★ 481.9k
 What it does: Reverse engineering with agents, from app behaviour down to native binaries.
 Use it when: You need to understand a binary, app bundle or web app you do not have the source for.
 Works with: Claude Code, Codex and other agents; MCP
@@ -10,7 +10,7 @@ Install: `npx rea-agents setup`
 
 ### n8n
 Link: https://github.com/n8n-io/n8n
-Stars: ★ 212.3k
+Stars: ★ 212.4k
 What it does: Workflow automation with native AI steps and 400+ integrations. Fair-code licence: free to self-host for your own use.
 Use it when: You want to wire AI into business workflows visually.
 Works with: Self-host or cloud
@@ -18,7 +18,7 @@ Install: `docker run -it --rm -p 5678:5678 docker.n8n.io/n8nio/n8n`
 
 ### Firecrawl
 Link: https://github.com/firecrawl/firecrawl
-Stars: ★ 212k
+Stars: ★ 212.1k
 What it does: Search, scrape and crawl the web into clean data for agents. AGPL; self-hosting is free, the hosted API is paid.
 Use it when: Your agent needs reliable web pages, search results or site crawls as input.
 Works with: Any agent; CLI, API, MCP
@@ -66,7 +66,7 @@ Install: `brew install --cask cc-switch`
 
 ### Orca
 Link: https://github.com/stablyai/orca
-Stars: ★ 143.2k
+Stars: ★ 143.4k
 What it does: Runs a fleet of agents on your own subscriptions, on desktop, mobile or a remote runtime.
 Use it when: You want many agents working in parallel without paying for API usage.
 Works with: Claude Code, Codex, Grok and others
@@ -98,7 +98,7 @@ Install: `npx claude-mem install`
 
 ### Agent-Reach
 Link: https://github.com/Panniantong/Agent-Reach
-Stars: ★ 115.5k
+Stars: ★ 115.6k
 What it does: One CLI for your agent to read and search X, Reddit, YouTube, GitHub and more without API fees.
 Use it when: Your agent needs social and video sites as sources.
 Works with: Claude Code and other agents
@@ -162,7 +162,7 @@ Install: `pip install -U crawl4ai`
 
 ### T3 Code
 Link: https://github.com/pingdotgg/t3code
-Stars: ★ 82.6k
+Stars: ★ 82.7k
 What it does: Control Claude Code, Codex and other agents from any computer or phone.
 Use it when: You want to check on or steer your agents when you are away from your desk.
 Works with: Claude Code, Codex
@@ -178,7 +178,7 @@ Install: See its README
 
 ### Headroom
 Link: https://github.com/headroomlabs-ai/headroom
-Stars: ★ 81k
+Stars: ★ 81.1k
 What it does: Compresses tool output, logs, files and RAG chunks before they reach the model.
 Use it when: You want fewer tokens per agent turn without losing accuracy.
 Works with: Python; coding agents
@@ -216,14 +216,6 @@ Use it when: Your agent spends many turns searching a large codebase.
 Works with: Claude Code, Codex, Gemini, Cursor, OpenCode and others
 Install: `npm i -g @colbymchenry/codegraph`
 
-### oh-my-openagent
-Link: https://github.com/code-yeongyu/oh-my-openagent
-Stars: ★ 71.2k
-What it does: Multi-model agent tool (OmO) with a memory system: one prompt fans work out across models and agents. Sustainable Use licence (fair-code); telemetry can be switched on.
-Use it when: You want multi-agent, multi-model runs from one command.
-Works with: Claude, OpenAI and other providers; macOS, Linux, Windows
-Install: `curl -fsSL https://get.omo.dev/install.sh | bash`, then `omo`; or `npm i -g omo-ai`
-
 ### Docling
 Link: https://github.com/docling-project/docling
 Stars: ★ 71.2k
@@ -231,6 +223,14 @@ What it does: Parses documents, including layout and tables, into AI-ready forma
 Use it when: You need accurate structure from complex PDFs, not just text.
 Works with: Python; MCP
 Install: `pip install docling`
+
+### oh-my-openagent
+Link: https://github.com/code-yeongyu/oh-my-openagent
+Stars: ★ 71.2k
+What it does: Multi-model agent tool (OmO) with a memory system: one prompt fans work out across models and agents. Sustainable Use licence (fair-code); telemetry can be switched on.
+Use it when: You want multi-agent, multi-model runs from one command.
+Works with: Claude, OpenAI and other providers; macOS, Linux, Windows
+Install: `curl -fsSL https://get.omo.dev/install.sh | bash`, then `omo`; or `npm i -g omo-ai`
 
 ### Mem0
 Link: https://github.com/mem0ai/mem0
@@ -258,7 +258,7 @@ Install: `uv tool install 'litellm[proxy]'`
 
 ### Hindsight
 Link: https://github.com/vectorize-io/hindsight
-Stars: ★ 63.9k
+Stars: ★ 64k
 What it does: Memory for agents that learns over time instead of only recalling past chats, with an API, a UI and an MCP server.
 Use it when: Your agent should remember users and lessons across sessions.
 Works with: 25+ LLM providers including Ollama; Python, TypeScript, MCP, coding agents
@@ -439,6 +439,14 @@ What it does: Workspace for running and reviewing OpenCode agent work on desktop
 Use it when: You use OpenCode, including with local models, and want a GUI, side-by-side model runs, or to check on sessions from your phone.
 Works with: OpenCode (bundled); macOS, Windows, Linux, VS Code, iOS beta, Android
 Install: Desktop app from its releases, or `curl -fsSL https://raw.githubusercontent.com/openchamber/openchamber/main/scripts/install.sh | bash`, then `openchamber --ui-password <password>` (Node 24.14+)
+
+### Phone Harness
+Link: https://github.com/phone-harness/phone-harness
+Stars: ★ 6.3k
+What it does: Lets your coding agent see and use your real phone: tap, type, scroll and read the screen, with nothing installed on the phone. The company also sells hosted cloud phones.
+Use it when: You build a mobile app and want your agent to test it on a real device, or to run phone tasks for you. It can tap anything, purchases included, so use a test phone or watch it.
+Works with: Claude Code, Codex and other agents; iPhone through macOS iPhone Mirroring, Android over adb
+Install: `uv tool install --python 3.12 phone-harness`, then `phone-harness doctor`
 
 ### SwarmChat
 Link: https://github.com/Pranjal2041/swarmchat
