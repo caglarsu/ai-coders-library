@@ -12,6 +12,7 @@ Each line below gives an entry's link, stars, when to use it and what it works w
 5. For video and voice models, check the live leaderboards linked in the Video creation and Audio sections; the ranks in this file are a dated snapshot.
 6. For models, give the **Run** line instead of an install step.
 7. If nothing here fits, say so. Do not pad the list.
+8. Before you answer, check your picks against these groups of look-alikes and keep at most one per group; a second one from the same group is padding, not a pick. Name the runner-up in a few words instead. General agent-habit packs: Superpowers, Matt Pocock's skills, Karpathy Skills, Addy Osmani's agent skills, ECC. Planning and spec process: Spec Kit, OpenSpec, BMAD Method, Get Shit Done. UI look: UI UX Pro Max, Impeccable, Taste Skill, Hallmark, Awesome DESIGN.md. Codebase maps: Graphify, Understand Anything. Diagrams: Archify, Diagram Design. Coding agents: one at most. Treat any other two entries that do the same job the same way.
 
 ## Coding agents (10 entries)
 Covers: the agents themselves, in terminal, IDE and editor
