@@ -483,3 +483,11 @@ Size: 27B dense; 18 GB
 Licence: Apache-2.0
 Use it when: You want a dense model with image input for coding and reasoning, and have a 24 GB GPU or a Mac with 32 GB.
 Run: `ollama run qwen3.8:27b`
+
+### Qwen3.8-Flash-Next
+Link: https://huggingface.co/Qwen/Qwen3.8-Flash-Next
+Maker: Qwen (Alibaba)
+Size: 125B total, 6B active (MoE), plus 51B n-gram embeddings; 120 GB
+Licence: Qwen Community License 1.0: free to use, but a separate licence is needed to sell it as a hosted model API or inside an AI coding or office assistant product
+Use it when: You want the largest open Qwen model with a 262K context (up to 1M), and have a Mac with 128 GB or a multi-GPU machine; only 6B active parameters keep it fast for its size.
+Run: `ollama run qwen3.8-flash-next:125b-a6b-q4_K_M`

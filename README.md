@@ -190,6 +190,7 @@ Open-weights chat models to run with Ollama, llama.cpp or Open WebUI. Sizes are 
 | [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) | OpenAI | 21B total, 3.6B active (MoE); 14 GB | Apache-2.0 | You want a fast reasoning model with tool use on a 16 GB GPU or a Mac with 16 GB or more. | `ollama run gpt-oss:20b` |
 | [Gemma 4 26B-A4B](https://huggingface.co/google/gemma-4-26B-A4B) | Google | 26B total, 4B active (MoE); 16 GB as the official QAT build | Apache-2.0 | You want text and image input with fast replies for its size; the QAT build keeps quality at 4-bit. A 16 GB card is tight, 24 GB is comfortable. | `ollama run gemma4:26b-a4b-it-qat` |
 | [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | Qwen (Alibaba) | 27B dense; 18 GB | Apache-2.0 | You want a dense model with image input for coding and reasoning, and have a 24 GB GPU or a Mac with 32 GB. | `ollama run qwen3.8:27b` |
+| [Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | Qwen (Alibaba) | 125B total, 6B active (MoE), plus 51B n-gram embeddings; 120 GB | Qwen Community License 1.0: free to use, but a separate licence is needed to sell it as a hosted model API or inside an AI coding or office assistant product | You want the largest open Qwen model with a 262K context (up to 1M), and have a Mac with 128 GB or a multi-GPU machine; only 6B active parameters keep it fast for its size. | `ollama run qwen3.8-flash-next:125b-a6b-q4_K_M` |
 
 ## Video creation
 
