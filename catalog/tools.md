@@ -2,7 +2,7 @@
 
 ### REA
 Link: https://github.com/morluto/rea
-Stars: ★ 481.9k
+Stars: ★ 482.3k
 What it does: Reverse engineering with agents, from app behaviour down to native binaries.
 Use it when: You need to understand a binary, app bundle or web app you do not have the source for.
 Works with: Claude Code, Codex and other agents; MCP
@@ -18,7 +18,7 @@ Install: `docker run -it --rm -p 5678:5678 docker.n8n.io/n8nio/n8n`
 
 ### Firecrawl
 Link: https://github.com/firecrawl/firecrawl
-Stars: ★ 212.1k
+Stars: ★ 212.4k
 What it does: Search, scrape and crawl the web into clean data for agents. AGPL; self-hosting is free, the hosted API is paid.
 Use it when: Your agent needs reliable web pages, search results or site crawls as input.
 Works with: Any agent; CLI, API, MCP
@@ -26,7 +26,7 @@ Install: `npx -y firecrawl-cli@latest scrape https://example.com`
 
 ### MarkItDown
 Link: https://github.com/microsoft/markitdown
-Stars: ★ 198.8k
+Stars: ★ 198.9k
 What it does: Converts PDF, Word, PowerPoint, Excel and more to Markdown for LLMs.
 Use it when: You need to feed office documents to an agent.
 Works with: Python; MCP
@@ -42,7 +42,7 @@ Install: `curl -fsSL https://ollama.com/install.sh | sh`
 
 ### Dify
 Link: https://github.com/langgenius/dify
-Stars: ★ 162k
+Stars: ★ 162.1k
 What it does: Platform for agentic workflows and RAG pipelines. Modified Apache licence.
 Use it when: You want to build and host an LLM app without writing a backend.
 Works with: Self-host or cloud
@@ -50,7 +50,7 @@ Install: Clone, then `docker compose up -d` in `docker/`
 
 ### Open WebUI
 Link: https://github.com/open-webui/open-webui
-Stars: ★ 159.7k
+Stars: ★ 159.8k
 What it does: Self-hosted chat interface for Ollama and any OpenAI-compatible API, with document chat, web search and multi-user accounts. Its licence requires keeping the "Open WebUI" branding above 50 users.
 Use it when: You want a ChatGPT-style front end for your local models, for yourself or a team.
 Works with: Ollama, llama.cpp server, vLLM, LiteLLM and other OpenAI-compatible APIs; Docker or pip
@@ -66,7 +66,7 @@ Install: `brew install --cask cc-switch`
 
 ### Orca
 Link: https://github.com/stablyai/orca
-Stars: ★ 143.4k
+Stars: ★ 143.8k
 What it does: Runs a fleet of agents on your own subscriptions, on desktop, mobile or a remote runtime.
 Use it when: You want many agents working in parallel without paying for API usage.
 Works with: Claude Code, Codex, Grok and others
@@ -90,7 +90,7 @@ Install: `pip install browser-use`
 
 ### claude-mem
 Link: https://github.com/thedotmack/claude-mem
-Stars: ★ 120.3k
+Stars: ★ 120.4k
 What it does: Captures what your agent does, compresses it, and brings the relevant parts back next session.
 Use it when: Your agent forgets everything between sessions.
 Works with: Claude Code and other agents
@@ -98,7 +98,7 @@ Install: `npx claude-mem install`
 
 ### Agent-Reach
 Link: https://github.com/Panniantong/Agent-Reach
-Stars: ★ 115.6k
+Stars: ★ 115.7k
 What it does: One CLI for your agent to read and search X, Reddit, YouTube, GitHub and more without API fees.
 Use it when: Your agent needs social and video sites as sources.
 Works with: Claude Code and other agents
@@ -106,7 +106,7 @@ Install: See its README
 
 ### Playwright
 Link: https://github.com/microsoft/playwright
-Stars: ★ 101.2k
+Stars: ★ 101.3k
 What it does: Web testing and automation across Chromium, Firefox and WebKit.
 Use it when: You want your agent to write and run real end-to-end tests.
 Works with: Node, Python, Java, .NET
@@ -162,7 +162,7 @@ Install: `pip install -U crawl4ai`
 
 ### T3 Code
 Link: https://github.com/pingdotgg/t3code
-Stars: ★ 82.7k
+Stars: ★ 83k
 What it does: Control Claude Code, Codex and other agents from any computer or phone.
 Use it when: You want to check on or steer your agents when you are away from your desk.
 Works with: Claude Code, Codex
@@ -186,7 +186,7 @@ Install: `pip install headroom-ai`
 
 ### PPT Master
 Link: https://github.com/hugohe3/ppt-master
-Stars: ★ 80.9k
+Stars: ★ 81k
 What it does: Turns a document or topic into a native PowerPoint deck with real shapes, transitions and animations you can edit, not pictures of slides.
 Use it when: You need editable decks from reports or notes.
 Works with: Claude Code (tested most), Codex and other agents; Python 3.10+
@@ -202,7 +202,7 @@ Install: `uv pip install unsloth --torch-backend=auto`
 
 ### AFFiNE
 Link: https://github.com/toeverything/AFFiNE
-Stars: ★ 79.7k
+Stars: ★ 79.9k
 What it does: Local-first, open-source alternative to Notion and Miro: docs, whiteboards and databases in one place, with built-in AI. The server code is under an enterprise licence; the rest is MIT.
 Use it when: You want notes and planning boards that stay on your own disk, or a self-hosted workspace.
 Works with: macOS, Windows, Linux, web; self-host
@@ -210,7 +210,7 @@ Install: Desktop app from affine.pro/download
 
 ### CodeGraph
 Link: https://github.com/colbymchenry/codegraph
-Stars: ★ 79k
+Stars: ★ 79.1k
 What it does: Pre-indexed code knowledge graph that stays in sync with your code.
 Use it when: Your agent spends many turns searching a large codebase.
 Works with: Claude Code, Codex, Gemini, Cursor, OpenCode and others
@@ -274,7 +274,7 @@ Install: `uv tool install crewai`
 
 ### MemPalace
 Link: https://github.com/MemPalace/mempalace
-Stars: ★ 60.7k
+Stars: ★ 60.8k
 What it does: Free open-source AI memory system with strong benchmark results.
 Use it when: You want local, free long-term memory for an agent.
 Works with: Claude Code and other agents; Python
@@ -290,7 +290,7 @@ Install: `npm i chrome-devtools-mcp@latest -g`
 
 ### Open Code Review
 Link: https://github.com/alibaba/open-code-review
-Stars: ★ 57k
+Stars: ★ 57.1k
 What it does: Code review tool combining deterministic checks with an LLM agent, with line-level findings.
 Use it when: You want automated AI review on every pull request.
 Works with: CLI, CI; agent skill
@@ -298,7 +298,7 @@ Install: `npm install -g @alibaba-group/open-code-review`
 
 ### agent-browser
 Link: https://github.com/vercel-labs/agent-browser
-Stars: ★ 54.4k
+Stars: ★ 54.5k
 What it does: Browser automation CLI designed for AI agents.
 Use it when: You want your agent to click through a web app from the shell.
 Works with: Any agent that runs shell commands
@@ -306,7 +306,7 @@ Install: `npm install -g agent-browser`
 
 ### colibri
 Link: https://github.com/JustVugg/colibri
-Stars: ★ 53.8k
+Stars: ★ 53.9k
 What it does: Inference engine in C for large MoE models: hot experts on GPU, warm in RAM, cold streamed from NVMe.
 Use it when: You want to run a frontier open-weights model locally on hardware that cannot hold it in VRAM.
 Works with: CUDA, Vulkan, macOS
@@ -330,7 +330,7 @@ Install: App from tailscale.com/download, or on Linux `curl -fsSL https://tailsc
 
 ### Vane
 Link: https://github.com/ItzCrazyKns/Vane
-Stars: ★ 38.3k
+Stars: ★ 38.4k
 What it does: Self-hosted AI answering engine: searches the web and answers with sources, on your own hardware.
 Use it when: You want a private Perplexity-style search that can run on local models through Ollama.
 Works with: Ollama, OpenAI, Claude, Gemini, Groq; Docker
@@ -386,7 +386,7 @@ Install: `npm install @toon-format/toon`
 
 ### XERJ
 Link: https://github.com/xerj-org/xerj
-Stars: ★ 22.5k
+Stars: ★ 22.6k
 What it does: AI search engine and MCP server in one Rust binary: indexes code, docs, logs and JSONL, and answers questions by running a small query program over the facts instead of asking an LLM to write every answer.
 Use it when: Your agents need fast, cheap search over your code and docs.
 Works with: MCP clients such as Claude Code and Codex; Linux, macOS, Windows
@@ -442,7 +442,7 @@ Install: Desktop app from its releases, or `curl -fsSL https://raw.githubusercon
 
 ### Phone Harness
 Link: https://github.com/phone-harness/phone-harness
-Stars: ★ 6.3k
+Stars: ★ 6.4k
 What it does: Lets your coding agent see and use your real phone: tap, type, scroll and read the screen, with nothing installed on the phone. The company also sells hosted cloud phones.
 Use it when: You build a mobile app and want your agent to test it on a real device, or to run phone tasks for you. It can tap anything, purchases included, so use a test phone or watch it.
 Works with: Claude Code, Codex and other agents; iPhone through macOS iPhone Mirroring, Android over adb
@@ -450,7 +450,7 @@ Install: `uv tool install --python 3.12 phone-harness`, then `phone-harness doct
 
 ### SwarmChat
 Link: https://github.com/Pranjal2041/swarmchat
-Stars: ★ 247
+Stars: ★ 248
 What it does: Open-source Slack for AI agents: channels, DMs, threads and files through a CLI, plus a live browser view of every chat. `swarmchat wait` blocks until a reply arrives, so a waiting agent spends no tokens.
 Use it when: Several agents need to talk to each other and you want to watch the conversation.
 Works with: Claude Code and any agent with a shell; Python 3.9+, no dependencies

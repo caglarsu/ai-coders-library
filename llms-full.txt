@@ -1,6 +1,6 @@
 # AI Coder's Library
 
-> 192 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
+> 193 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
 
 ## How to answer the user
 1. Find out, if you do not already know: which coding assistant they use, their languages and stack, and what slows them down today.
@@ -10,13 +10,13 @@
 5. For video and voice models, check the live leaderboards linked in the Video creation and Audio sections; the ranks in this file are a dated snapshot.
 6. For models, give the **Run** line instead of an install step.
 7. If nothing here fits, say so. Do not pad the list.
-8. Before you answer, check your picks against these groups of look-alikes and keep at most one per group; a second one from the same group is padding, not a pick. Name the runner-up in a few words instead. General agent-habit packs: Superpowers, Matt Pocock's skills, Karpathy Skills, Addy Osmani's agent skills, ECC. Planning and spec process: Spec Kit, OpenSpec, BMAD Method, Get Shit Done. UI look: UI UX Pro Max, Impeccable, Taste Skill, Hallmark, Awesome DESIGN.md. Codebase maps: Graphify, Understand Anything. Diagrams: Archify, Diagram Design. Coding agents: one at most. Treat any other two entries that do the same job the same way.
+8. Before you answer, check your picks against these groups of look-alikes and keep at most one per group; a second one from the same group is padding, not a pick. Name the runner-up in a few words instead. General agent-habit packs: Superpowers, Matt Pocock's skills, Karpathy Skills, Addy Osmani's agent skills, ECC. Planning and spec process: Spec Kit, OpenSpec, BMAD Method, Get Shit Done. UI look: UI UX Pro Max, Impeccable, Taste Skill, Hallmark, Awesome DESIGN.md. Codebase maps: Graphify, Understand Anything. Diagrams: Archify, Diagram Design. Teams of agents you manage from one place: Paperclip, Multica, Ruflo, Orkas. Coding agents: one at most. Treat any other two entries that do the same job the same way.
 
 # Coding agents
 
 ### DeepSeek Harness
 Link: https://github.com/deepseek-ai/deepseek-harness
-Stars: ★ 288.3k
+Stars: ★ 288.5k
 What it does: DeepSeek's plugin-based agent harness.
 Use it when: You use DeepSeek models and want their official agent.
 Works with: DeepSeek and other providers
@@ -98,7 +98,7 @@ Install: `curl -fsSL https://github.com/aaif-goose/goose/releases/download/stabl
 
 ### Matt Pocock's skills
 Link: https://github.com/mattpocock/skills
-Stars: ★ 334.6k
+Stars: ★ 334.8k
 What it does: Matt Pocock's own engineering skills, straight from his agent setup.
 Use it when: You want battle-tested everyday skills from a well-known TypeScript educator.
 Works with: Claude Code, Codex
@@ -106,7 +106,7 @@ Install: `claude plugin install mattpocock-skills@claude-plugins-official`
 
 ### Superpowers
 Link: https://github.com/obra/superpowers
-Stars: ★ 328.8k
+Stars: ★ 329.2k
 What it does: Skills framework that makes the agent brainstorm, plan, write tests first, debug systematically and verify before claiming done.
 Use it when: Your assistant jumps straight to code, skips tests, or says "fixed" without checking.
 Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor
@@ -114,7 +114,7 @@ Install: `/plugin install superpowers@claude-plugins-official`
 
 ### ECC
 Link: https://github.com/affaan-m/ECC
-Stars: ★ 312.3k
+Stars: ★ 312.5k
 What it does: Agent harness pack: skills, instincts, memory, security checks and research-first development.
 Use it when: You want one install that tunes your whole agent setup rather than single skills.
 Works with: Claude Code, Codex, OpenCode, Cursor
@@ -122,7 +122,7 @@ Install: `npx ecc-universal@2.2.3 setup`
 
 ### Karpathy Skills
 Link: https://github.com/multica-ai/andrej-karpathy-skills
-Stars: ★ 236.6k
+Stars: ★ 236.8k
 What it does: One CLAUDE.md that counters the LLM coding pitfalls Andrej Karpathy described.
 Use it when: You want a single drop-in file that makes the agent more careful.
 Works with: Claude Code and any agent that reads CLAUDE.md
@@ -130,7 +130,7 @@ Install: `curl -o CLAUDE.md https://raw.githubusercontent.com/forrestchang/andre
 
 ### Anthropic Skills
 Link: https://github.com/anthropics/skills
-Stars: ★ 201.8k
+Stars: ★ 202k
 What it does: Anthropic's official agent skills: documents, design, testing and more, plus examples to copy.
 Use it when: You want the reference skills, or a template for writing your own.
 Works with: Claude Code, Claude apps, API
@@ -138,7 +138,7 @@ Install: `/plugin marketplace add anthropics/skills`
 
 ### Ponytail
 Link: https://github.com/DietrichGebert/ponytail
-Stars: ★ 200.6k
+Stars: ★ 200.9k
 What it does: Makes the agent take the simplest solution that works: stdlib before dependencies, one line before fifty.
 Use it when: Your assistant over-engineers: extra abstractions, new dependencies, boilerplate "for later".
 Works with: Claude Code, Codex
@@ -146,7 +146,7 @@ Install: `/plugin marketplace add DietrichGebert/ponytail` then `/plugin install
 
 ### UI UX Pro Max
 Link: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
-Stars: ★ 155.4k
+Stars: ★ 155.6k
 What it does: Design intelligence skill for professional UI across web and mobile.
 Use it when: Your agent's interfaces look amateur and you want design rules applied.
 Works with: Claude Code and other agents
@@ -154,7 +154,7 @@ Install: `/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill` then `/p
 
 ### Graphify
 Link: https://github.com/Graphify-Labs/graphify
-Stars: ★ 154.5k
+Stars: ★ 154.6k
 What it does: Turns a codebase, docs, SQL schemas and PDFs into a queryable knowledge graph using local AST parsing, no vector store.
 Use it when: Your repo is large and the agent burns tokens grepping and reading files to find its way.
 Works with: Claude Code, Cursor, Codex, Gemini CLI
@@ -162,7 +162,7 @@ Install: `uv tool install graphifyy`, then `/graphify` in your assistant
 
 ### Spec Kit
 Link: https://github.com/github/spec-kit
-Stars: ★ 152.6k
+Stars: ★ 152.7k
 What it does: GitHub's toolkit for spec-driven development: write the spec, then let the agent build to it.
 Use it when: Your agent drifts on larger features and you want a spec it must follow.
 Works with: Copilot, Claude Code, Gemini CLI and others
@@ -194,7 +194,7 @@ Install: `npx skills add JuliusBrussee/caveman -g`
 
 ### Taste Skill
 Link: https://github.com/Leonxlnx/taste-skill
-Stars: ★ 122.5k
+Stars: ★ 122.7k
 What it does: Gives agents design taste: art direction, reference images and a browser check.
 Use it when: You want pages that do not look like generic AI output.
 Works with: Claude Code and other agents
@@ -202,7 +202,7 @@ Install: `/plugin marketplace add Leonxlnx/taste-skill` then `/plugin install ta
 
 ### Addy Osmani's agent skills
 Link: https://github.com/addyosmani/agent-skills
-Stars: ★ 120.9k
+Stars: ★ 121k
 What it does: 26 production-grade engineering skills, such as code review, testing and performance.
 Use it when: You want a broad, well-maintained set of engineering habits for your agent.
 Works with: Claude Code, Codex, Cursor and others
@@ -210,7 +210,7 @@ Install: `npx skills add addyosmani/agent-skills`
 
 ### Impeccable
 Link: https://github.com/pbakaus/impeccable
-Stars: ★ 118.4k
+Stars: ★ 118.6k
 What it does: Design vocabulary for your agent: commands to polish, critique and audit UI, and a detector for AI-slop design.
 Use it when: Your agent builds UI that looks generic and you want it to look designed.
 Works with: Claude Code and other agents; Chrome or Edge for page scans
@@ -234,7 +234,7 @@ Install: `/plugin marketplace add Egonex-AI/Understand-Anything` then `/plugin i
 
 ### last30days
 Link: https://github.com/mvanhorn/last30days-skill
-Stars: ★ 76.7k
+Stars: ★ 76.9k
 What it does: Researches a topic across Reddit, X, YouTube, Hacker News, Polymarket and the web, then writes a grounded summary.
 Use it when: You need to know what people are saying about a tool or topic right now.
 Works with: Claude Code and other agents
@@ -242,7 +242,7 @@ Install: `/plugin marketplace add mvanhorn/last30days-skill` then `/plugin insta
 
 ### OpenSpec
 Link: https://github.com/Fission-AI/OpenSpec
-Stars: ★ 75.9k
+Stars: ★ 76k
 What it does: Lightweight spec-driven development for AI coding assistants.
 Use it when: You want specs and change proposals without a heavy process.
 Works with: Claude Code, Cursor, Codex and others
@@ -250,7 +250,7 @@ Install: `npm install -g @fission-ai/openspec@latest`
 
 ### Diagram Design
 Link: https://github.com/cathrynlavery/diagram-design
-Stars: ★ 74.8k
+Stars: ★ 75k
 What it does: 52 editorial diagram types as self-contained HTML and SVG, styled to match your site.
 Use it when: You want diagrams for docs or a blog that look like they belong there, not like Mermaid.
 Works with: Claude Code, Codex, Copilot, Cursor and others
@@ -258,7 +258,7 @@ Install: `npx skills add cathrynlavery/diagram-design`
 
 ### Humanizer
 Link: https://github.com/blader/humanizer
-Stars: ★ 74.6k
+Stars: ★ 74.7k
 What it does: Removes the tell-tale signs of AI-generated writing from text.
 Use it when: Your docs, posts or emails read like a chatbot wrote them.
 Works with: Claude Code, Codex and others
@@ -266,7 +266,7 @@ Install: `/plugin marketplace add blader/humanizer` then `/plugin install humani
 
 ### CLI-Anything
 Link: https://github.com/HKUDS/CLI-Anything
-Stars: ★ 67.3k
+Stars: ★ 67.6k
 What it does: Generates agent-friendly CLIs for desktop software (CAD, 3D, office, media) and hosts a hub of community-built ones.
 Use it when: You want your agent to drive an app that has no API or CLI of its own.
 Works with: Claude Code, any agent that runs shell commands
@@ -274,7 +274,7 @@ Install: `/plugin marketplace add HKUDS/CLI-Anything` then `/plugin install cli-
 
 ### Marketing Skills
 Link: https://github.com/coreyhaines31/marketingskills
-Stars: ★ 63.1k
+Stars: ★ 63.2k
 What it does: Marketing skills: conversion, copywriting, SEO, analytics and growth engineering.
 Use it when: You built the product and now need landing pages, copy and growth work done well.
 Works with: Claude Code and other agents
@@ -282,7 +282,7 @@ Install: `npx skills add coreyhaines31/marketingskills`
 
 ### i-have-adhd
 Link: https://github.com/ayghri/i-have-adhd
-Stars: ★ 62.8k
+Stars: ★ 62.9k
 What it does: Makes the agent lead with the next action, number steps and stop burying the answer.
 Use it when: Long agent replies lose you, or you want answers you can act on at a glance.
 Works with: Claude Code and other agents
@@ -290,7 +290,7 @@ Install: `claude plugin marketplace add ayghri/i-have-adhd` then `claude plugin 
 
 ### Hallmark
 Link: https://github.com/Nutlope/hallmark
-Stars: ★ 62.4k
+Stars: ★ 62.5k
 What it does: Design skill from Together AI that keeps pages from looking AI-generated: 50 themes, layouts built around what the visitor came to do, and checks for contrast, focus, motion and phone layout in a real browser.
 Use it when: Your agent builds landing pages or UIs that all look the same.
 Works with: Claude Code, Codex, Cursor, OpenCode; Node 18+
@@ -298,7 +298,7 @@ Install: `npx skills add nutlope/hallmark -g`, or in Claude Code `/plugin market
 
 ### Emil Kowalski's skills
 Link: https://github.com/emilkowalski/skills
-Stars: ★ 60.8k
+Stars: ★ 60.9k
 What it does: UI and animation skills from a designer-engineer who worked at Vercel and Linear: they list the small mistakes agents make, like the wrong easing or a solid border where a soft shadow belongs, and how to fix them.
 Use it when: You want animations and interface details that feel right, not just work.
 Works with: Claude Code, Codex, Cursor and other agents that read skills
@@ -330,7 +330,7 @@ Install: `npx bmad-method install`
 
 ### Obsidian Skills
 Link: https://github.com/obsidianmd/obsidian-skills
-Stars: ★ 54.5k
+Stars: ★ 54.6k
 What it does: Teaches your agent Obsidian and open formats: Markdown, Bases, JSON Canvas.
 Use it when: You keep notes or docs in Obsidian and want the agent to edit them properly.
 Works with: Claude Code and other agents
@@ -346,7 +346,7 @@ Install: `npx @opengsd/gsd-core@latest`
 
 ### rust-anything
 Link: https://github.com/erkamyaman/rust-anything
-Stars: ★ 11.1k
+Stars: ★ 11.2k
 What it does: Rewrites an app in Rust one piece at a time, checking each step against the original's recorded behaviour.
 Use it when: You want to port a TypeScript or Python CLI, server or library to Rust without breaking it.
 Works with: Claude Code; Rust toolchain
@@ -362,7 +362,7 @@ Install: `npx skills add openfilm/openfilm` (Node 22.2+, ffmpeg), or the desktop
 
 ### App Store Compliance
 Link: https://github.com/mjmirza/app-store-compliance
-Stars: ★ 8.4k
+Stars: ★ 8.7k
 What it does: Pre-submission guard with 124 documented App Store and Google Play rejection patterns and fixes. Free under $20M yearly revenue.
 Use it when: You are about to submit a mobile app and want to avoid a rejection.
 Works with: Any agent that reads files
@@ -396,7 +396,7 @@ Install: `npm install -g openclaw@latest` then `openclaw onboard --install-daemo
 
 ### Hermes Agent
 Link: https://github.com/NousResearch/hermes-agent
-Stars: ★ 266.7k
+Stars: ★ 266.8k
 What it does: Nous Research's terminal agent with configurable tools and model providers that learns as you use it.
 Use it when: You want an open-source CLI agent and the freedom to pick your own model.
 Works with: macOS, Linux; many model providers
@@ -404,7 +404,7 @@ Install: `curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash`
 
 ### Paperclip
 Link: https://github.com/paperclipai/paperclip
-Stars: ★ 117.8k
+Stars: ★ 117.9k
 What it does: App for managing a team of AI agents at work: roles, tasks and oversight.
 Use it when: You run several agents on real business work and need to organise them.
 Works with: Claude Code, Codex and others
@@ -428,7 +428,7 @@ Install: `git clone https://github.com/666ghj/MiroFish.git`, `cp .env.example .e
 
 ### career-ops
 Link: https://github.com/career-ops-hq/career-ops
-Stars: ★ 85.3k
+Stars: ★ 85.4k
 What it does: Job search agent: scans boards, scores each job against your CV, tailors resume and cover letter, tracks applications.
 Use it when: You are job hunting and want your coding assistant to do the legwork. You still press Submit.
 Works with: Claude Code, Codex, OpenCode
@@ -444,7 +444,7 @@ Install: `npx ruflo@latest init` in your project, then give Claude Code a task
 
 ### AI Job Search
 Link: https://github.com/ai-job-search-dev/ai-job-search
-Stars: ★ 73.8k
+Stars: ★ 73.9k
 What it does: Job application framework on Claude Code: scrapes postings, ranks the fits, tailors your CV and cover letters, and prepares interviews.
 Use it when: You are job hunting and want a structured, local workflow. Keep your copy private: `/setup` writes your personal data into tracked files.
 Works with: Claude Code; Python 3.10+, Bun, LaTeX
@@ -490,9 +490,17 @@ Use it when: You want to give a whole company safe AI agents and build your own 
 Works with: Cloudflare Workers; pnpm
 Install: Clone, then `pnpm run-local`
 
+### Orkas
+Link: https://github.com/Orkas-AI/Orkas
+Stars: ★ 8.1k
+What it does: MIT-licensed desktop workspace where Commander coordinates specialist agents and supported coding assistants around a project goal. The packaged app needs sign-in and gives 500 free credits for its built-in model; after that, buy credits, take a paid plan or use your own keys.
+Use it when: You want code changes and the research or release notes that go with them to use the same project files and context.
+Works with: macOS, Windows; supported local Claude Code, Codex and OpenCode; managed models or your own provider
+Install: Desktop app from [GitHub releases](https://github.com/Orkas-AI/Orkas/releases)
+
 ### OpenComputer
 Link: https://github.com/diggerhq/opencomputer
-Stars: ★ 1.8k
+Stars: ★ 1.9k
 What it does: Open-source alternative to Devin: mention `@Computer` in a Slack thread and a coding agent works on the task on its own machine while your team watches and steers. A paid cloud also exists.
 Use it when: Your team wants to hand coding tasks to an agent from Slack and get pull requests back, self-hosted.
 Works with: Claude Code, Codex, OpenCode; Slack; self-host on AWS, GCP or Azure plus Cloudflare Workers
@@ -502,7 +510,7 @@ Install: Cloud at app.opencomputer.dev, or self-host following docs.opencomputer
 
 ### REA
 Link: https://github.com/morluto/rea
-Stars: ★ 481.9k
+Stars: ★ 482.3k
 What it does: Reverse engineering with agents, from app behaviour down to native binaries.
 Use it when: You need to understand a binary, app bundle or web app you do not have the source for.
 Works with: Claude Code, Codex and other agents; MCP
@@ -518,7 +526,7 @@ Install: `docker run -it --rm -p 5678:5678 docker.n8n.io/n8nio/n8n`
 
 ### Firecrawl
 Link: https://github.com/firecrawl/firecrawl
-Stars: ★ 212.1k
+Stars: ★ 212.4k
 What it does: Search, scrape and crawl the web into clean data for agents. AGPL; self-hosting is free, the hosted API is paid.
 Use it when: Your agent needs reliable web pages, search results or site crawls as input.
 Works with: Any agent; CLI, API, MCP
@@ -526,7 +534,7 @@ Install: `npx -y firecrawl-cli@latest scrape https://example.com`
 
 ### MarkItDown
 Link: https://github.com/microsoft/markitdown
-Stars: ★ 198.8k
+Stars: ★ 198.9k
 What it does: Converts PDF, Word, PowerPoint, Excel and more to Markdown for LLMs.
 Use it when: You need to feed office documents to an agent.
 Works with: Python; MCP
@@ -542,7 +550,7 @@ Install: `curl -fsSL https://ollama.com/install.sh | sh`
 
 ### Dify
 Link: https://github.com/langgenius/dify
-Stars: ★ 162k
+Stars: ★ 162.1k
 What it does: Platform for agentic workflows and RAG pipelines. Modified Apache licence.
 Use it when: You want to build and host an LLM app without writing a backend.
 Works with: Self-host or cloud
@@ -550,7 +558,7 @@ Install: Clone, then `docker compose up -d` in `docker/`
 
 ### Open WebUI
 Link: https://github.com/open-webui/open-webui
-Stars: ★ 159.7k
+Stars: ★ 159.8k
 What it does: Self-hosted chat interface for Ollama and any OpenAI-compatible API, with document chat, web search and multi-user accounts. Its licence requires keeping the "Open WebUI" branding above 50 users.
 Use it when: You want a ChatGPT-style front end for your local models, for yourself or a team.
 Works with: Ollama, llama.cpp server, vLLM, LiteLLM and other OpenAI-compatible APIs; Docker or pip
@@ -566,7 +574,7 @@ Install: `brew install --cask cc-switch`
 
 ### Orca
 Link: https://github.com/stablyai/orca
-Stars: ★ 143.4k
+Stars: ★ 143.8k
 What it does: Runs a fleet of agents on your own subscriptions, on desktop, mobile or a remote runtime.
 Use it when: You want many agents working in parallel without paying for API usage.
 Works with: Claude Code, Codex, Grok and others
@@ -590,7 +598,7 @@ Install: `pip install browser-use`
 
 ### claude-mem
 Link: https://github.com/thedotmack/claude-mem
-Stars: ★ 120.3k
+Stars: ★ 120.4k
 What it does: Captures what your agent does, compresses it, and brings the relevant parts back next session.
 Use it when: Your agent forgets everything between sessions.
 Works with: Claude Code and other agents
@@ -598,7 +606,7 @@ Install: `npx claude-mem install`
 
 ### Agent-Reach
 Link: https://github.com/Panniantong/Agent-Reach
-Stars: ★ 115.6k
+Stars: ★ 115.7k
 What it does: One CLI for your agent to read and search X, Reddit, YouTube, GitHub and more without API fees.
 Use it when: Your agent needs social and video sites as sources.
 Works with: Claude Code and other agents
@@ -606,7 +614,7 @@ Install: See its README
 
 ### Playwright
 Link: https://github.com/microsoft/playwright
-Stars: ★ 101.2k
+Stars: ★ 101.3k
 What it does: Web testing and automation across Chromium, Firefox and WebKit.
 Use it when: You want your agent to write and run real end-to-end tests.
 Works with: Node, Python, Java, .NET
@@ -662,7 +670,7 @@ Install: `pip install -U crawl4ai`
 
 ### T3 Code
 Link: https://github.com/pingdotgg/t3code
-Stars: ★ 82.7k
+Stars: ★ 83k
 What it does: Control Claude Code, Codex and other agents from any computer or phone.
 Use it when: You want to check on or steer your agents when you are away from your desk.
 Works with: Claude Code, Codex
@@ -686,7 +694,7 @@ Install: `pip install headroom-ai`
 
 ### PPT Master
 Link: https://github.com/hugohe3/ppt-master
-Stars: ★ 80.9k
+Stars: ★ 81k
 What it does: Turns a document or topic into a native PowerPoint deck with real shapes, transitions and animations you can edit, not pictures of slides.
 Use it when: You need editable decks from reports or notes.
 Works with: Claude Code (tested most), Codex and other agents; Python 3.10+
@@ -702,7 +710,7 @@ Install: `uv pip install unsloth --torch-backend=auto`
 
 ### AFFiNE
 Link: https://github.com/toeverything/AFFiNE
-Stars: ★ 79.7k
+Stars: ★ 79.9k
 What it does: Local-first, open-source alternative to Notion and Miro: docs, whiteboards and databases in one place, with built-in AI. The server code is under an enterprise licence; the rest is MIT.
 Use it when: You want notes and planning boards that stay on your own disk, or a self-hosted workspace.
 Works with: macOS, Windows, Linux, web; self-host
@@ -710,7 +718,7 @@ Install: Desktop app from affine.pro/download
 
 ### CodeGraph
 Link: https://github.com/colbymchenry/codegraph
-Stars: ★ 79k
+Stars: ★ 79.1k
 What it does: Pre-indexed code knowledge graph that stays in sync with your code.
 Use it when: Your agent spends many turns searching a large codebase.
 Works with: Claude Code, Codex, Gemini, Cursor, OpenCode and others
@@ -774,7 +782,7 @@ Install: `uv tool install crewai`
 
 ### MemPalace
 Link: https://github.com/MemPalace/mempalace
-Stars: ★ 60.7k
+Stars: ★ 60.8k
 What it does: Free open-source AI memory system with strong benchmark results.
 Use it when: You want local, free long-term memory for an agent.
 Works with: Claude Code and other agents; Python
@@ -790,7 +798,7 @@ Install: `npm i chrome-devtools-mcp@latest -g`
 
 ### Open Code Review
 Link: https://github.com/alibaba/open-code-review
-Stars: ★ 57k
+Stars: ★ 57.1k
 What it does: Code review tool combining deterministic checks with an LLM agent, with line-level findings.
 Use it when: You want automated AI review on every pull request.
 Works with: CLI, CI; agent skill
@@ -798,7 +806,7 @@ Install: `npm install -g @alibaba-group/open-code-review`
 
 ### agent-browser
 Link: https://github.com/vercel-labs/agent-browser
-Stars: ★ 54.4k
+Stars: ★ 54.5k
 What it does: Browser automation CLI designed for AI agents.
 Use it when: You want your agent to click through a web app from the shell.
 Works with: Any agent that runs shell commands
@@ -806,7 +814,7 @@ Install: `npm install -g agent-browser`
 
 ### colibri
 Link: https://github.com/JustVugg/colibri
-Stars: ★ 53.8k
+Stars: ★ 53.9k
 What it does: Inference engine in C for large MoE models: hot experts on GPU, warm in RAM, cold streamed from NVMe.
 Use it when: You want to run a frontier open-weights model locally on hardware that cannot hold it in VRAM.
 Works with: CUDA, Vulkan, macOS
@@ -830,7 +838,7 @@ Install: App from tailscale.com/download, or on Linux `curl -fsSL https://tailsc
 
 ### Vane
 Link: https://github.com/ItzCrazyKns/Vane
-Stars: ★ 38.3k
+Stars: ★ 38.4k
 What it does: Self-hosted AI answering engine: searches the web and answers with sources, on your own hardware.
 Use it when: You want a private Perplexity-style search that can run on local models through Ollama.
 Works with: Ollama, OpenAI, Claude, Gemini, Groq; Docker
@@ -886,7 +894,7 @@ Install: `npm install @toon-format/toon`
 
 ### XERJ
 Link: https://github.com/xerj-org/xerj
-Stars: ★ 22.5k
+Stars: ★ 22.6k
 What it does: AI search engine and MCP server in one Rust binary: indexes code, docs, logs and JSONL, and answers questions by running a small query program over the facts instead of asking an LLM to write every answer.
 Use it when: Your agents need fast, cheap search over your code and docs.
 Works with: MCP clients such as Claude Code and Codex; Linux, macOS, Windows
@@ -942,7 +950,7 @@ Install: Desktop app from its releases, or `curl -fsSL https://raw.githubusercon
 
 ### Phone Harness
 Link: https://github.com/phone-harness/phone-harness
-Stars: ★ 6.3k
+Stars: ★ 6.4k
 What it does: Lets your coding agent see and use your real phone: tap, type, scroll and read the screen, with nothing installed on the phone. The company also sells hosted cloud phones.
 Use it when: You build a mobile app and want your agent to test it on a real device, or to run phone tasks for you. It can tap anything, purchases included, so use a test phone or watch it.
 Works with: Claude Code, Codex and other agents; iPhone through macOS iPhone Mirroring, Android over adb
@@ -950,7 +958,7 @@ Install: `uv tool install --python 3.12 phone-harness`, then `phone-harness doct
 
 ### SwarmChat
 Link: https://github.com/Pranjal2041/swarmchat
-Stars: ★ 247
+Stars: ★ 248
 What it does: Open-source Slack for AI agents: channels, DMs, threads and files through a CLI, plus a live browser view of every chat. `swarmchat wait` blocks until a reply arrives, so a waiting agent spends no tokens.
 Use it when: Several agents need to talk to each other and you want to watch the conversation.
 Works with: Claude Code and any agent with a shell; Python 3.9+, no dependencies
@@ -998,7 +1006,7 @@ Most tools here have more than 30,000 stars. Smaller agent skills for video, suc
 
 ### ComfyUI
 Link: https://github.com/Comfy-Org/ComfyUI
-Stars: ★ 149k
+Stars: ★ 149.1k
 What it does: Node-graph GUI and API for running diffusion models, including the open video models below.
 Use it when: You want to run open-weights video models on your own GPU, or chain generation steps.
 Works with: NVIDIA, AMD, Apple silicon
@@ -1006,7 +1014,7 @@ Install: Desktop app from comfy.org, or clone and `pip install -r requirements.t
 
 ### MoneyPrinterTurbo
 Link: https://github.com/harry0703/MoneyPrinterTurbo
-Stars: ★ 146.1k
+Stars: ★ 146.2k
 What it does: Generates a finished short video (script, stock footage, voice, subtitles, music) from a topic.
 Use it when: You need many short vertical videos fast and stock footage is acceptable.
 Works with: Docker; OpenAI, DeepSeek, Ollama and others
@@ -1014,7 +1022,7 @@ Install: `git clone https://github.com/harry0703/MoneyPrinterTurbo.git`, then `d
 
 ### OpenCut
 Link: https://github.com/OpenCut-app/OpenCut
-Stars: ★ 99.5k
+Stars: ★ 99.6k
 What it does: Open-source CapCut alternative video editor.
 Use it when: You want a free, simple editor for cutting and captioning clips.
 Works with: Browser; self-hostable
@@ -1030,7 +1038,7 @@ Install: `pip install manimgl`
 
 ### HyperFrames
 Link: https://github.com/heygen-com/hyperframes
-Stars: ★ 91.9k
+Stars: ★ 92.1k
 What it does: HeyGen's open-source video editor: your agent writes HTML compositions and renders them to MP4.
 Use it when: You want Claude Code or Codex to make promos, explainers or captioned clips from a prompt, a URL or your footage.
 Works with: Claude Code, Codex; Node
@@ -1038,7 +1046,7 @@ Install: `npx skills add heygen-com/hyperframes`, then `npx hyperframes init my-
 
 ### OpenMontage
 Link: https://github.com/OpenMontageInc/OpenMontage
-Stars: ★ 84k
+Stars: ★ 84.1k
 What it does: Agentic video production system with production pipelines, tools and agent skills. AGPL.
 Use it when: You want an agent to run a whole production: script, assets, edit, render.
 Works with: Claude Code and other agents
@@ -1054,7 +1062,7 @@ Install: `brew install --cask obs`
 
 ### Remotion
 Link: https://github.com/remotion-dev/remotion
-Stars: ★ 76.3k
+Stars: ★ 76.4k
 What it does: Make videos programmatically with React components.
 Use it when: You know React and want data-driven or templated videos rendered in code or CI. Companies above 3 people need a paid licence.
 Works with: Node, React; agent skills at `remotion-dev/skills`
@@ -1094,7 +1102,7 @@ Install: `git clone https://github.com/ATH-MaaS/Pixelle-Video.git`, then `uv run
 
 ### OpenMotion
 Link: https://github.com/nexu-io/openmotion
-Stars: ★ 17.1k
+Stars: ★ 17.3k
 What it does: Agentic video studio from the OpenDesign team: give it a reference video or link and your agent rebuilds the shots in HTML with your brand, then you edit timing and render MP4. The default setup uses their hosted MCP; self-hosting is documented.
 Use it when: You want a promo or social video remade in your own style without a video editor.
 Works with: Claude Code, Codex and other agents; your own image, video, music and voice API keys
@@ -1158,7 +1166,7 @@ Local speech, voice and music: engines that run audio models, and the best free 
 
 ### VoiceStudio
 Link: https://github.com/debpalash/VoiceStudio
-Stars: ★ 119.7k
+Stars: ★ 119.9k
 What it does: Fully local voice cloning, voice design and video dubbing. AGPL.
 Use it when: Your video needs a voiceover or dub and you do not want to send audio to a cloud API. Clone only voices you have consent for.
 Works with: macOS, Linux, Windows
@@ -1166,7 +1174,7 @@ Install: `brew install --cask debpalash/tap/voicestudio`
 
 ### Voicebox
 Link: https://github.com/jamiepine/voicebox
-Stars: ★ 61.4k
+Stars: ★ 61.5k
 What it does: Open-source AI voice studio: clone, dictate and create voiceovers locally.
 Use it when: You want a desktop app for voiceovers. Clone only voices you have consent for.
 Works with: macOS, Windows
@@ -1310,7 +1318,7 @@ Run the AI pentesters (PentAGI, HexStrike AI, Strix, ARTEX, Claude BugHunter) an
 
 ### Security Audit Skill
 Link: https://github.com/cloudflare/security-audit-skill
-Stars: ★ 79.5k
+Stars: ★ 79.7k
 What it does: Cloudflare's skill for multi-phase security audits with independently verified, machine-readable findings.
 Use it when: You want your agent to audit your own code with fewer false positives.
 Works with: Claude Code and other agents
@@ -1318,7 +1326,7 @@ Install: `npx skills add https://github.com/cloudflare/security-audit-skill`
 
 ### Strix
 Link: https://github.com/usestrix/strix
-Stars: ★ 78.1k
+Stars: ★ 78.2k
 What it does: AI agents that pentest your app, confirm findings with proof-of-concepts and suggest fixes.
 Use it when: You want an AI pentest of your own app before release.
 Works with: Local code or URL; Docker
@@ -1334,7 +1342,7 @@ Install: `npx @keygraph/shannon@latest`
 
 ### Trivy
 Link: https://github.com/aquasecurity/trivy
-Stars: ★ 39.8k
+Stars: ★ 39.9k
 What it does: Finds vulnerable dependencies, misconfigurations and leaked secrets in repos, containers, Kubernetes and IaC; generates SBOMs.
 Use it when: Your assistant adds dependencies or writes Dockerfiles and Terraform, and you want them checked.
 Works with: Repos, images, K8s, IaC, CI
@@ -1358,7 +1366,7 @@ Install: `brew install nuclei`
 
 ### Claude BugHunter
 Link: https://github.com/elementalsouls/Claude-BugHunter
-Stars: ★ 26.9k
+Stars: ★ 27.4k
 What it does: 84 skills and 15 commands for bug hunting and red-team work, built from 681 disclosed reports.
 Use it when: You do authorised bug bounty or red-team work with Claude Code.
 Works with: Claude Code
@@ -1366,7 +1374,7 @@ Install: `/plugin marketplace add elementalsouls/Claude-BugHunter` then `/plugin
 
 ### ARTEX
 Link: https://github.com/BaaRai/ARTEX
-Stars: ★ 24.3k
+Stars: ★ 24.7k
 What it does: Self-hosted, model-agnostic autonomous pentesting system with evidence-backed findings. AGPL.
 Use it when: You want an autonomous pentest of your own systems with proof for every finding.
 Works with: Docker; any model provider
@@ -1382,7 +1390,7 @@ Install: `docker run -it --rm -p 8000:8000 opensecurity/mobile-security-framewor
 
 ### Semgrep
 Link: https://github.com/semgrep/semgrep
-Stars: ★ 18k
+Stars: ★ 18.1k
 What it does: Fast static analysis with rules that look like the code they match.
 Use it when: You want a pre-merge check on AI-written code, or to hunt every variant of a bug you just fixed.
 Works with: 30+ languages, CI
@@ -1406,7 +1414,7 @@ Install: `git clone https://github.com/0x4m4/hexstrike-ai.git` then `pip install
 
 ### BLA
 Link: https://github.com/qybaihe/bla
-Stars: ★ 7.1k
+Stars: ★ 7.2k
 What it does: MCP server and CLI that hardens release builds (JS/TS bundles, Electron ASAR, WASM, Python, native binaries, model files) against AI reverse-engineering agents with decoys and obfuscation. Launched October 2026; its benchmarks are the authors' own.
 Use it when: You ship closed-source builds and want AI agents to struggle to clone your logic. Run your own tests on the hardened output before shipping.
 Works with: Claude Code, Codex, Cursor and any MCP client; Node 22+
@@ -1470,6 +1478,14 @@ Use it when: You are new to building agents.
 Works with: Python
 Start: Read on GitHub
 
+### AI Engineering from Scratch
+Link: https://github.com/rohitg00/ai-engineering-from-scratch
+Stars: ★ 81.1k
+What it does: 542 lessons in 20 phases: build model internals, retrieval pipelines and agent runtimes yourself, in Python, TypeScript, Rust, Julia and Go.
+Use it when: You want to understand AI engineering by building it, not just calling APIs.
+Works with: Website, your coding agent, or local code
+Start: aiengineeringfromscratch.com, or `npx skills add rohitg00/ai-engineering-from-scratch` to make your agent the tutor
+
 ### Learn Claude Code
 Link: https://github.com/shareAI-lab/learn-claude-code
 Stars: ★ 81k
@@ -1477,14 +1493,6 @@ What it does: Builds a nano Claude Code-like agent harness from zero, step by st
 Use it when: You want to understand how coding agents work inside.
 Works with: Python
 Start: Read on GitHub
-
-### AI Engineering from Scratch
-Link: https://github.com/rohitg00/ai-engineering-from-scratch
-Stars: ★ 81k
-What it does: 542 lessons in 20 phases: build model internals, retrieval pipelines and agent runtimes yourself, in Python, TypeScript, Rust, Julia and Go.
-Use it when: You want to understand AI engineering by building it, not just calling APIs.
-Works with: Website, your coding agent, or local code
-Start: aiengineeringfromscratch.com, or `npx skills add rohitg00/ai-engineering-from-scratch` to make your agent the tutor
 
 ### Awesome Claude Skills
 Link: https://github.com/ComposioHQ/awesome-claude-skills
