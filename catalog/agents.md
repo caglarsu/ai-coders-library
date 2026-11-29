@@ -10,7 +10,7 @@ Install: `npm install -g openclaw@latest` then `openclaw onboard --install-daemo
 
 ### Hermes Agent
 Link: https://github.com/NousResearch/hermes-agent
-Stars: ★ 266.7k
+Stars: ★ 266.8k
 What it does: Nous Research's terminal agent with configurable tools and model providers that learns as you use it.
 Use it when: You want an open-source CLI agent and the freedom to pick your own model.
 Works with: macOS, Linux; many model providers
@@ -18,7 +18,7 @@ Install: `curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash`
 
 ### Paperclip
 Link: https://github.com/paperclipai/paperclip
-Stars: ★ 117.8k
+Stars: ★ 117.9k
 What it does: App for managing a team of AI agents at work: roles, tasks and oversight.
 Use it when: You run several agents on real business work and need to organise them.
 Works with: Claude Code, Codex and others
@@ -42,7 +42,7 @@ Install: `git clone https://github.com/666ghj/MiroFish.git`, `cp .env.example .e
 
 ### career-ops
 Link: https://github.com/career-ops-hq/career-ops
-Stars: ★ 85.3k
+Stars: ★ 85.4k
 What it does: Job search agent: scans boards, scores each job against your CV, tailors resume and cover letter, tracks applications.
 Use it when: You are job hunting and want your coding assistant to do the legwork. You still press Submit.
 Works with: Claude Code, Codex, OpenCode
@@ -58,7 +58,7 @@ Install: `npx ruflo@latest init` in your project, then give Claude Code a task
 
 ### AI Job Search
 Link: https://github.com/ai-job-search-dev/ai-job-search
-Stars: ★ 73.8k
+Stars: ★ 73.9k
 What it does: Job application framework on Claude Code: scrapes postings, ranks the fits, tailors your CV and cover letters, and prepares interviews.
 Use it when: You are job hunting and want a structured, local workflow. Keep your copy private: `/setup` writes your personal data into tracked files.
 Works with: Claude Code; Python 3.10+, Bun, LaTeX
@@ -104,9 +104,17 @@ Use it when: You want to give a whole company safe AI agents and build your own 
 Works with: Cloudflare Workers; pnpm
 Install: Clone, then `pnpm run-local`
 
+### Orkas
+Link: https://github.com/Orkas-AI/Orkas
+Stars: ★ 8.1k
+What it does: MIT-licensed desktop workspace where Commander coordinates specialist agents and supported coding assistants around a project goal. The packaged app needs sign-in and gives 500 free credits for its built-in model; after that, buy credits, take a paid plan or use your own keys.
+Use it when: You want code changes and the research or release notes that go with them to use the same project files and context.
+Works with: macOS, Windows; supported local Claude Code, Codex and OpenCode; managed models or your own provider
+Install: Desktop app from [GitHub releases](https://github.com/Orkas-AI/Orkas/releases)
+
 ### OpenComputer
 Link: https://github.com/diggerhq/opencomputer
-Stars: ★ 1.8k
+Stars: ★ 1.9k
 What it does: Open-source alternative to Devin: mention `@Computer` in a Slack thread and a coding agent works on the task on its own machine while your team watches and steers. A paid cloud also exists.
 Use it when: Your team wants to hand coding tasks to an agent from Slack and get pull requests back, self-hosted.
 Works with: Claude Code, Codex, OpenCode; Slack; self-host on AWS, GCP or Azure plus Cloudflare Workers
