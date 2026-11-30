@@ -4,7 +4,7 @@ Most tools here have more than 30,000 stars. Smaller agent skills for video, suc
 
 ### ComfyUI
 Link: https://github.com/Comfy-Org/ComfyUI
-Stars: ★ 149.2k
+Stars: ★ 149.3k
 What it does: Node-graph GUI and API for running diffusion models, including the open video models below.
 Use it when: You want to run open-weights video models on your own GPU, or chain generation steps.
 Works with: NVIDIA, AMD, Apple silicon
@@ -12,7 +12,7 @@ Install: Desktop app from comfy.org, or clone and `pip install -r requirements.t
 
 ### MoneyPrinterTurbo
 Link: https://github.com/harry0703/MoneyPrinterTurbo
-Stars: ★ 146.4k
+Stars: ★ 146.8k
 What it does: Generates a finished short video (script, stock footage, voice, subtitles, music) from a topic.
 Use it when: You need many short vertical videos fast and stock footage is acceptable.
 Works with: Docker; OpenAI, DeepSeek, Ollama and others
@@ -36,7 +36,7 @@ Install: `pip install manimgl`
 
 ### HyperFrames
 Link: https://github.com/heygen-com/hyperframes
-Stars: ★ 92.4k
+Stars: ★ 93.1k
 What it does: HeyGen's open-source video editor: your agent writes HTML compositions and renders them to MP4.
 Use it when: You want Claude Code or Codex to make promos, explainers or captioned clips from a prompt, a URL or your footage.
 Works with: Claude Code, Codex; Node
@@ -44,7 +44,7 @@ Install: `npx skills add heygen-com/hyperframes`, then `npx hyperframes init my-
 
 ### OpenMontage
 Link: https://github.com/OpenMontageInc/OpenMontage
-Stars: ★ 84.2k
+Stars: ★ 84.5k
 What it does: Agentic video production system with production pipelines, tools and agent skills. AGPL.
 Use it when: You want an agent to run a whole production: script, assets, edit, render.
 Works with: Claude Code and other agents
@@ -52,7 +52,7 @@ Install: `git clone https://github.com/OpenMontageInc/OpenMontage.git`, then fol
 
 ### OBS Studio
 Link: https://github.com/obsproject/obs-studio
-Stars: ★ 80.2k
+Stars: ★ 80.3k
 What it does: Screen recording and live streaming.
 Use it when: You record product demos, tutorials or bug repros.
 Works with: macOS, Windows, Linux
@@ -60,7 +60,7 @@ Install: `brew install --cask obs`
 
 ### Remotion
 Link: https://github.com/remotion-dev/remotion
-Stars: ★ 76.5k
+Stars: ★ 76.8k
 What it does: Make videos programmatically with React components.
 Use it when: You know React and want data-driven or templated videos rendered in code or CI. Companies above 3 people need a paid licence.
 Works with: Node, React; agent skills at `remotion-dev/skills`
@@ -68,7 +68,7 @@ Install: `npx create-video@latest`
 
 ### anime.js
 Link: https://github.com/juliangarnier/anime
-Stars: ★ 75.2k
+Stars: ★ 75.3k
 What it does: Lightweight JavaScript animation engine.
 Use it when: You need motion graphics inside an HTML or web composition (HyperFrames supports it).
 Works with: Browser, Node
@@ -76,7 +76,7 @@ Install: `npm install animejs`
 
 ### FFmpeg
 Link: https://github.com/FFmpeg/FFmpeg
-Stars: ★ 68.4k
+Stars: ★ 68.5k
 What it does: The encoder, decoder and filter engine underneath almost every tool here.
 Use it when: Your agent needs to cut, convert, resize, subtitle or stitch video from the command line.
 Works with: Every OS
@@ -84,7 +84,7 @@ Install: `brew install ffmpeg`
 
 ### LosslessCut
 Link: https://github.com/mifi/lossless-cut
-Stars: ★ 46.5k
+Stars: ★ 46.6k
 What it does: Trims and splits video without re-encoding, so it is instant and keeps full quality.
 Use it when: You need to cut a long recording into clips quickly.
 Works with: macOS, Windows, Linux
@@ -100,7 +100,7 @@ Install: `git clone https://github.com/ATH-MaaS/Pixelle-Video.git`, then `uv run
 
 ### OpenMotion
 Link: https://github.com/nexu-io/openmotion
-Stars: ★ 17.4k
+Stars: ★ 17.8k
 What it does: Agentic video studio from the OpenDesign team: give it a reference video or link and your agent rebuilds the shots in HTML with your brand, then you edit timing and render MP4. The default setup uses their hosted MCP; self-hosting is documented.
 Use it when: You want a promo or social video remade in your own style without a video editor.
 Works with: Claude Code, Codex and other agents; your own image, video, music and voice API keys

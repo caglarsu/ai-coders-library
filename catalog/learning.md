@@ -10,7 +10,7 @@ Start: Read on GitHub
 
 ### Awesome MCP Servers
 Link: https://github.com/punkpeye/awesome-mcp-servers
-Stars: ★ 98.6k
+Stars: ★ 98.7k
 What it does: Large list of MCP servers.
 Use it when: You are looking for an MCP server for a specific service.
 Works with: Any MCP client
@@ -18,7 +18,7 @@ Start: Read on GitHub
 
 ### AI Agents for Beginners
 Link: https://github.com/microsoft/ai-agents-for-beginners
-Stars: ★ 81.2k
+Stars: ★ 81.3k
 What it does: Microsoft's 18-lesson course on building AI agents.
 Use it when: You are new to building agents.
 Works with: Python
@@ -26,7 +26,7 @@ Start: Read on GitHub
 
 ### AI Engineering from Scratch
 Link: https://github.com/rohitg00/ai-engineering-from-scratch
-Stars: ★ 81.1k
+Stars: ★ 81.2k
 What it does: 542 lessons in 20 phases: build model internals, retrieval pipelines and agent runtimes yourself, in Python, TypeScript, Rust, Julia and Go.
 Use it when: You want to understand AI engineering by building it, not just calling APIs.
 Works with: Website, your coding agent, or local code
@@ -34,7 +34,7 @@ Start: aiengineeringfromscratch.com, or `npx skills add rohitg00/ai-engineering-
 
 ### Learn Claude Code
 Link: https://github.com/shareAI-lab/learn-claude-code
-Stars: ★ 81k
+Stars: ★ 81.1k
 What it does: Builds a nano Claude Code-like agent harness from zero, step by step.
 Use it when: You want to understand how coding agents work inside.
 Works with: Python
@@ -42,7 +42,7 @@ Start: Read on GitHub
 
 ### Awesome Claude Skills
 Link: https://github.com/ComposioHQ/awesome-claude-skills
-Stars: ★ 80.6k
+Stars: ★ 80.7k
 What it does: Curated list of Claude skills and resources.
 Use it when: You are looking for a skill this library does not list.
 Works with: Claude Code
@@ -50,7 +50,7 @@ Start: Read on GitHub
 
 ### Prompt Engineering Guide
 Link: https://github.com/dair-ai/Prompt-Engineering-Guide
-Stars: ★ 80.4k
+Stars: ★ 80.5k
 What it does: Guides and papers on prompting, context engineering, RAG and agents.
 Use it when: You want the techniques behind good prompts and context.
 Works with: Any model
@@ -66,7 +66,7 @@ Start: Read on GitHub
 
 ### Awesome Claude Code
 Link: https://github.com/hesreallyhim/awesome-claude-code
-Stars: ★ 59k
+Stars: ★ 59.1k
 What it does: Curated list of Claude Code resources.
 Use it when: You want more Claude Code tools than this library lists.
 Works with: Claude Code
