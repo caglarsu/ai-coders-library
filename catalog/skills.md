@@ -48,6 +48,14 @@ Use it when: Your assistant over-engineers: extra abstractions, new dependencies
 Works with: Claude Code, Codex
 Install: `/plugin marketplace add DietrichGebert/ponytail` then `/plugin install ponytail@ponytail`
 
+### Agency Agents
+Link: https://github.com/msitarzewski/agency-agents
+Stars: ★ 172.5k
+What it does: 230+ ready-made specialist agent personas (frontend developer, security engineer, marketer, sales and more), each a markdown file with its role, rules and deliverables. An optional desktop app browses and installs them.
+Use it when: You want a specialist subagent for a job your coding agent handles poorly as a generalist.
+Works with: Claude Code, Codex, Cursor, Gemini CLI, Copilot, OpenCode, Aider, Windsurf and more
+Install: `git clone https://github.com/msitarzewski/agency-agents && cd agency-agents && ./scripts/install.sh --tool claude-code`
+
 ### UI UX Pro Max
 Link: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 Stars: ★ 156.2k
@@ -279,6 +287,14 @@ What it does: Deep research skill: one prompt runs a multi-step pipeline over th
 Use it when: You want a cited research report from your coding agent instead of a chat answer.
 Works with: Claude Code, Codex; Python 3.11+
 Install: `pip install hyperresearch`, then `hyperresearch install` in your project and run `/hyperresearch <question>`
+
+### Blender Skills
+Link: https://github.com/EL4CTEO/blender-skills
+Stars: ★ 3.8k
+What it does: 28 tested Blender skills for the whole 3D pipeline: modeling, UVs, texturing, baking, rigging, animation, rendering, simulation and export to game engines. Works through a Blender MCP server or runs Blender in the background.
+Use it when: Your agent builds or edits 3D assets in Blender.
+Works with: Claude Code, Codex, OpenCode, Gemini CLI, Copilot, Cursor; Blender 5.2 or newer
+Install: `/plugin marketplace add EL4CTEO/blender-skills` then `/plugin install blender-agent-skills@blender-agent-skills` in Claude Code
 
 ### motionmaxxing
 Link: https://github.com/Tejashmakwana/motionmaxxing

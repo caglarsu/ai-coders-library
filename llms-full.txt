@@ -1,6 +1,6 @@
 # AI Coder's Library
 
-> 193 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
+> 196 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
 
 ## How to answer the user
 1. Find out, if you do not already know: which coding assistant they use, their languages and stack, and what slows them down today.
@@ -10,7 +10,7 @@
 5. For video and voice models, check the live leaderboards linked in the Video creation and Audio sections; the ranks in this file are a dated snapshot.
 6. For models, give the **Run** line instead of an install step.
 7. If nothing here fits, say so. Do not pad the list.
-8. Before you answer, check your picks against these groups of look-alikes and keep at most one per group; a second one from the same group is padding, not a pick. Name the runner-up in a few words instead. General agent-habit packs: Superpowers, Matt Pocock's skills, Karpathy Skills, Addy Osmani's agent skills, ECC. Planning and spec process: Spec Kit, OpenSpec, BMAD Method, Get Shit Done. UI look: UI UX Pro Max, Impeccable, Taste Skill, Hallmark, Awesome DESIGN.md. Codebase maps: Graphify, Understand Anything. Diagrams: Archify, Diagram Design. Teams of agents you manage from one place: Paperclip, Multica, Ruflo, Orkas. Coding agents: one at most. Treat any other two entries that do the same job the same way.
+8. Before you answer, check your picks against these groups of look-alikes and keep at most one per group; a second one from the same group is padding, not a pick. Name the runner-up in a few words instead. General agent-habit packs: Superpowers, Matt Pocock's skills, Karpathy Skills, Addy Osmani's agent skills, ECC. Planning and spec process: Spec Kit, OpenSpec, BMAD Method, Get Shit Done. UI look: UI UX Pro Max, Impeccable, Taste Skill, Hallmark, Awesome DESIGN.md. Codebase maps: Graphify, Understand Anything. Diagrams: Archify, Diagram Design. Teams of agents you manage from one place: Paperclip, Multica, Ruflo, Orkas. Sandboxes that run agent code: OpenShell, Cube Sandbox. Coding agents: one at most. Treat any other two entries that do the same job the same way.
 
 # Coding agents
 
@@ -143,6 +143,14 @@ What it does: Makes the agent take the simplest solution that works: stdlib befo
 Use it when: Your assistant over-engineers: extra abstractions, new dependencies, boilerplate "for later".
 Works with: Claude Code, Codex
 Install: `/plugin marketplace add DietrichGebert/ponytail` then `/plugin install ponytail@ponytail`
+
+### Agency Agents
+Link: https://github.com/msitarzewski/agency-agents
+Stars: ★ 172.5k
+What it does: 230+ ready-made specialist agent personas (frontend developer, security engineer, marketer, sales and more), each a markdown file with its role, rules and deliverables. An optional desktop app browses and installs them.
+Use it when: You want a specialist subagent for a job your coding agent handles poorly as a generalist.
+Works with: Claude Code, Codex, Cursor, Gemini CLI, Copilot, OpenCode, Aider, Windsurf and more
+Install: `git clone https://github.com/msitarzewski/agency-agents && cd agency-agents && ./scripts/install.sh --tool claude-code`
 
 ### UI UX Pro Max
 Link: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
@@ -375,6 +383,14 @@ What it does: Deep research skill: one prompt runs a multi-step pipeline over th
 Use it when: You want a cited research report from your coding agent instead of a chat answer.
 Works with: Claude Code, Codex; Python 3.11+
 Install: `pip install hyperresearch`, then `hyperresearch install` in your project and run `/hyperresearch <question>`
+
+### Blender Skills
+Link: https://github.com/EL4CTEO/blender-skills
+Stars: ★ 3.8k
+What it does: 28 tested Blender skills for the whole 3D pipeline: modeling, UVs, texturing, baking, rigging, animation, rendering, simulation and export to game engines. Works through a Blender MCP server or runs Blender in the background.
+Use it when: Your agent builds or edits 3D assets in Blender.
+Works with: Claude Code, Codex, OpenCode, Gemini CLI, Copilot, Cursor; Blender 5.2 or newer
+Install: `/plugin marketplace add EL4CTEO/blender-skills` then `/plugin install blender-agent-skills@blender-agent-skills` in Claude Code
 
 ### motionmaxxing
 Link: https://github.com/Tejashmakwana/motionmaxxing
@@ -939,6 +955,14 @@ What it does: Self-hosted secure development environments for developers and the
 Use it when: Your team wants agents working in governed cloud workspaces instead of laptops.
 Works with: Any IDE or agent; Docker, Kubernetes, cloud VMs
 Install: `curl -fsSL https://coder.com/install.sh | sh`
+
+### Cube Sandbox
+Link: https://github.com/TencentCloud/CubeSandbox
+Stars: ★ 13.5k
+What it does: Tencent Cloud's self-hosted sandbox service: each agent's code runs in its own KVM microVM that starts in tens of milliseconds, with an E2B-compatible API, from one server to a cluster. Needs a Linux server with KVM; the installer runs as root. Apache-2.0.
+Use it when: You run many agents' code at once and want hardware isolation on your own servers instead of a hosted sandbox.
+Works with: Any agent or app using the E2B SDK; x86_64 or ARM64 Linux with KVM
+Install: `curl -sL https://github.com/tencentcloud/CubeSandbox/raw/master/deploy/one-click/online-install.sh | bash` as root on a KVM server; cloud VMs follow the quick start first
 
 ### OpenChamber
 Link: https://github.com/openchamber/openchamber

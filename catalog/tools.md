@@ -432,6 +432,14 @@ Use it when: Your team wants agents working in governed cloud workspaces instead
 Works with: Any IDE or agent; Docker, Kubernetes, cloud VMs
 Install: `curl -fsSL https://coder.com/install.sh | sh`
 
+### Cube Sandbox
+Link: https://github.com/TencentCloud/CubeSandbox
+Stars: ★ 13.5k
+What it does: Tencent Cloud's self-hosted sandbox service: each agent's code runs in its own KVM microVM that starts in tens of milliseconds, with an E2B-compatible API, from one server to a cluster. Needs a Linux server with KVM; the installer runs as root. Apache-2.0.
+Use it when: You run many agents' code at once and want hardware isolation on your own servers instead of a hosted sandbox.
+Works with: Any agent or app using the E2B SDK; x86_64 or ARM64 Linux with KVM
+Install: `curl -sL https://github.com/tencentcloud/CubeSandbox/raw/master/deploy/one-click/online-install.sh | bash` as root on a KVM server; cloud VMs follow the quick start first
+
 ### OpenChamber
 Link: https://github.com/openchamber/openchamber
 Stars: ★ 13.4k
