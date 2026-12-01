@@ -26,6 +26,14 @@ Use it when: You need transcripts or subtitles from recordings without sending a
 Works with: macOS, Linux, Windows; CPU, Metal, CUDA, Vulkan
 Install: `brew install whisper-cpp`, then `whisper-cli -m ggml-small.bin -f audio.wav` (16 kHz WAV: `ffmpeg -i in.mp3 -ar 16000 -ac 1 -c:a pcm_s16le audio.wav`)
 
+### OpenWhispr
+Link: https://github.com/OpenWhispr/openwhispr
+Stars: ★ 12.5k
+What it does: Hotkey voice dictation: speak and the text appears at your cursor, transcribed on your machine with Whisper or Parakeet, or by a cloud model with your own key. Also meeting transcription, notes and an MCP server. On-device use is free with no account; MIT.
+Use it when: You want to talk your prompts into a coding agent instead of typing them.
+Works with: Any app with a text field; macOS, Windows, Linux
+Install: `brew install --cask openwhispr` or download from [releases](https://github.com/OpenWhispr/openwhispr/releases)
+
 ### Piper
 Link: https://github.com/OHF-Voice/piper1-gpl
 Stars: ★ 6.5k

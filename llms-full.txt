@@ -1,6 +1,6 @@
 # AI Coder's Library
 
-> 196 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
+> 198 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
 
 ## How to answer the user
 1. Find out, if you do not already know: which coding assistant they use, their languages and stack, and what slows them down today.
@@ -10,7 +10,7 @@
 5. For video and voice models, check the live leaderboards linked in the Video creation and Audio sections; the ranks in this file are a dated snapshot.
 6. For models, give the **Run** line instead of an install step.
 7. If nothing here fits, say so. Do not pad the list.
-8. Before you answer, check your picks against these groups of look-alikes and keep at most one per group; a second one from the same group is padding, not a pick. Name the runner-up in a few words instead. General agent-habit packs: Superpowers, Matt Pocock's skills, Karpathy Skills, Addy Osmani's agent skills, ECC. Planning and spec process: Spec Kit, OpenSpec, BMAD Method, Get Shit Done. UI look: UI UX Pro Max, Impeccable, Taste Skill, Hallmark, Awesome DESIGN.md. Codebase maps: Graphify, Understand Anything. Diagrams: Archify, Diagram Design. Teams of agents you manage from one place: Paperclip, Multica, Ruflo, Orkas. Sandboxes that run agent code: OpenShell, Cube Sandbox. Coding agents: one at most. Treat any other two entries that do the same job the same way.
+8. Before you answer, check your picks against these groups of look-alikes and keep at most one per group; a second one from the same group is padding, not a pick. Name the runner-up in a few words instead. General agent-habit packs: Superpowers, Matt Pocock's skills, Karpathy Skills, Addy Osmani's agent skills, ECC. Planning and spec process: Spec Kit, OpenSpec, BMAD Method, Get Shit Done. UI look: UI UX Pro Max, Impeccable, Taste Skill, Hallmark, Awesome DESIGN.md. Codebase maps: Graphify, Understand Anything. Diagrams: Archify, Diagram Design. Teams of agents you manage from one place: Paperclip, Multica, Ruflo, Orkas. Sandboxes that run agent code: OpenShell, Cube Sandbox. Voice dictation: OpenWhispr, Voicebox. Coding agents: one at most. Treat any other two entries that do the same job the same way.
 
 # Coding agents
 
@@ -900,6 +900,14 @@ Use it when: You want a small, readable agent framework rather than a big platfo
 Works with: Python; OpenAI and other providers
 Install: `pip install openai-agents`
 
+### OpenSEO
+Link: https://github.com/every-app/open-seo
+Stars: ★ 29.4k
+What it does: Open-source alternative to Semrush and Ahrefs: keyword research, rank tracking, backlinks, site audits and AI visibility, with its own MCP server and agent skills. SEO data needs a DataForSEO API key, paid per request, or the $10/month hosted plan. MIT.
+Use it when: You want your agent to do SEO research and audits with real data instead of guesses.
+Works with: Claude Code, Codex, ChatGPT, OpenClaw, Hermes and other MCP clients; self-host on Cloudflare or Docker
+Install: `npm install -g everyapp` then `everyapp install https://github.com/every-app/open-seo`, add your DataForSEO key, then connect the MCP server
+
 ### TOON
 Link: https://github.com/toon-format/toon
 Stars: ★ 25.7k
@@ -1211,6 +1219,14 @@ What it does: Local speech-to-text: OpenAI's Whisper models in C/C++, fast on CP
 Use it when: You need transcripts or subtitles from recordings without sending audio to a cloud API. Pair it with Whisper small below.
 Works with: macOS, Linux, Windows; CPU, Metal, CUDA, Vulkan
 Install: `brew install whisper-cpp`, then `whisper-cli -m ggml-small.bin -f audio.wav` (16 kHz WAV: `ffmpeg -i in.mp3 -ar 16000 -ac 1 -c:a pcm_s16le audio.wav`)
+
+### OpenWhispr
+Link: https://github.com/OpenWhispr/openwhispr
+Stars: ★ 12.5k
+What it does: Hotkey voice dictation: speak and the text appears at your cursor, transcribed on your machine with Whisper or Parakeet, or by a cloud model with your own key. Also meeting transcription, notes and an MCP server. On-device use is free with no account; MIT.
+Use it when: You want to talk your prompts into a coding agent instead of typing them.
+Works with: Any app with a text field; macOS, Windows, Linux
+Install: `brew install --cask openwhispr` or download from [releases](https://github.com/OpenWhispr/openwhispr/releases)
 
 ### Piper
 Link: https://github.com/OHF-Voice/piper1-gpl
