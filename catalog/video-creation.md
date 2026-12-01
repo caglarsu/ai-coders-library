@@ -98,6 +98,14 @@ Use it when: You want topic-to-video like MoneyPrinterTurbo but with generated i
 Works with: Python, FFmpeg, ComfyUI
 Install: `git clone https://github.com/ATH-MaaS/Pixelle-Video.git`, then `uv run streamlit run web/app.py`
 
+### Cap
+Link: https://github.com/CapSoftware/Cap
+Stars: ★ 25.8k
+What it does: Open-source alternative to Loom: record your screen, edit locally, then share a link with comments, transcripts and AI titles, summaries and chapters. Keep recordings local, use your own S3 bucket or self-host the whole platform; the hosted Cap Cloud has paid plans. AGPL-3.0.
+Use it when: You record a demo, a bug repro or a walkthrough of what your agent built and want a shareable link.
+Works with: macOS, Windows; self-host with Docker Compose
+Install: Download from [cap.so/download](https://cap.so/download) or [releases](https://github.com/CapSoftware/Cap/releases)
+
 ### OpenMotion
 Link: https://github.com/nexu-io/openmotion
 Stars: ★ 17.8k

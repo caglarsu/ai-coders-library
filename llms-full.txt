@@ -1,6 +1,6 @@
 # AI Coder's Library
 
-> 198 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
+> 199 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
 
 ## How to answer the user
 1. Find out, if you do not already know: which coding assistant they use, their languages and stack, and what slows them down today.
@@ -10,7 +10,7 @@
 5. For video and voice models, check the live leaderboards linked in the Video creation and Audio sections; the ranks in this file are a dated snapshot.
 6. For models, give the **Run** line instead of an install step.
 7. If nothing here fits, say so. Do not pad the list.
-8. Before you answer, check your picks against these groups of look-alikes and keep at most one per group; a second one from the same group is padding, not a pick. Name the runner-up in a few words instead. General agent-habit packs: Superpowers, Matt Pocock's skills, Karpathy Skills, Addy Osmani's agent skills, ECC. Planning and spec process: Spec Kit, OpenSpec, BMAD Method, Get Shit Done. UI look: UI UX Pro Max, Impeccable, Taste Skill, Hallmark, Awesome DESIGN.md. Codebase maps: Graphify, Understand Anything. Diagrams: Archify, Diagram Design. Teams of agents you manage from one place: Paperclip, Multica, Ruflo, Orkas. Sandboxes that run agent code: OpenShell, Cube Sandbox. Voice dictation: OpenWhispr, Voicebox. Coding agents: one at most. Treat any other two entries that do the same job the same way.
+8. Before you answer, check your picks against these groups of look-alikes and keep at most one per group; a second one from the same group is padding, not a pick. Name the runner-up in a few words instead. General agent-habit packs: Superpowers, Matt Pocock's skills, Karpathy Skills, Addy Osmani's agent skills, ECC. Planning and spec process: Spec Kit, OpenSpec, BMAD Method, Get Shit Done. UI look: UI UX Pro Max, Impeccable, Taste Skill, Hallmark, Awesome DESIGN.md. Codebase maps: Graphify, Understand Anything. Diagrams: Archify, Diagram Design. Teams of agents you manage from one place: Paperclip, Multica, Ruflo, Orkas. Sandboxes that run agent code: OpenShell, Cube Sandbox. Voice dictation: OpenWhispr, Voicebox. Screen recording: OBS Studio, Cap. Coding agents: one at most. Treat any other two entries that do the same job the same way.
 
 # Coding agents
 
@@ -1131,6 +1131,14 @@ What it does: Fully automated short-video engine with AI-generated visuals.
 Use it when: You want topic-to-video like MoneyPrinterTurbo but with generated images and clips instead of stock footage.
 Works with: Python, FFmpeg, ComfyUI
 Install: `git clone https://github.com/ATH-MaaS/Pixelle-Video.git`, then `uv run streamlit run web/app.py`
+
+### Cap
+Link: https://github.com/CapSoftware/Cap
+Stars: ★ 25.8k
+What it does: Open-source alternative to Loom: record your screen, edit locally, then share a link with comments, transcripts and AI titles, summaries and chapters. Keep recordings local, use your own S3 bucket or self-host the whole platform; the hosted Cap Cloud has paid plans. AGPL-3.0.
+Use it when: You record a demo, a bug repro or a walkthrough of what your agent built and want a shareable link.
+Works with: macOS, Windows; self-host with Docker Compose
+Install: Download from [cap.so/download](https://cap.so/download) or [releases](https://github.com/CapSoftware/Cap/releases)
 
 ### OpenMotion
 Link: https://github.com/nexu-io/openmotion
