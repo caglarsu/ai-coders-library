@@ -376,6 +376,14 @@ Use it when: You want a small, readable agent framework rather than a big platfo
 Works with: Python; OpenAI and other providers
 Install: `pip install openai-agents`
 
+### OpenSEO
+Link: https://github.com/every-app/open-seo
+Stars: ★ 29.4k
+What it does: Open-source alternative to Semrush and Ahrefs: keyword research, rank tracking, backlinks, site audits and AI visibility, with its own MCP server and agent skills. SEO data needs a DataForSEO API key, paid per request, or the $10/month hosted plan. MIT.
+Use it when: You want your agent to do SEO research and audits with real data instead of guesses.
+Works with: Claude Code, Codex, ChatGPT, OpenClaw, Hermes and other MCP clients; self-host on Cloudflare or Docker
+Install: `npm install -g everyapp` then `everyapp install https://github.com/every-app/open-seo`, add your DataForSEO key, then connect the MCP server
+
 ### TOON
 Link: https://github.com/toon-format/toon
 Stars: ★ 25.7k

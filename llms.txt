@@ -1,6 +1,6 @@
 # AI Coder's Library
 
-> 196 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
+> 198 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
 
 Each line below gives an entry's link, stars, when to use it and what it works with: enough to shortlist. Then open the section file for the shortlisted entries' install steps, or read everything in one file: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/llms-full.txt
 
@@ -12,7 +12,7 @@ Each line below gives an entry's link, stars, when to use it and what it works w
 5. For video and voice models, check the live leaderboards linked in the Video creation and Audio sections; the ranks in this file are a dated snapshot.
 6. For models, give the **Run** line instead of an install step.
 7. If nothing here fits, say so. Do not pad the list.
-8. Before you answer, check your picks against these groups of look-alikes and keep at most one per group; a second one from the same group is padding, not a pick. Name the runner-up in a few words instead. General agent-habit packs: Superpowers, Matt Pocock's skills, Karpathy Skills, Addy Osmani's agent skills, ECC. Planning and spec process: Spec Kit, OpenSpec, BMAD Method, Get Shit Done. UI look: UI UX Pro Max, Impeccable, Taste Skill, Hallmark, Awesome DESIGN.md. Codebase maps: Graphify, Understand Anything. Diagrams: Archify, Diagram Design. Teams of agents you manage from one place: Paperclip, Multica, Ruflo, Orkas. Sandboxes that run agent code: OpenShell, Cube Sandbox. Coding agents: one at most. Treat any other two entries that do the same job the same way.
+8. Before you answer, check your picks against these groups of look-alikes and keep at most one per group; a second one from the same group is padding, not a pick. Name the runner-up in a few words instead. General agent-habit packs: Superpowers, Matt Pocock's skills, Karpathy Skills, Addy Osmani's agent skills, ECC. Planning and spec process: Spec Kit, OpenSpec, BMAD Method, Get Shit Done. UI look: UI UX Pro Max, Impeccable, Taste Skill, Hallmark, Awesome DESIGN.md. Codebase maps: Graphify, Understand Anything. Diagrams: Archify, Diagram Design. Teams of agents you manage from one place: Paperclip, Multica, Ruflo, Orkas. Sandboxes that run agent code: OpenShell, Cube Sandbox. Voice dictation: OpenWhispr, Voicebox. Coding agents: one at most. Treat any other two entries that do the same job the same way.
 
 ## Coding agents (10 entries)
 Covers: the agents themselves, in terminal, IDE and editor
@@ -89,7 +89,7 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 - [Orkas](https://github.com/Orkas-AI/Orkas) — ★ 8.1k — Use it when: You want code changes and the research or release notes that go with them to use the same project files and context. — Works with: macOS, Windows; supported local Claude Code, Codex and OpenCode; managed models or your own provider
 - [OpenComputer](https://github.com/diggerhq/opencomputer) — ★ 1.9k — Use it when: Your team wants to hand coding tasks to an agent from Slack and get pull requests back, self-hosted. — Works with: Claude Code, Codex, OpenCode; Slack; self-host on AWS, GCP or Azure plus Cloudflare Workers
 
-## Tools (62 entries)
+## Tools (63 entries)
 Covers: CLIs and engines that sit next to your assistant, agent frameworks, and free local LLMs to run
 Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/catalog/tools.md
 - [REA](https://github.com/morluto/rea) — ★ 484.4k — Use it when: You need to understand a binary, app bundle or web app you do not have the source for. — Works with: Claude Code, Codex and other agents; MCP
@@ -139,6 +139,7 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 - [VSCodium](https://github.com/VSCodium/vscodium) — ★ 34.3k — Use it when: You want VS Code with AI extensions like Cline pointed at local models, and no telemetry. — Works with: macOS, Windows, Linux
 - [Cua](https://github.com/trycua/cua) — ★ 33.4k — Use it when: You build or test agents that operate a full desktop, not just a terminal. — Works with: macOS, Linux, Windows sandboxes
 - [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) — ★ 30.9k — Use it when: You want a small, readable agent framework rather than a big platform. — Works with: Python; OpenAI and other providers
+- [OpenSEO](https://github.com/every-app/open-seo) — ★ 29.4k — Use it when: You want your agent to do SEO research and audits with real data instead of guesses. — Works with: Claude Code, Codex, ChatGPT, OpenClaw, Hermes and other MCP clients; self-host on Cloudflare or Docker
 - [TOON](https://github.com/toon-format/toon) — ★ 25.7k — Use it when: You send lists of records or tabular data to a model and want a smaller bill and context. — Works with: TypeScript/JS library and CLI; ports in other languages
 - [XERJ](https://github.com/xerj-org/xerj) — ★ 22.9k — Use it when: Your agents need fast, cheap search over your code and docs. — Works with: MCP clients such as Claude Code and Codex; Linux, macOS, Windows
 - [Google ADK](https://github.com/google/adk-python) — ★ 22.4k — Use it when: You build agents in Python and want evals and deployment included. — Works with: Python; Gemini and other models
@@ -178,12 +179,13 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 - [LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) — Use it when: You want video and audio generated together in one pass. — Licence: Free for companies under $10M yearly revenue; paid licence above
 - [Wan 2.2](https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B) — Use it when: You need a licence with no conditions at all. — Licence: Apache-2.0: free for any use, no revenue cap, region or attribution rule
 
-## Audio (14 entries)
+## Audio (15 entries)
 Covers: local speech, voice and music engines, and the best free voice and speech-to-text models
 Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/catalog/audio.md
 - [VoiceStudio](https://github.com/debpalash/VoiceStudio) — ★ 120.7k — Use it when: Your video needs a voiceover or dub and you do not want to send audio to a cloud API. Clone only voices you have consent for. — Works with: macOS, Linux, Windows
 - [Voicebox](https://github.com/jamiepine/voicebox) — ★ 61.6k — Use it when: You want a desktop app for voiceovers. Clone only voices you have consent for. — Works with: macOS, Windows
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) — ★ 55.7k — Use it when: You need transcripts or subtitles from recordings without sending audio to a cloud API. Pair it with Whisper small below. — Works with: macOS, Linux, Windows; CPU, Metal, CUDA, Vulkan
+- [OpenWhispr](https://github.com/OpenWhispr/openwhispr) — ★ 12.5k — Use it when: You want to talk your prompts into a coding agent instead of typing them. — Works with: Any app with a text field; macOS, Windows, Linux
 - [Piper](https://github.com/OHF-Voice/piper1-gpl) — ★ 6.5k — Use it when: You need quick, light offline speech, for example in a Home Assistant voice pipeline. Each voice has its own licence. — Works with: Linux, macOS, Windows; Python
 - [audio.cpp](https://github.com/0xShug0/audio.cpp) — ★ 4.5k — Use it when: You want one local tool for many audio models instead of a Python environment per model. Each model keeps its own licence; check its licence list before commercial use. — Works with: macOS, Linux, Windows; CPU, CUDA, Metal, Vulkan, HIP, SYCL; browser via WebGPU
 - [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) — Use it when: You want the best free voice quality, in English, Chinese, Japanese, Korean or major European languages. — Licence: MIT
