@@ -18,7 +18,7 @@ Start: Read on GitHub
 
 ### AI Agents for Beginners
 Link: https://github.com/microsoft/ai-agents-for-beginners
-Stars: ★ 81.6k
+Stars: ★ 81.7k
 What it does: Microsoft's 18-lesson course on building AI agents.
 Use it when: You are new to building agents.
 Works with: Python
@@ -34,7 +34,7 @@ Start: aiengineeringfromscratch.com, or `npx skills add rohitg00/ai-engineering-
 
 ### Learn Claude Code
 Link: https://github.com/shareAI-lab/learn-claude-code
-Stars: ★ 81.2k
+Stars: ★ 81.3k
 What it does: Builds a nano Claude Code-like agent harness from zero, step by step.
 Use it when: You want to understand how coding agents work inside.
 Works with: Python
@@ -42,7 +42,7 @@ Start: Read on GitHub
 
 ### Awesome Claude Skills
 Link: https://github.com/ComposioHQ/awesome-claude-skills
-Stars: ★ 80.9k
+Stars: ★ 81k
 What it does: Curated list of Claude skills and resources.
 Use it when: You are looking for a skill this library does not list.
 Works with: Claude Code
@@ -50,7 +50,7 @@ Start: Read on GitHub
 
 ### Prompt Engineering Guide
 Link: https://github.com/dair-ai/Prompt-Engineering-Guide
-Stars: ★ 80.5k
+Stars: ★ 80.6k
 What it does: Guides and papers on prompting, context engineering, RAG and agents.
 Use it when: You want the techniques behind good prompts and context.
 Works with: Any model
