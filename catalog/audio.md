@@ -4,7 +4,7 @@ Local speech, voice and music: engines that run audio models, and the best free 
 
 ### VoiceStudio
 Link: https://github.com/debpalash/VoiceStudio
-Stars: ★ 122.4k
+Stars: ★ 123.2k
 What it does: Fully local voice cloning, voice design and video dubbing. AGPL.
 Use it when: Your video needs a voiceover or dub and you do not want to send audio to a cloud API. Clone only voices you have consent for.
 Works with: macOS, Linux, Windows
@@ -28,7 +28,7 @@ Install: `brew install whisper-cpp`, then `whisper-cli -m ggml-small.bin -f audi
 
 ### OpenWhispr
 Link: https://github.com/OpenWhispr/openwhispr
-Stars: ★ 12.6k
+Stars: ★ 12.7k
 What it does: Hotkey voice dictation: speak and the text appears at your cursor, transcribed on your machine with Whisper or Parakeet, or by a cloud model with your own key. Also meeting transcription, notes and an MCP server. On-device use is free with no account; MIT.
 Use it when: You want to talk your prompts into a coding agent instead of typing them.
 Works with: Any app with a text field; macOS, Windows, Linux
