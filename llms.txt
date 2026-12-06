@@ -17,72 +17,72 @@ Each line below gives an entry's link, stars, when to use it and what it works w
 ## Coding agents (10 entries)
 Covers: the agents themselves, in terminal, IDE and editor
 Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/catalog/coding-agents.md
-- [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) — ★ 291.1k — Use it when: You use DeepSeek models and want their official agent. — Works with: DeepSeek and other providers
-- [OpenCode](https://github.com/anomalyco/opencode) — ★ 231.2k — Use it when: You want a Claude Code-style agent without being tied to one vendor. — Works with: Any provider, local models
-- [Claude Code](https://github.com/anthropics/claude-code) — ★ 158.2k — Use it when: You want the agent most skills in this library are built for. Needs a Claude plan or API key. — Works with: macOS, Linux, Windows
+- [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) — ★ 291.5k — Use it when: You use DeepSeek models and want their official agent. — Works with: DeepSeek and other providers
+- [OpenCode](https://github.com/anomalyco/opencode) — ★ 231.3k — Use it when: You want a Claude Code-style agent without being tied to one vendor. — Works with: Any provider, local models
+- [Claude Code](https://github.com/anthropics/claude-code) — ★ 158.3k — Use it when: You want the agent most skills in this library are built for. Needs a Claude plan or API key. — Works with: macOS, Linux, Windows
 - [Codex](https://github.com/openai/codex) — ★ 137.4k — Use it when: You use ChatGPT or OpenAI models. Needs a ChatGPT plan or API key. — Works with: macOS, Linux, Windows
-- [Pi](https://github.com/earendil-works/pi) — ★ 125.7k — Use it when: You want a small agent you can read, extend or build your own on. — Works with: Any provider
+- [Pi](https://github.com/earendil-works/pi) — ★ 125.8k — Use it when: You want a small agent you can read, extend or build your own on. — Works with: Any provider
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) — ★ 109.7k — Use it when: You want a terminal agent with a free tier through a Google account. — Works with: macOS, Linux, Windows
-- [Zed](https://github.com/zed-industries/zed) — ★ 96.4k — Use it when: You want an editor built around AI agents rather than an extension bolted on. — Works with: macOS, Linux, Windows
-- [OpenHands](https://github.com/OpenHands/OpenHands) — ★ 94.9k — Use it when: You want agents that take a whole issue to a pull request in a sandbox. — Works with: Docker; any model provider
+- [Zed](https://github.com/zed-industries/zed) — ★ 96.5k — Use it when: You want an editor built around AI agents rather than an extension bolted on. — Works with: macOS, Linux, Windows
+- [OpenHands](https://github.com/OpenHands/OpenHands) — ★ 95k — Use it when: You want agents that take a whole issue to a pull request in a sandbox. — Works with: Docker; any model provider
 - [Cline](https://github.com/cline/cline) — ★ 72.1k — Use it when: You want an agent inside VS Code that asks before each action, with your own API keys. — Works with: VS Code, JetBrains, CLI
-- [Goose](https://github.com/aaif-goose/goose) — ★ 57.3k — Use it when: You want a general local agent with MCP extensions beyond coding. — Works with: Any provider; desktop app and CLI
+- [Goose](https://github.com/aaif-goose/goose) — ★ 57.4k — Use it when: You want a general local agent with MCP extensions beyond coding. — Works with: Any provider; desktop app and CLI
 
 ## Skills (38 entries)
 Covers: skill packs and plugins that change how your coding assistant works
 Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/catalog/skills.md
-- [Matt Pocock's skills](https://github.com/mattpocock/skills) — ★ 340k — Use it when: You want battle-tested everyday skills from a well-known TypeScript educator. — Works with: Claude Code, Codex
-- [Superpowers](https://github.com/obra/superpowers) — ★ 333.1k — Use it when: Your assistant jumps straight to code, skips tests, or says "fixed" without checking. — Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor
-- [ECC](https://github.com/affaan-m/ECC) — ★ 316.8k — Use it when: You want one install that tunes your whole agent setup rather than single skills. — Works with: Claude Code, Codex, OpenCode, Cursor
-- [Karpathy Skills](https://github.com/multica-ai/andrej-karpathy-skills) — ★ 238.7k — Use it when: You want a single drop-in file that makes the agent more careful. — Works with: Claude Code and any agent that reads CLAUDE.md
-- [Ponytail](https://github.com/DietrichGebert/ponytail) — ★ 205.2k — Use it when: Your assistant over-engineers: extra abstractions, new dependencies, boilerplate "for later". — Works with: Claude Code, Codex
-- [Anthropic Skills](https://github.com/anthropics/skills) — ★ 204.6k — Use it when: You want the reference skills, or a template for writing your own. — Works with: Claude Code, Claude apps, API
-- [Agency Agents](https://github.com/msitarzewski/agency-agents) — ★ 173.2k — Use it when: You want a specialist subagent for a job your coding agent handles poorly as a generalist. — Works with: Claude Code, Codex, Cursor, Gemini CLI, Copilot, OpenCode, Aider, Windsurf and more
-- [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — ★ 159.1k — Use it when: Your agent's interfaces look amateur and you want design rules applied. — Works with: Claude Code and other agents
-- [Graphify](https://github.com/Graphify-Labs/graphify) — ★ 157.3k — Use it when: Your repo is large and the agent burns tokens grepping and reading files to find its way. — Works with: Claude Code, Cursor, Codex, Gemini CLI
-- [Spec Kit](https://github.com/github/spec-kit) — ★ 153.9k — Use it when: Your agent drifts on larger features and you want a spec it must follow. — Works with: Copilot, Claude Code, Gemini CLI and others
-- [gstack](https://github.com/garrytan/gstack) — ★ 142.6k — Use it when: You ship a product alone and want product, design, QA and release roles, not just a coder. — Works with: Claude Code (others partly); needs Git and Bun
-- [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) — ★ 134.1k — Use it when: You want your agent to build UI in a specific, consistent visual style. — Works with: Any agent
-- [Taste Skill](https://github.com/Leonxlnx/taste-skill) — ★ 125.8k — Use it when: You want pages that do not look like generic AI output. — Works with: Claude Code and other agents
-- [Caveman](https://github.com/JuliusBrussee/caveman) — ★ 125k — Use it when: You want to cut token spend and wordy replies. — Works with: Claude Code, Codex and other agents
-- [Addy Osmani's agent skills](https://github.com/addyosmani/agent-skills) — ★ 122.8k — Use it when: You want a broad, well-maintained set of engineering habits for your agent. — Works with: Claude Code, Codex, Cursor and others
-- [Impeccable](https://github.com/pbakaus/impeccable) — ★ 122.3k — Use it when: Your agent builds UI that looks generic and you want it to look designed. — Works with: Claude Code and other agents; Chrome or Edge for page scans
-- [Archify](https://github.com/tt-a1i/archify) — ★ 103.5k — Use it when: You need architecture, sequence or data-flow diagrams that are checked before you see them. — Works with: Claude Code, Codex, Cursor, OpenCode, Copilot
-- [Understand Anything](https://github.com/Egonex-AI/Understand-Anything) — ★ 95.5k — Use it when: You are new to a codebase, or onboarding someone, and want to see its architecture. — Works with: Claude Code, Codex, Cursor, Copilot, Gemini CLI
-- [last30days](https://github.com/mvanhorn/last30days-skill) — ★ 80.9k — Use it when: You need to know what people are saying about a tool or topic right now. — Works with: Claude Code and other agents
-- [Diagram Design](https://github.com/cathrynlavery/diagram-design) — ★ 79.4k — Use it when: You want diagrams for docs or a blog that look like they belong there, not like Mermaid. — Works with: Claude Code, Codex, Copilot, Cursor and others
-- [Humanizer](https://github.com/blader/humanizer) — ★ 77.2k — Use it when: Your docs, posts or emails read like a chatbot wrote them. — Works with: Claude Code, Codex and others
+- [Matt Pocock's skills](https://github.com/mattpocock/skills) — ★ 340.9k — Use it when: You want battle-tested everyday skills from a well-known TypeScript educator. — Works with: Claude Code, Codex
+- [Superpowers](https://github.com/obra/superpowers) — ★ 333.6k — Use it when: Your assistant jumps straight to code, skips tests, or says "fixed" without checking. — Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor
+- [ECC](https://github.com/affaan-m/ECC) — ★ 317.4k — Use it when: You want one install that tunes your whole agent setup rather than single skills. — Works with: Claude Code, Codex, OpenCode, Cursor
+- [Karpathy Skills](https://github.com/multica-ai/andrej-karpathy-skills) — ★ 238.9k — Use it when: You want a single drop-in file that makes the agent more careful. — Works with: Claude Code and any agent that reads CLAUDE.md
+- [Ponytail](https://github.com/DietrichGebert/ponytail) — ★ 205.7k — Use it when: Your assistant over-engineers: extra abstractions, new dependencies, boilerplate "for later". — Works with: Claude Code, Codex
+- [Anthropic Skills](https://github.com/anthropics/skills) — ★ 205k — Use it when: You want the reference skills, or a template for writing your own. — Works with: Claude Code, Claude apps, API
+- [Agency Agents](https://github.com/msitarzewski/agency-agents) — ★ 173.3k — Use it when: You want a specialist subagent for a job your coding agent handles poorly as a generalist. — Works with: Claude Code, Codex, Cursor, Gemini CLI, Copilot, OpenCode, Aider, Windsurf and more
+- [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — ★ 159.7k — Use it when: Your agent's interfaces look amateur and you want design rules applied. — Works with: Claude Code and other agents
+- [Graphify](https://github.com/Graphify-Labs/graphify) — ★ 157.6k — Use it when: Your repo is large and the agent burns tokens grepping and reading files to find its way. — Works with: Claude Code, Cursor, Codex, Gemini CLI
+- [Spec Kit](https://github.com/github/spec-kit) — ★ 154.1k — Use it when: Your agent drifts on larger features and you want a spec it must follow. — Works with: Copilot, Claude Code, Gemini CLI and others
+- [gstack](https://github.com/garrytan/gstack) — ★ 142.7k — Use it when: You ship a product alone and want product, design, QA and release roles, not just a coder. — Works with: Claude Code (others partly); needs Git and Bun
+- [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) — ★ 135.4k — Use it when: You want your agent to build UI in a specific, consistent visual style. — Works with: Any agent
+- [Taste Skill](https://github.com/Leonxlnx/taste-skill) — ★ 126.2k — Use it when: You want pages that do not look like generic AI output. — Works with: Claude Code and other agents
+- [Caveman](https://github.com/JuliusBrussee/caveman) — ★ 125.2k — Use it when: You want to cut token spend and wordy replies. — Works with: Claude Code, Codex and other agents
+- [Addy Osmani's agent skills](https://github.com/addyosmani/agent-skills) — ★ 123k — Use it when: You want a broad, well-maintained set of engineering habits for your agent. — Works with: Claude Code, Codex, Cursor and others
+- [Impeccable](https://github.com/pbakaus/impeccable) — ★ 122.8k — Use it when: Your agent builds UI that looks generic and you want it to look designed. — Works with: Claude Code and other agents; Chrome or Edge for page scans
+- [Archify](https://github.com/tt-a1i/archify) — ★ 104.2k — Use it when: You need architecture, sequence or data-flow diagrams that are checked before you see them. — Works with: Claude Code, Codex, Cursor, OpenCode, Copilot
+- [Understand Anything](https://github.com/Egonex-AI/Understand-Anything) — ★ 95.6k — Use it when: You are new to a codebase, or onboarding someone, and want to see its architecture. — Works with: Claude Code, Codex, Cursor, Copilot, Gemini CLI
+- [last30days](https://github.com/mvanhorn/last30days-skill) — ★ 81.3k — Use it when: You need to know what people are saying about a tool or topic right now. — Works with: Claude Code and other agents
+- [Diagram Design](https://github.com/cathrynlavery/diagram-design) — ★ 79.8k — Use it when: You want diagrams for docs or a blog that look like they belong there, not like Mermaid. — Works with: Claude Code, Codex, Copilot, Cursor and others
+- [Humanizer](https://github.com/blader/humanizer) — ★ 77.6k — Use it when: Your docs, posts or emails read like a chatbot wrote them. — Works with: Claude Code, Codex and others
 - [OpenSpec](https://github.com/Fission-AI/OpenSpec) — ★ 76.5k — Use it when: You want specs and change proposals without a heavy process. — Works with: Claude Code, Cursor, Codex and others
-- [CLI-Anything](https://github.com/HKUDS/CLI-Anything) — ★ 71.2k — Use it when: You want your agent to drive an app that has no API or CLI of its own. — Works with: Claude Code, any agent that runs shell commands
-- [Hallmark](https://github.com/Nutlope/hallmark) — ★ 67.1k — Use it when: Your agent builds landing pages or UIs that all look the same. — Works with: Claude Code, Codex, Cursor, OpenCode; Node 18+
-- [i-have-adhd](https://github.com/ayghri/i-have-adhd) — ★ 64.5k — Use it when: Long agent replies lose you, or you want answers you can act on at a glance. — Works with: Claude Code and other agents
-- [Marketing Skills](https://github.com/coreyhaines31/marketingskills) — ★ 64.5k — Use it when: You built the product and now need landing pages, copy and growth work done well. — Works with: Claude Code and other agents
-- [Emil Kowalski's skills](https://github.com/emilkowalski/skills) — ★ 62.9k — Use it when: You want animations and interface details that feel right, not just work. — Works with: Claude Code, Codex, Cursor and other agents that read skills
-- [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills) — ★ 59.7k — Use it when: You write papers or literature reviews and want a guided, checked process. — Works with: Claude Code, claude.ai and Claude Desktop (paid plans)
-- [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) — ★ 59.6k — Use it when: You use an agent for scientific research or data analysis. — Works with: Claude Code, Codex, Gemini CLI, Cursor, Antigravity
-- [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills) — ★ 56.3k — Use it when: You keep notes or docs in Obsidian and want the agent to edit them properly. — Works with: Claude Code and other agents
-- [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) — ★ 56.2k — Use it when: You want a full agile process run by agents, from brief to stories to code. — Works with: Claude Code, Cursor and others
-- [rust-anything](https://github.com/erkamyaman/rust-anything) — ★ 14.2k — Use it when: You want to port a TypeScript or Python CLI, server or library to Rust without breaking it. — Works with: Claude Code; Rust toolchain
+- [CLI-Anything](https://github.com/HKUDS/CLI-Anything) — ★ 71.4k — Use it when: You want your agent to drive an app that has no API or CLI of its own. — Works with: Claude Code, any agent that runs shell commands
+- [Hallmark](https://github.com/Nutlope/hallmark) — ★ 67.6k — Use it when: Your agent builds landing pages or UIs that all look the same. — Works with: Claude Code, Codex, Cursor, OpenCode; Node 18+
+- [i-have-adhd](https://github.com/ayghri/i-have-adhd) — ★ 64.8k — Use it when: Long agent replies lose you, or you want answers you can act on at a glance. — Works with: Claude Code and other agents
+- [Marketing Skills](https://github.com/coreyhaines31/marketingskills) — ★ 64.7k — Use it when: You built the product and now need landing pages, copy and growth work done well. — Works with: Claude Code and other agents
+- [Emil Kowalski's skills](https://github.com/emilkowalski/skills) — ★ 63.1k — Use it when: You want animations and interface details that feel right, not just work. — Works with: Claude Code, Codex, Cursor and other agents that read skills
+- [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills) — ★ 59.8k — Use it when: You write papers or literature reviews and want a guided, checked process. — Works with: Claude Code, claude.ai and Claude Desktop (paid plans)
+- [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) — ★ 59.7k — Use it when: You use an agent for scientific research or data analysis. — Works with: Claude Code, Codex, Gemini CLI, Cursor, Antigravity
+- [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills) — ★ 56.6k — Use it when: You keep notes or docs in Obsidian and want the agent to edit them properly. — Works with: Claude Code and other agents
+- [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) — ★ 56.3k — Use it when: You want a full agile process run by agents, from brief to stories to code. — Works with: Claude Code, Cursor and others
+- [rust-anything](https://github.com/erkamyaman/rust-anything) — ★ 14.6k — Use it when: You want to port a TypeScript or Python CLI, server or library to Rust without breaking it. — Works with: Claude Code; Rust toolchain
 - [Get Shit Done](https://github.com/open-gsd/gsd-core) — ★ 12.1k — Use it when: You want structure for long agent projects without much ceremony. — Works with: Claude Code, OpenCode, Codex, Cursor, Copilot and more
-- [App Store Compliance](https://github.com/mjmirza/app-store-compliance) — ★ 11.2k — Use it when: You are about to submit a mobile app and want to avoid a rejection. — Works with: Any agent that reads files
+- [App Store Compliance](https://github.com/mjmirza/app-store-compliance) — ★ 11.3k — Use it when: You are about to submit a mobile app and want to avoid a rejection. — Works with: Any agent that reads files
 - [OpenFilm](https://github.com/openfilm/openfilm) — ★ 10.4k — Use it when: You want an agent to make a whole video and then change it yourself on a timeline. — Works with: Claude Code, Codex; desktop app for macOS and Windows
-- [hyperresearch](https://github.com/jordan-gibbs/hyperresearch) — ★ 5.2k — Use it when: You want a cited research report from your coding agent instead of a chat answer. — Works with: Claude Code, Codex; Python 3.11+
-- [Blender Skills](https://github.com/EL4CTEO/blender-skills) — ★ 4.9k — Use it when: Your agent builds or edits 3D assets in Blender. — Works with: Claude Code, Codex, OpenCode, Gemini CLI, Copilot, Cursor; Blender 5.2 or newer
+- [hyperresearch](https://github.com/jordan-gibbs/hyperresearch) — ★ 5.3k — Use it when: You want a cited research report from your coding agent instead of a chat answer. — Works with: Claude Code, Codex; Python 3.11+
+- [Blender Skills](https://github.com/EL4CTEO/blender-skills) — ★ 5k — Use it when: Your agent builds or edits 3D assets in Blender. — Works with: Claude Code, Codex, OpenCode, Gemini CLI, Copilot, Cursor; Blender 5.2 or newer
 - [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) — ★ 2k — Use it when: Your AI-made videos look generic and you want motion-designer timing and typography. — Works with: Claude Code and any agent that reads `SKILL.md`; Node 22+, Python 3, ffmpeg, Chrome
 
 ## Agents (15 entries)
 Covers: standalone AI agents you run yourself
 Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/catalog/agents.md
 - [OpenClaw](https://github.com/openclaw/openclaw) — ★ 395.7k — Use it when: You want an always-on agent that does tasks for you outside the editor. — Works with: Any OS; bring your own model
-- [Hermes Agent](https://github.com/NousResearch/hermes-agent) — ★ 268.5k — Use it when: You want an open-source CLI agent and the freedom to pick your own model. — Works with: macOS, Linux; many model providers
-- [Paperclip](https://github.com/paperclipai/paperclip) — ★ 119.6k — Use it when: You run several agents on real business work and need to organise them. — Works with: Claude Code, Codex and others
-- [OpenDesign](https://github.com/nexu-io/open-design) — ★ 111.1k — Use it when: You want design work done by the coding agent you already use, with templates and design systems. — Works with: Claude Code, Codex and other agent CLIs it finds on your machine; macOS, Windows, Linux from source
+- [Hermes Agent](https://github.com/NousResearch/hermes-agent) — ★ 268.7k — Use it when: You want an open-source CLI agent and the freedom to pick your own model. — Works with: macOS, Linux; many model providers
+- [Paperclip](https://github.com/paperclipai/paperclip) — ★ 119.9k — Use it when: You run several agents on real business work and need to organise them. — Works with: Claude Code, Codex and others
+- [OpenDesign](https://github.com/nexu-io/open-design) — ★ 111.2k — Use it when: You want design work done by the coding agent you already use, with templates and design systems. — Works with: Claude Code, Codex and other agent CLIs it finds on your machine; macOS, Windows, Linux from source
 - [MiroFish](https://github.com/666ghj/MiroFish) — ★ 87.7k — Use it when: You want to rehearse how people might react to an event, a policy or a plot. Treat the output as a simulation, not a forecast, and start with short runs: it uses a lot of LLM tokens. — Works with: Any OpenAI-compatible LLM API, Zep Cloud for memory; Docker. [MiroFish-Offline](https://github.com/nikmcfly/MiroFish-Offline) runs it on Ollama and Neo4j instead.
-- [career-ops](https://github.com/career-ops-hq/career-ops) — ★ 86.6k — Use it when: You are job hunting and want your coding assistant to do the legwork. You still press Submit. — Works with: Claude Code, Codex, OpenCode
+- [career-ops](https://github.com/career-ops-hq/career-ops) — ★ 86.7k — Use it when: You are job hunting and want your coding assistant to do the legwork. You still press Submit. — Works with: Claude Code, Codex, OpenCode
 - [Ruflo](https://github.com/ruvnet/ruflo) — ★ 82.9k — Use it when: You want several agents to split up and work through a big task together. — Works with: Claude Code, Codex; Node
-- [AI Job Search](https://github.com/ai-job-search-dev/ai-job-search) — ★ 74.6k — Use it when: You are job hunting and want a structured, local workflow. Keep your copy private: `/setup` writes your personal data into tracked files. — Works with: Claude Code; Python 3.10+, Bun, LaTeX
-- [DeepTutor](https://github.com/HKUDS/DeepTutor) — ★ 65.7k — Use it when: You learn from papers, books or course material and want a tutor that remembers you. — Works with: Hosted and local models; desktop app (macOS, Windows), Docker or pip
-- [Multica](https://github.com/multica-ai/multica) — ★ 59.2k — Use it when: You run several agent CLIs and want one board to give them work and track it. — Works with: Claude Code, Codex and other agent CLIs; desktop app or self-host
+- [AI Job Search](https://github.com/ai-job-search-dev/ai-job-search) — ★ 74.7k — Use it when: You are job hunting and want a structured, local workflow. Keep your copy private: `/setup` writes your personal data into tracked files. — Works with: Claude Code; Python 3.10+, Bun, LaTeX
+- [DeepTutor](https://github.com/HKUDS/DeepTutor) — ★ 65.9k — Use it when: You learn from papers, books or course material and want a tutor that remembers you. — Works with: Hosted and local models; desktop app (macOS, Windows), Docker or pip
+- [Multica](https://github.com/multica-ai/multica) — ★ 59.3k — Use it when: You run several agent CLIs and want one board to give them work and track it. — Works with: Claude Code, Codex and other agent CLIs; desktop app or self-host
 - [nanobot](https://github.com/HKUDS/nanobot) — ★ 50.6k — Use it when: You want your own small assistant on a laptop or cheap server. — Works with: Hosted and local model providers; Python 3.11+
 - [Comp AI CRM](https://github.com/trycompai/crm) — ★ 12.4k — Use it when: You want a self-hosted CRM where an agent keeps records up to date instead of your sales team. — Works with: Self-host on Bun, Postgres and Docker; built for Vercel (AI Gateway, Sandbox)
 - [Cloudflare OS](https://github.com/cloudflare/cloudflare-os) — ★ 11.9k — Use it when: You want to give a whole company safe AI agents and build your own version of it. — Works with: Cloudflare Workers; pnpm
@@ -92,59 +92,59 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 ## Tools (63 entries)
 Covers: CLIs and engines that sit next to your assistant, agent frameworks, and free local LLMs to run
 Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/catalog/tools.md
-- [REA](https://github.com/morluto/rea) — ★ 490.1k — Use it when: You need to understand a binary, app bundle or web app you do not have the source for. — Works with: Claude Code, Codex and other agents; MCP
-- [Firecrawl](https://github.com/firecrawl/firecrawl) — ★ 217k — Use it when: Your agent needs reliable web pages, search results or site crawls as input. — Works with: Any agent; CLI, API, MCP
-- [n8n](https://github.com/n8n-io/n8n) — ★ 213.2k — Use it when: You want to wire AI into business workflows visually. — Works with: Self-host or cloud
-- [MarkItDown](https://github.com/microsoft/markitdown) — ★ 199.9k — Use it when: You need to feed office documents to an agent. — Works with: Python; MCP
-- [Ollama](https://github.com/ollama/ollama) — ★ 189.2k — Use it when: You want a local model for privacy, offline work or zero API cost. — Works with: macOS, Linux, Windows
+- [REA](https://github.com/morluto/rea) — ★ 491k — Use it when: You need to understand a binary, app bundle or web app you do not have the source for. — Works with: Claude Code, Codex and other agents; MCP
+- [Firecrawl](https://github.com/firecrawl/firecrawl) — ★ 217.4k — Use it when: Your agent needs reliable web pages, search results or site crawls as input. — Works with: Any agent; CLI, API, MCP
+- [n8n](https://github.com/n8n-io/n8n) — ★ 213.3k — Use it when: You want to wire AI into business workflows visually. — Works with: Self-host or cloud
+- [MarkItDown](https://github.com/microsoft/markitdown) — ★ 200k — Use it when: You need to feed office documents to an agent. — Works with: Python; MCP
+- [Ollama](https://github.com/ollama/ollama) — ★ 189.3k — Use it when: You want a local model for privacy, offline work or zero API cost. — Works with: macOS, Linux, Windows
 - [Dify](https://github.com/langgenius/dify) — ★ 162.5k — Use it when: You want to build and host an LLM app without writing a backend. — Works with: Self-host or cloud
-- [Open WebUI](https://github.com/open-webui/open-webui) — ★ 160.3k — Use it when: You want a ChatGPT-style front end for your local models, for yourself or a team. — Works with: Ollama, llama.cpp server, vLLM, LiteLLM and other OpenAI-compatible APIs; Docker or pip
-- [CC Switch](https://github.com/farion1231/cc-switch) — ★ 159.3k — Use it when: You switch between agents or model providers often. — Works with: macOS, Windows, Linux
-- [Orca](https://github.com/stablyai/orca) — ★ 157.5k — Use it when: You want many agents working in parallel without paying for API usage. — Works with: Claude Code, Codex, Grok and others
-- [llama.cpp](https://github.com/ggml-org/llama.cpp) — ★ 137.4k — Use it when: You want maximum control and speed running local models. — Works with: CPU, CUDA, Metal, Vulkan
-- [Browser Use](https://github.com/browser-use/browser-use) — ★ 122.8k — Use it when: You build an app or script where an AI drives a browser. — Works with: Python
-- [claude-mem](https://github.com/thedotmack/claude-mem) — ★ 121.8k — Use it when: Your agent forgets everything between sessions. — Works with: Claude Code and other agents
-- [Agent-Reach](https://github.com/Panniantong/Agent-Reach) — ★ 117.3k — Use it when: Your agent needs social and video sites as sources. — Works with: Claude Code and other agents
-- [Playwright](https://github.com/microsoft/playwright) — ★ 101.8k — Use it when: You want your agent to write and run real end-to-end tests. — Works with: Node, Python, Java, .NET
+- [Open WebUI](https://github.com/open-webui/open-webui) — ★ 160.4k — Use it when: You want a ChatGPT-style front end for your local models, for yourself or a team. — Works with: Ollama, llama.cpp server, vLLM, LiteLLM and other OpenAI-compatible APIs; Docker or pip
+- [CC Switch](https://github.com/farion1231/cc-switch) — ★ 159.4k — Use it when: You switch between agents or model providers often. — Works with: macOS, Windows, Linux
+- [Orca](https://github.com/stablyai/orca) — ★ 159.4k — Use it when: You want many agents working in parallel without paying for API usage. — Works with: Claude Code, Codex, Grok and others
+- [llama.cpp](https://github.com/ggml-org/llama.cpp) — ★ 137.8k — Use it when: You want maximum control and speed running local models. — Works with: CPU, CUDA, Metal, Vulkan
+- [Browser Use](https://github.com/browser-use/browser-use) — ★ 122.9k — Use it when: You build an app or script where an AI drives a browser. — Works with: Python
+- [claude-mem](https://github.com/thedotmack/claude-mem) — ★ 121.9k — Use it when: Your agent forgets everything between sessions. — Works with: Claude Code and other agents
+- [Agent-Reach](https://github.com/Panniantong/Agent-Reach) — ★ 117.5k — Use it when: Your agent needs social and video sites as sources. — Works with: Claude Code and other agents
+- [Playwright](https://github.com/microsoft/playwright) — ★ 101.9k — Use it when: You want your agent to write and run real end-to-end tests. — Works with: Node, Python, Java, .NET
 - [Odysseus](https://github.com/odysseus-dev/odysseus) — ★ 96.2k — Use it when: You want one private place for AI chat, research and personal admin, on your own server. — Works with: Ollama and API models, MCP; Docker
 - [RAGFlow](https://github.com/infiniflow/ragflow) — ★ 95.2k — Use it when: You need answers grounded in your own documents, with sources, at more than toy scale. — Works with: Hosted and local models; Docker. Plan on 4 CPU cores, 16 GB RAM and 50 GB of disk
-- [Home Assistant](https://github.com/home-assistant/core) — ★ 92.7k — Use it when: You want voice control and automations at home with no cloud, driven by your own models. — Works with: Home Assistant OS, Docker; Ollama
-- [MCP reference servers](https://github.com/modelcontextprotocol/servers) — ★ 92.5k — Use it when: You want trusted basic MCP servers, or examples for writing your own. — Works with: Any MCP client
-- [T3 Code](https://github.com/pingdotgg/t3code) — ★ 89.9k — Use it when: You want to check on or steer your agents when you are away from your desk. — Works with: Claude Code, Codex
-- [RTK](https://github.com/rtk-ai/rtk) — ★ 88.8k — Use it when: Your agent burns context on noisy command output. — Works with: Any agent that runs shell commands
-- [Crawl4AI](https://github.com/unclecode/crawl4ai) — ★ 88.5k — Use it when: Your agent needs web pages as clean input and you want to self-host. — Works with: Python; MCP
-- [PPT Master](https://github.com/hugohe3/ppt-master) — ★ 82.5k — Use it when: You need editable decks from reports or notes. — Works with: Claude Code (tested most), Codex and other agents; Python 3.10+
+- [Home Assistant](https://github.com/home-assistant/core) — ★ 92.8k — Use it when: You want voice control and automations at home with no cloud, driven by your own models. — Works with: Home Assistant OS, Docker; Ollama
+- [MCP reference servers](https://github.com/modelcontextprotocol/servers) — ★ 92.6k — Use it when: You want trusted basic MCP servers, or examples for writing your own. — Works with: Any MCP client
+- [T3 Code](https://github.com/pingdotgg/t3code) — ★ 90.7k — Use it when: You want to check on or steer your agents when you are away from your desk. — Works with: Claude Code, Codex
+- [RTK](https://github.com/rtk-ai/rtk) — ★ 88.9k — Use it when: Your agent burns context on noisy command output. — Works with: Any agent that runs shell commands
+- [Crawl4AI](https://github.com/unclecode/crawl4ai) — ★ 88.6k — Use it when: Your agent needs web pages as clean input and you want to self-host. — Works with: Python; MCP
+- [PPT Master](https://github.com/hugohe3/ppt-master) — ★ 82.7k — Use it when: You need editable decks from reports or notes. — Works with: Claude Code (tested most), Codex and other agents; Python 3.10+
 - [AFFiNE](https://github.com/toeverything/AFFiNE) — ★ 82.5k — Use it when: You want notes and planning boards that stay on your own disk, or a self-hosted workspace. — Works with: macOS, Windows, Linux, web; self-host
+- [Headroom](https://github.com/headroomlabs-ai/headroom) — ★ 81.6k — Use it when: You want fewer tokens per agent turn without losing accuracy. — Works with: Python; coding agents
 - [screenshot-to-code](https://github.com/abi/screenshot-to-code) — ★ 81.6k — Use it when: You have a design image and want a coded starting point. — Works with: Docker; Claude, GPT and Gemini
-- [Headroom](https://github.com/headroomlabs-ai/headroom) — ★ 81.5k — Use it when: You want fewer tokens per agent turn without losing accuracy. — Works with: Python; coding agents
-- [Unsloth](https://github.com/unslothai/unsloth) — ★ 81k — Use it when: You want an open model tuned on your own data, on your own GPU or free Colab. — Works with: NVIDIA GPUs, Colab; exports GGUF for Ollama and llama.cpp
+- [Unsloth](https://github.com/unslothai/unsloth) — ★ 81.5k — Use it when: You want an open model tuned on your own data, on your own GPU or free Colab. — Works with: NVIDIA GPUs, Colab; exports GGUF for Ollama and llama.cpp
 - [CodeGraph](https://github.com/colbymchenry/codegraph) — ★ 79.6k — Use it when: Your agent spends many turns searching a large codebase. — Works with: Claude Code, Codex, Gemini, Cursor, OpenCode and others
 - [Docling](https://github.com/docling-project/docling) — ★ 71.5k — Use it when: You need accurate structure from complex PDFs, not just text. — Works with: Python; MCP
 - [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) — ★ 71.3k — Use it when: You want multi-agent, multi-model runs from one command. — Works with: Claude, OpenAI and other providers; macOS, Linux, Windows
 - [Mem0](https://github.com/mem0ai/mem0) — ★ 70.1k — Use it when: You build an AI product that should remember users across conversations. — Works with: Python, Node; CLI
-- [Context7](https://github.com/upstash/context7) — ★ 65.9k — Use it when: Your agent writes code against outdated APIs. — Works with: Claude Code, Cursor, Codex and others; MCP
-- [Hindsight](https://github.com/vectorize-io/hindsight) — ★ 65.1k — Use it when: Your agent should remember users and lessons across sessions. — Works with: 25+ LLM providers including Ollama; Python, TypeScript, MCP, coding agents
-- [LiteLLM](https://github.com/BerriAI/litellm) — ★ 64.5k — Use it when: Your app or team uses several model providers. — Works with: Python SDK, proxy server
-- [CrewAI](https://github.com/crewAIInc/crewAI) — ★ 61.5k — Use it when: You build an app where several agents split up a job. — Works with: Python; most model providers and local models
+- [Context7](https://github.com/upstash/context7) — ★ 66k — Use it when: Your agent writes code against outdated APIs. — Works with: Claude Code, Cursor, Codex and others; MCP
+- [Hindsight](https://github.com/vectorize-io/hindsight) — ★ 65.2k — Use it when: Your agent should remember users and lessons across sessions. — Works with: 25+ LLM providers including Ollama; Python, TypeScript, MCP, coding agents
+- [LiteLLM](https://github.com/BerriAI/litellm) — ★ 64.6k — Use it when: Your app or team uses several model providers. — Works with: Python SDK, proxy server
+- [CrewAI](https://github.com/crewAIInc/crewAI) — ★ 61.6k — Use it when: You build an app where several agents split up a job. — Works with: Python; most model providers and local models
+- [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) — ★ 61.2k — Use it when: Your agent needs to debug or profile a page in a real browser. — Works with: Any MCP client
 - [MemPalace](https://github.com/MemPalace/mempalace) — ★ 60.8k — Use it when: You want local, free long-term memory for an agent. — Works with: Claude Code and other agents; Python
-- [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) — ★ 60.8k — Use it when: Your agent needs to debug or profile a page in a real browser. — Works with: Any MCP client
-- [Open Code Review](https://github.com/alibaba/open-code-review) — ★ 58.3k — Use it when: You want automated AI review on every pull request. — Works with: CLI, CI; agent skill
-- [agent-browser](https://github.com/vercel-labs/agent-browser) — ★ 55.6k — Use it when: You want your agent to click through a web app from the shell. — Works with: Any agent that runs shell commands
-- [colibri](https://github.com/JustVugg/colibri) — ★ 54.9k — Use it when: You want to run a frontier open-weights model locally on hardware that cannot hold it in VRAM. — Works with: CUDA, Vulkan, macOS
-- [herdr](https://github.com/herdrdev/herdr) — ★ 54.3k — Use it when: You run several agents at once, or on remote machines, and lose track of which one is waiting on you. — Works with: Claude Code, Codex, Cursor, OpenCode and other terminal agents; macOS, Linux, Windows
-- [Tailscale](https://github.com/tailscale/tailscale) — ★ 40.3k — Use it when: You want to reach your home LLM box, Open WebUI or agents from your laptop or phone, from anywhere. — Works with: macOS, Windows, Linux, iOS, Android
+- [Open Code Review](https://github.com/alibaba/open-code-review) — ★ 58.4k — Use it when: You want automated AI review on every pull request. — Works with: CLI, CI; agent skill
+- [agent-browser](https://github.com/vercel-labs/agent-browser) — ★ 55.7k — Use it when: You want your agent to click through a web app from the shell. — Works with: Any agent that runs shell commands
+- [colibri](https://github.com/JustVugg/colibri) — ★ 55k — Use it when: You want to run a frontier open-weights model locally on hardware that cannot hold it in VRAM. — Works with: CUDA, Vulkan, macOS
+- [herdr](https://github.com/herdrdev/herdr) — ★ 54.4k — Use it when: You run several agents at once, or on remote machines, and lose track of which one is waiting on you. — Works with: Claude Code, Codex, Cursor, OpenCode and other terminal agents; macOS, Linux, Windows
+- [Tailscale](https://github.com/tailscale/tailscale) — ★ 40.4k — Use it when: You want to reach your home LLM box, Open WebUI or agents from your laptop or phone, from anywhere. — Works with: macOS, Windows, Linux, iOS, Android
 - [Vane](https://github.com/ItzCrazyKns/Vane) — ★ 38.4k — Use it when: You want a private Perplexity-style search that can run on local models through Ollama. — Works with: Ollama, OpenAI, Claude, Gemini, Groq; Docker
-- [Frigate](https://github.com/blakeblackshear/frigate) — ★ 38.2k — Use it when: You want camera alerts for people, cars or packages without sending video to a cloud. A GPU or AI accelerator is highly recommended. — Works with: Docker; Home Assistant
+- [Frigate](https://github.com/blakeblackshear/frigate) — ★ 38.3k — Use it when: You want camera alerts for people, cars or packages without sending video to a cloud. A GPU or AI accelerator is highly recommended. — Works with: Docker; Home Assistant
 - [Qdrant](https://github.com/qdrant/qdrant) — ★ 35.9k — Use it when: You build RAG or semantic search and need somewhere to store and query embeddings. — Works with: Docker, Python, JS, Rust, Go clients
+- [Cua](https://github.com/trycua/cua) — ★ 34.5k — Use it when: You build or test agents that operate a full desktop, not just a terminal. — Works with: macOS, Linux, Windows sandboxes
 - [VSCodium](https://github.com/VSCodium/vscodium) — ★ 34.4k — Use it when: You want VS Code with AI extensions like Cline pointed at local models, and no telemetry. — Works with: macOS, Windows, Linux
-- [Cua](https://github.com/trycua/cua) — ★ 34.3k — Use it when: You build or test agents that operate a full desktop, not just a terminal. — Works with: macOS, Linux, Windows sandboxes
 - [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) — ★ 31.1k — Use it when: You want a small, readable agent framework rather than a big platform. — Works with: Python; OpenAI and other providers
-- [OpenSEO](https://github.com/every-app/open-seo) — ★ 29.7k — Use it when: You want your agent to do SEO research and audits with real data instead of guesses. — Works with: Claude Code, Codex, ChatGPT, OpenClaw, Hermes and other MCP clients; self-host on Cloudflare or Docker
+- [OpenSEO](https://github.com/every-app/open-seo) — ★ 29.8k — Use it when: You want your agent to do SEO research and audits with real data instead of guesses. — Works with: Claude Code, Codex, ChatGPT, OpenClaw, Hermes and other MCP clients; self-host on Cloudflare or Docker
 - [TOON](https://github.com/toon-format/toon) — ★ 25.7k — Use it when: You send lists of records or tabular data to a model and want a smaller bill and context. — Works with: TypeScript/JS library and CLI; ports in other languages
-- [XERJ](https://github.com/xerj-org/xerj) — ★ 23.5k — Use it when: Your agents need fast, cheap search over your code and docs. — Works with: MCP clients such as Claude Code and Codex; Linux, macOS, Windows
+- [XERJ](https://github.com/xerj-org/xerj) — ★ 25k — Use it when: Your agents need fast, cheap search over your code and docs. — Works with: MCP clients such as Claude Code and Codex; Linux, macOS, Windows
 - [Google ADK](https://github.com/google/adk-python) — ★ 22.6k — Use it when: You build agents in Python and want evals and deployment included. — Works with: Python; Gemini and other models
 - [OpenShell](https://github.com/ai-openshell/openshell) — ★ 22.3k — Use it when: You let agents run unattended and want them fenced off from the rest of your system. — Works with: Any agent
-- [Pydantic AI](https://github.com/pydantic/pydantic-ai) — ★ 21.5k — Use it when: You need agents whose answers your code can trust as typed data. — Works with: Python; most model providers
+- [Pydantic AI](https://github.com/pydantic/pydantic-ai) — ★ 21.6k — Use it when: You need agents whose answers your code can trust as typed data. — Works with: Python; most model providers
 - [json-render](https://github.com/vercel-labs/json-render) — ★ 20k — Use it when: You want an AI feature that returns UI instead of a paragraph of text. — Works with: React, React Native, shadcn
 - [Coder](https://github.com/coder/coder) — ★ 17.6k — Use it when: Your team wants agents working in governed cloud workspaces instead of laptops. — Works with: Any IDE or agent; Docker, Kubernetes, cloud VMs
 - [Cube Sandbox](https://github.com/TencentCloud/CubeSandbox) — ★ 13.6k — Use it when: You run many agents' code at once and want hardware isolation on your own servers instead of a hosted sandbox. — Works with: Any agent or app using the E2B SDK; x86_64 or ARM64 Linux with KVM
@@ -159,20 +159,20 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 ## Video creation (20 entries)
 Covers: code-driven video, AI video pipelines, and the best free video models
 Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/catalog/video-creation.md
-- [ComfyUI](https://github.com/Comfy-Org/ComfyUI) — ★ 150.1k — Use it when: You want to run open-weights video models on your own GPU, or chain generation steps. — Works with: NVIDIA, AMD, Apple silicon
-- [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) — ★ 147.6k — Use it when: You need many short vertical videos fast and stock footage is acceptable. — Works with: Docker; OpenAI, DeepSeek, Ollama and others
+- [ComfyUI](https://github.com/Comfy-Org/ComfyUI) — ★ 150.2k — Use it when: You want to run open-weights video models on your own GPU, or chain generation steps. — Works with: NVIDIA, AMD, Apple silicon
+- [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) — ★ 147.8k — Use it when: You need many short vertical videos fast and stock footage is acceptable. — Works with: Docker; OpenAI, DeepSeek, Ollama and others
 - [OpenCut](https://github.com/OpenCut-app/OpenCut) — ★ 99.9k — Use it when: You want a free, simple editor for cutting and captioning clips. — Works with: Browser; self-hostable
-- [Manim](https://github.com/3b1b/manim) — ★ 97.3k — Use it when: You explain an algorithm or concept and want exact, code-defined animation. — Works with: Python
-- [HyperFrames](https://github.com/heygen-com/hyperframes) — ★ 96.1k — Use it when: You want Claude Code or Codex to make promos, explainers or captioned clips from a prompt, a URL or your footage. — Works with: Claude Code, Codex; Node
-- [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) — ★ 85.7k — Use it when: You want an agent to run a whole production: script, assets, edit, render. — Works with: Claude Code and other agents
-- [OBS Studio](https://github.com/obsproject/obs-studio) — ★ 80.5k — Use it when: You record product demos, tutorials or bug repros. — Works with: macOS, Windows, Linux
-- [Remotion](https://github.com/remotion-dev/remotion) — ★ 77.7k — Use it when: You know React and want data-driven or templated videos rendered in code or CI. Companies above 3 people need a paid licence. — Works with: Node, React; agent skills at `remotion-dev/skills`
+- [Manim](https://github.com/3b1b/manim) — ★ 97.4k — Use it when: You explain an algorithm or concept and want exact, code-defined animation. — Works with: Python
+- [HyperFrames](https://github.com/heygen-com/hyperframes) — ★ 96.5k — Use it when: You want Claude Code or Codex to make promos, explainers or captioned clips from a prompt, a URL or your footage. — Works with: Claude Code, Codex; Node
+- [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) — ★ 85.8k — Use it when: You want an agent to run a whole production: script, assets, edit, render. — Works with: Claude Code and other agents
+- [OBS Studio](https://github.com/obsproject/obs-studio) — ★ 80.6k — Use it when: You record product demos, tutorials or bug repros. — Works with: macOS, Windows, Linux
+- [Remotion](https://github.com/remotion-dev/remotion) — ★ 78k — Use it when: You know React and want data-driven or templated videos rendered in code or CI. Companies above 3 people need a paid licence. — Works with: Node, React; agent skills at `remotion-dev/skills`
 - [anime.js](https://github.com/juliangarnier/anime) — ★ 75.5k — Use it when: You need motion graphics inside an HTML or web composition (HyperFrames supports it). — Works with: Browser, Node
-- [FFmpeg](https://github.com/FFmpeg/FFmpeg) — ★ 68.9k — Use it when: Your agent needs to cut, convert, resize, subtitle or stitch video from the command line. — Works with: Every OS
-- [LosslessCut](https://github.com/mifi/lossless-cut) — ★ 46.7k — Use it when: You need to cut a long recording into clips quickly. — Works with: macOS, Windows, Linux
+- [FFmpeg](https://github.com/FFmpeg/FFmpeg) — ★ 69k — Use it when: Your agent needs to cut, convert, resize, subtitle or stitch video from the command line. — Works with: Every OS
+- [LosslessCut](https://github.com/mifi/lossless-cut) — ★ 46.8k — Use it when: You need to cut a long recording into clips quickly. — Works with: macOS, Windows, Linux
 - [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) — ★ 30.7k — Use it when: You want topic-to-video like MoneyPrinterTurbo but with generated images and clips instead of stock footage. — Works with: Python, FFmpeg, ComfyUI
 - [Cap](https://github.com/CapSoftware/Cap) — ★ 26k — Use it when: You record a demo, a bug repro or a walkthrough of what your agent built and want a shareable link. — Works with: macOS, Windows; self-host with Docker Compose
-- [OpenMotion](https://github.com/nexu-io/openmotion) — ★ 18.8k — Use it when: You want a promo or social video remade in your own style without a video editor. — Works with: Claude Code, Codex and other agents; your own image, video, music and voice API keys
+- [OpenMotion](https://github.com/nexu-io/openmotion) — ★ 18.9k — Use it when: You want a promo or social video remade in your own style without a video editor. — Works with: Claude Code, Codex and other agents; your own image, video, music and voice API keys
 - [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) — ★ 8.2k — Use it when: You want to run the open video models below on a CPU, Apple silicon or a small GPU without ComfyUI or a Python stack. — Works with: macOS, Linux, Windows; CPU, CUDA, Metal, Vulkan, OpenCL, SYCL
 - [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) — Use it when: You want the best quality you can run yourself. — Licence: Free in the EU, UK, US and South Korea. Above $20M yearly revenue you need MiniMax's written permission; commercial products must show "MiniMax H3"
 - [Hyperflow H3](https://huggingface.co/VideoRebirthAI/hyperflow) — Use it when: You want a second H3-based model to compare. — Licence: Same licence as MiniMax H3
@@ -183,8 +183,8 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 ## Audio (15 entries)
 Covers: local speech, voice and music engines, and the best free voice and speech-to-text models
 Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/catalog/audio.md
-- [VoiceStudio](https://github.com/debpalash/VoiceStudio) — ★ 123.2k — Use it when: Your video needs a voiceover or dub and you do not want to send audio to a cloud API. Clone only voices you have consent for. — Works with: macOS, Linux, Windows
-- [Voicebox](https://github.com/jamiepine/voicebox) — ★ 61.8k — Use it when: You want a desktop app for voiceovers. Clone only voices you have consent for. — Works with: macOS, Windows
+- [VoiceStudio](https://github.com/debpalash/VoiceStudio) — ★ 123.9k — Use it when: Your video needs a voiceover or dub and you do not want to send audio to a cloud API. Clone only voices you have consent for. — Works with: macOS, Linux, Windows
+- [Voicebox](https://github.com/jamiepine/voicebox) — ★ 61.9k — Use it when: You want a desktop app for voiceovers. Clone only voices you have consent for. — Works with: macOS, Windows
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) — ★ 55.9k — Use it when: You need transcripts or subtitles from recordings without sending audio to a cloud API. Pair it with Whisper small below. — Works with: macOS, Linux, Windows; CPU, Metal, CUDA, Vulkan
 - [OpenWhispr](https://github.com/OpenWhispr/openwhispr) — ★ 12.7k — Use it when: You want to talk your prompts into a coding agent instead of typing them. — Works with: Any app with a text field; macOS, Windows, Linux
 - [Piper](https://github.com/OHF-Voice/piper1-gpl) — ★ 6.5k — Use it when: You need quick, light offline speech, for example in a Home Assistant voice pipeline. Each voice has its own licence. — Works with: Linux, macOS, Windows; Python
@@ -209,19 +209,19 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 ## App security (17 entries)
 Covers: scanners and AI pentesters for the code your assistant writes, and compliance automation
 Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/catalog/app-security.md
-- [Security Audit Skill](https://github.com/cloudflare/security-audit-skill) — ★ 82.4k — Use it when: You want your agent to audit your own code with fewer false positives. — Works with: Claude Code and other agents
-- [Strix](https://github.com/usestrix/strix) — ★ 79.2k — Use it when: You want an AI pentest of your own app before release. — Works with: Local code or URL; Docker
+- [Security Audit Skill](https://github.com/cloudflare/security-audit-skill) — ★ 82.7k — Use it when: You want your agent to audit your own code with fewer false positives. — Works with: Claude Code and other agents
+- [Strix](https://github.com/usestrix/strix) — ★ 79.3k — Use it when: You want an AI pentest of your own app before release. — Works with: Local code or URL; Docker
 - [Shannon](https://github.com/KeygraphHQ/shannon) — ★ 52.7k — Use it when: You want proof-backed findings on an app you own before it ships. — Works with: Anthropic, OpenAI, Bedrock and other providers; Docker, Node 22+
-- [Trivy](https://github.com/aquasecurity/trivy) — ★ 40k — Use it when: Your assistant adds dependencies or writes Dockerfiles and Terraform, and you want them checked. — Works with: Repos, images, K8s, IaC, CI
-- [PentAGI](https://github.com/vxcontrol/pentagi) — ★ 35.7k — Use it when: You run security assessments and want an autonomous agent team doing the legwork. — Works with: Docker; OpenAI, Anthropic, Ollama, Bedrock and others
-- [Claude BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — ★ 35.5k — Use it when: You do authorised bug bounty or red-team work with Claude Code. — Works with: Claude Code
+- [Trivy](https://github.com/aquasecurity/trivy) — ★ 40.1k — Use it when: Your assistant adds dependencies or writes Dockerfiles and Terraform, and you want them checked. — Works with: Repos, images, K8s, IaC, CI
+- [PentAGI](https://github.com/vxcontrol/pentagi) — ★ 35.8k — Use it when: You run security assessments and want an autonomous agent team doing the legwork. — Works with: Docker; OpenAI, Anthropic, Ollama, Bedrock and others
+- [Claude BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — ★ 35.7k — Use it when: You do authorised bug bounty or red-team work with Claude Code. — Works with: Claude Code
 - [Nuclei](https://github.com/projectdiscovery/nuclei) — ★ 33.6k — Use it when: You want to check a deployed app against thousands of community-written exploit templates. — Works with: Any target you are authorised to scan
-- [ARTEX](https://github.com/BaaRai/ARTEX) — ★ 32.6k — Use it when: You want an autonomous pentest of your own systems with proof for every finding. — Works with: Docker; any model provider
+- [ARTEX](https://github.com/BaaRai/ARTEX) — ★ 33.1k — Use it when: You want an autonomous pentest of your own systems with proof for every finding. — Works with: Docker; any model provider
 - [MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) — ★ 22.4k — Use it when: You ship a mobile app and want its build checked before release. — Works with: APK, IPA, APPX
 - [Semgrep](https://github.com/semgrep/semgrep) — ★ 18.2k — Use it when: You want a pre-merge check on AI-written code, or to hunt every variant of a bug you just fixed. — Works with: 30+ languages, CI
 - [ZAP](https://github.com/zaproxy/zaproxy) — ★ 16.4k — Use it when: You want to scan a running web app for XSS, injection and header issues. — Works with: Any web app; Docker, CI
 - [HexStrike AI](https://github.com/0x4m4/hexstrike-ai) — ★ 14.2k — Use it when: You want Claude or another MCP client to drive nmap, sqlmap and similar tools for you. — Works with: Any MCP client
-- [BLA](https://github.com/qybaihe/bla) — ★ 8.3k — Use it when: You ship closed-source builds and want AI agents to struggle to clone your logic. Run your own tests on the hardened output before shipping. — Works with: Claude Code, Codex, Cursor and any MCP client; Node 22+
+- [BLA](https://github.com/qybaihe/bla) — ★ 8.4k — Use it when: You ship closed-source builds and want AI agents to struggle to clone your logic. Run your own tests on the hardened output before shipping. — Works with: Claude Code, Codex, Cursor and any MCP client; Node 22+
 - [Opengrep](https://github.com/opengrep/opengrep) — ★ 3.4k — Use it when: You want Semgrep-style rules with a fully open engine. — Works with: 30+ languages, CI
 - [OpenRASP](https://github.com/baidu/openrasp) — ★ 3k — Use it when: You need in-app attack blocking for a Java or PHP service. — Works with: Java, PHP
 - [Comp AI](https://github.com/trycompai/comp) — ★ 2.2k — Use it when: You need to get a company compliant and want to self-host the tooling instead of paying for a compliance SaaS. — Works with: Self-host; Node 20+, Bun, Postgres
@@ -231,15 +231,15 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 Covers: courses, guides and other curated lists
 Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/catalog/learning.md
 - [LLMs from Scratch](https://github.com/rasbt/LLMs-from-scratch) — ★ 109.6k — Use it when: You want to understand how LLMs work. — Works with: Python, PyTorch
-- [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) — ★ 98.8k — Use it when: You are looking for an MCP server for a specific service. — Works with: Any MCP client
-- [AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) — ★ 81.8k — Use it when: You are new to building agents. — Works with: Python
-- [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) — ★ 81.7k — Use it when: You want to understand AI engineering by building it, not just calling APIs. — Works with: Website, your coding agent, or local code
-- [Learn Claude Code](https://github.com/shareAI-lab/learn-claude-code) — ★ 81.3k — Use it when: You want to understand how coding agents work inside. — Works with: Python
-- [Awesome Claude Skills](https://github.com/ComposioHQ/awesome-claude-skills) — ★ 81k — Use it when: You are looking for a skill this library does not list. — Works with: Claude Code
+- [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) — ★ 98.9k — Use it when: You are looking for an MCP server for a specific service. — Works with: Any MCP client
+- [AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) — ★ 82k — Use it when: You are new to building agents. — Works with: Python
+- [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) — ★ 81.8k — Use it when: You want to understand AI engineering by building it, not just calling APIs. — Works with: Website, your coding agent, or local code
+- [Learn Claude Code](https://github.com/shareAI-lab/learn-claude-code) — ★ 81.4k — Use it when: You want to understand how coding agents work inside. — Works with: Python
+- [Awesome Claude Skills](https://github.com/ComposioHQ/awesome-claude-skills) — ★ 81.1k — Use it when: You are looking for a skill this library does not list. — Works with: Claude Code
 - [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) — ★ 80.6k — Use it when: You want the techniques behind good prompts and context. — Works with: Any model
 - [Claude Code Best Practice](https://github.com/shanraisshan/claude-code-best-practice) — ★ 69.7k — Use it when: You use Claude Code daily and want better habits. — Works with: Claude Code
-- [Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code) — ★ 59.4k — Use it when: You want more Claude Code tools than this library lists. — Works with: Claude Code
-- [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) — ★ 55.7k — Use it when: You build with the Claude API and want working examples. — Works with: Python, Claude API
+- [Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code) — ★ 59.5k — Use it when: You want more Claude Code tools than this library lists. — Works with: Claude Code
+- [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) — ★ 55.8k — Use it when: You build with the Claude API and want working examples. — Works with: Python, Claude API
 
 ## Workflows (8 entries)
 Covers: repeatable practices that make AI-written code trustworthy
