@@ -104,6 +104,14 @@ Use it when: You want to give a whole company safe AI agents and build your own 
 Works with: Cloudflare Workers; pnpm
 Install: Clone, then `pnpm run-local`
 
+### Mailflare
+Link: https://github.com/hieunc229/mailflare
+Stars: ★ 8.8k
+What it does: Self-hosted alternative to Google Workspace: email on your own domain, calendar, booking links and Drive, with built-in AI agents that search mail, draft replies and manage events, plus an MCP server for other AI tools. Receiving and sending can be free (Cloudflare Email Routing, Resend or SES free tiers); a hosted Mailflare Cloud is paid. AGPL-3.0.
+Use it when: You want your own mail and calendar that your agents can read and act on.
+Works with: Cloudflare Workers, Docker or Vercel; any MCP client
+Install: One-click Deploy to Cloudflare from the repo, or `docker compose up -d` after editing `.env.docker`
+
 ### Orkas
 Link: https://github.com/Orkas-AI/Orkas
 Stars: ★ 7.7k

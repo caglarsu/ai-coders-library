@@ -384,6 +384,14 @@ Use it when: You want your agent to do SEO research and audits with real data in
 Works with: Claude Code, Codex, ChatGPT, OpenClaw, Hermes and other MCP clients; self-host on Cloudflare or Docker
 Install: `npm install -g everyapp` then `everyapp install https://github.com/every-app/open-seo`, add your DataForSEO key, then connect the MCP server
 
+### Harness²
+Link: https://github.com/google-research/harness2
+Stars: ★ 27.3k
+What it does: Google Research framework that improves an agent's harness (prompts, tools, memory, skills) for each new task by proposing edits, probing them and keeping what works, while model weights stay fixed. A research release with benchmarks, not a product. Apache-2.0.
+Use it when: You build or tune an agent harness and want to measure and improve it automatically.
+Works with: Codex and OpenCode as executors; JobBench, LAB and WorkBuddy-Bench
+Install: `git clone https://github.com/google-research/harness2 && cd harness2 && uv pip install -e '.[render]'`, then `harness2-setup jb`
+
 ### TOON
 Link: https://github.com/toon-format/toon
 Stars: ★ 25.7k
@@ -456,6 +464,14 @@ Use it when: You use OpenCode, including with local models, and want a GUI, side
 Works with: OpenCode (bundled); macOS, Windows, Linux, VS Code, iOS beta, Android
 Install: Desktop app from its releases, or `curl -fsSL https://raw.githubusercontent.com/openchamber/openchamber/main/scripts/install.sh | bash`, then `openchamber --ui-password <password>` (Node 24.14+)
 
+### Forma
+Link: https://github.com/wrong-nebula/forma
+Stars: ★ 11.3k
+What it does: Pure-Rust headless 3D modeling engine built for AI agents, as a 2 MB binary or WASM: a short pipe language for shapes and booleans, GLB/OBJ/STL import and export, and studio renders without a GPU, with a CLI and MCP server. Replaces headless Blender for mesh modeling, not for animation or rendering. New project (December 2026). GPL-3.0.
+Use it when: Your agent needs to model simple 3D parts or props fast, without installing Blender.
+Works with: Claude Code, Codex, Cursor and other MCP clients; macOS, Linux, Windows, browser
+Install: `npx -y forma-3d eval --out part.glb --render part.png`, or `cargo build --release` from the repo
+
 ### Phone Harness
 Link: https://github.com/phone-harness/phone-harness
 Stars: ★ 6.8k
@@ -507,3 +523,15 @@ Size: 125B total, 6B active (MoE), plus 51B n-gram embeddings; 120 GB
 Licence: Qwen Community License 1.0: free to use, but a separate licence is needed to sell it as a hosted model API or inside an AI coding or office assistant product
 Use it when: You want the largest open Qwen model with a 262K context (up to 1M), and have a Mac with 128 GB or a multi-GPU machine; only 6B active parameters keep it fast for its size.
 Run: `ollama run qwen3.8-flash-next:125b-a6b-q4_K_M`
+
+### Free retrieval models
+
+Open-weights models that turn documents, images and video into vectors for search. They find things; they do not chat.
+
+### OmniEVIE-4B
+Link: https://huggingface.co/tencent/OmniEVIE-4B
+Maker: Tencent
+Size: 4.5B, multi-vector; about 9 GB in bf16
+Licence: Apache-2.0
+Use it when: You search PDFs, tables, screenshots or video clips by meaning, for example in a RAG pipeline.
+Run: `pip install "sentence-transformers[image,video]>=6.3.0"`, then load `tencent/OmniEVIE-4B` with `SentenceTransformer`

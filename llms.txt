@@ -1,6 +1,6 @@
 # AI Coder's Library
 
-> 199 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
+> 205 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
 
 Each line below gives an entry's link, stars, when to use it and what it works with: enough to shortlist. Then open the section file for the shortlisted entries' install steps, or read everything in one file: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/llms-full.txt
 
@@ -12,7 +12,7 @@ Each line below gives an entry's link, stars, when to use it and what it works w
 5. For video and voice models, check the live leaderboards linked in the Video creation and Audio sections; the ranks in this file are a dated snapshot.
 6. For models, give the **Run** line instead of an install step.
 7. If nothing here fits, say so. Do not pad the list.
-8. Before you answer, check your picks against these groups of look-alikes and keep at most one per group; a second one from the same group is padding, not a pick. Name the runner-up in a few words instead. General agent-habit packs: Superpowers, Matt Pocock's skills, Karpathy Skills, Addy Osmani's agent skills, ECC. Planning and spec process: Spec Kit, OpenSpec, BMAD Method, Get Shit Done. UI look: UI UX Pro Max, Impeccable, Taste Skill, Hallmark, Awesome DESIGN.md. Codebase maps: Graphify, Understand Anything. Diagrams: Archify, Diagram Design. Teams of agents you manage from one place: Paperclip, Multica, Ruflo, Orkas. Sandboxes that run agent code: OpenShell, Cube Sandbox. Voice dictation: OpenWhispr, Voicebox. Screen recording: OBS Studio, Cap. Coding agents: one at most. Treat any other two entries that do the same job the same way.
+8. Before you answer, check your picks against these groups of look-alikes and keep at most one per group; a second one from the same group is padding, not a pick. Name the runner-up in a few words instead. General agent-habit packs: Superpowers, Matt Pocock's skills, Karpathy Skills, Addy Osmani's agent skills, ECC. Planning and spec process: Spec Kit, OpenSpec, BMAD Method, Get Shit Done. UI look: UI UX Pro Max, Impeccable, Taste Skill, Hallmark, Awesome DESIGN.md. Codebase maps: Graphify, Understand Anything. Diagrams: Archify, Diagram Design. Teams of agents you manage from one place: Paperclip, Multica, Ruflo, Orkas. Sandboxes that run agent code: OpenShell, Cube Sandbox. Voice dictation: OpenWhispr, Voicebox. Screen recording: OBS Studio, Cap. Script-to-video for faceless channels: MoneyPrinterTurbo, Stickman Video Director. Coding agents: one at most. Treat any other two entries that do the same job the same way.
 
 ## Coding agents (10 entries)
 Covers: the agents themselves, in terminal, IDE and editor
@@ -70,7 +70,7 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 - [Blender Skills](https://github.com/EL4CTEO/blender-skills) — ★ 5k — Use it when: Your agent builds or edits 3D assets in Blender. — Works with: Claude Code, Codex, OpenCode, Gemini CLI, Copilot, Cursor; Blender 5.2 or newer
 - [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) — ★ 2k — Use it when: Your AI-made videos look generic and you want motion-designer timing and typography. — Works with: Claude Code and any agent that reads `SKILL.md`; Node 22+, Python 3, ffmpeg, Chrome
 
-## Agents (15 entries)
+## Agents (16 entries)
 Covers: standalone AI agents you run yourself
 Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/catalog/agents.md
 - [OpenClaw](https://github.com/openclaw/openclaw) — ★ 395.7k — Use it when: You want an always-on agent that does tasks for you outside the editor. — Works with: Any OS; bring your own model
@@ -86,10 +86,11 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 - [nanobot](https://github.com/HKUDS/nanobot) — ★ 50.6k — Use it when: You want your own small assistant on a laptop or cheap server. — Works with: Hosted and local model providers; Python 3.11+
 - [Comp AI CRM](https://github.com/trycompai/crm) — ★ 12.4k — Use it when: You want a self-hosted CRM where an agent keeps records up to date instead of your sales team. — Works with: Self-host on Bun, Postgres and Docker; built for Vercel (AI Gateway, Sandbox)
 - [Cloudflare OS](https://github.com/cloudflare/cloudflare-os) — ★ 11.9k — Use it when: You want to give a whole company safe AI agents and build your own version of it. — Works with: Cloudflare Workers; pnpm
+- [Mailflare](https://github.com/hieunc229/mailflare) — ★ 8.8k — Use it when: You want your own mail and calendar that your agents can read and act on. — Works with: Cloudflare Workers, Docker or Vercel; any MCP client
 - [Orkas](https://github.com/Orkas-AI/Orkas) — ★ 7.7k — Use it when: You want code changes and the research or release notes that go with them to use the same project files and context. — Works with: macOS, Windows; supported local Claude Code, Codex and OpenCode; managed models or your own provider
 - [OpenComputer](https://github.com/diggerhq/opencomputer) — ★ 2k — Use it when: Your team wants to hand coding tasks to an agent from Slack and get pull requests back, self-hosted. — Works with: Claude Code, Codex, OpenCode; Slack; self-host on AWS, GCP or Azure plus Cloudflare Workers
 
-## Tools (63 entries)
+## Tools (66 entries)
 Covers: CLIs and engines that sit next to your assistant, agent frameworks, and free local LLMs to run
 Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/catalog/tools.md
 - [REA](https://github.com/morluto/rea) — ★ 491k — Use it when: You need to understand a binary, app bundle or web app you do not have the source for. — Works with: Claude Code, Codex and other agents; MCP
@@ -140,6 +141,7 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 - [VSCodium](https://github.com/VSCodium/vscodium) — ★ 34.4k — Use it when: You want VS Code with AI extensions like Cline pointed at local models, and no telemetry. — Works with: macOS, Windows, Linux
 - [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) — ★ 31.1k — Use it when: You want a small, readable agent framework rather than a big platform. — Works with: Python; OpenAI and other providers
 - [OpenSEO](https://github.com/every-app/open-seo) — ★ 29.8k — Use it when: You want your agent to do SEO research and audits with real data instead of guesses. — Works with: Claude Code, Codex, ChatGPT, OpenClaw, Hermes and other MCP clients; self-host on Cloudflare or Docker
+- [Harness²](https://github.com/google-research/harness2) — ★ 27.3k — Use it when: You build or tune an agent harness and want to measure and improve it automatically. — Works with: Codex and OpenCode as executors; JobBench, LAB and WorkBuddy-Bench
 - [TOON](https://github.com/toon-format/toon) — ★ 25.7k — Use it when: You send lists of records or tabular data to a model and want a smaller bill and context. — Works with: TypeScript/JS library and CLI; ports in other languages
 - [XERJ](https://github.com/xerj-org/xerj) — ★ 25k — Use it when: Your agents need fast, cheap search over your code and docs. — Works with: MCP clients such as Claude Code and Codex; Linux, macOS, Windows
 - [Google ADK](https://github.com/google/adk-python) — ★ 22.6k — Use it when: You build agents in Python and want evals and deployment included. — Works with: Python; Gemini and other models
@@ -149,14 +151,16 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 - [Coder](https://github.com/coder/coder) — ★ 17.6k — Use it when: Your team wants agents working in governed cloud workspaces instead of laptops. — Works with: Any IDE or agent; Docker, Kubernetes, cloud VMs
 - [Cube Sandbox](https://github.com/TencentCloud/CubeSandbox) — ★ 13.6k — Use it when: You run many agents' code at once and want hardware isolation on your own servers instead of a hosted sandbox. — Works with: Any agent or app using the E2B SDK; x86_64 or ARM64 Linux with KVM
 - [OpenChamber](https://github.com/openchamber/openchamber) — ★ 13.5k — Use it when: You use OpenCode, including with local models, and want a GUI, side-by-side model runs, or to check on sessions from your phone. — Works with: OpenCode (bundled); macOS, Windows, Linux, VS Code, iOS beta, Android
+- [Forma](https://github.com/wrong-nebula/forma) — ★ 11.3k — Use it when: Your agent needs to model simple 3D parts or props fast, without installing Blender. — Works with: Claude Code, Codex, Cursor and other MCP clients; macOS, Linux, Windows, browser
 - [Phone Harness](https://github.com/phone-harness/phone-harness) — ★ 6.8k — Use it when: You build a mobile app and want your agent to test it on a real device, or to run phone tasks for you. It can tap anything, purchases included, so use a test phone or watch it. — Works with: Claude Code, Codex and other agents; iPhone through macOS iPhone Mirroring, Android over adb
 - [SwarmChat](https://github.com/Pranjal2041/swarmchat) — ★ 252 — Use it when: Several agents need to talk to each other and you want to watch the conversation. — Works with: Claude Code and any agent with a shell; Python 3.9+, no dependencies
 - [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) — Size: 21B total, 3.6B active (MoE); 14 GB — Use it when: You want a fast reasoning model with tool use on a 16 GB GPU or a Mac with 16 GB or more. — Licence: Apache-2.0
 - [Gemma 4 26B-A4B](https://huggingface.co/google/gemma-4-26B-A4B) — Size: 26B total, 4B active (MoE); 16 GB as the official QAT build — Use it when: You want text and image input with fast replies for its size; the QAT build keeps quality at 4-bit. A 16 GB card is tight, 24 GB is comfortable. — Licence: Apache-2.0
 - [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) — Size: 27B dense; 18 GB — Use it when: You want a dense model with image input for coding and reasoning, and have a 24 GB GPU or a Mac with 32 GB. — Licence: Apache-2.0
 - [Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) — Size: 125B total, 6B active (MoE), plus 51B n-gram embeddings; 120 GB — Use it when: You want the largest open Qwen model with a 262K context (up to 1M), and have a Mac with 128 GB or a multi-GPU machine; only 6B active parameters keep it fast for its size. — Licence: Qwen Community License 1.0: free to use, but a separate licence is needed to sell it as a hosted model API or inside an AI coding or office assistant product
+- [OmniEVIE-4B](https://huggingface.co/tencent/OmniEVIE-4B) — Size: 4.5B, multi-vector; about 9 GB in bf16 — Use it when: You search PDFs, tables, screenshots or video clips by meaning, for example in a RAG pipeline. — Licence: Apache-2.0
 
-## Video creation (20 entries)
+## Video creation (22 entries)
 Covers: code-driven video, AI video pipelines, and the best free video models
 Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/catalog/video-creation.md
 - [ComfyUI](https://github.com/Comfy-Org/ComfyUI) — ★ 150.2k — Use it when: You want to run open-weights video models on your own GPU, or chain generation steps. — Works with: NVIDIA, AMD, Apple silicon
@@ -172,7 +176,9 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 - [LosslessCut](https://github.com/mifi/lossless-cut) — ★ 46.8k — Use it when: You need to cut a long recording into clips quickly. — Works with: macOS, Windows, Linux
 - [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) — ★ 30.7k — Use it when: You want topic-to-video like MoneyPrinterTurbo but with generated images and clips instead of stock footage. — Works with: Python, FFmpeg, ComfyUI
 - [Cap](https://github.com/CapSoftware/Cap) — ★ 26k — Use it when: You record a demo, a bug repro or a walkthrough of what your agent built and want a shareable link. — Works with: macOS, Windows; self-host with Docker Compose
+- [Brag](https://github.com/latent-spaces/brag) — ★ 23.6k — Use it when: You shipped something and want a launch video without opening an editor. — Works with: Claude Code, Codex, Cursor, Copilot, Gemini CLI, OpenCode
 - [OpenMotion](https://github.com/nexu-io/openmotion) — ★ 18.9k — Use it when: You want a promo or social video remade in your own style without a video editor. — Works with: Claude Code, Codex and other agents; your own image, video, music and voice API keys
+- [Stickman Video Director](https://github.com/kaomei/stickman-video-director) — ★ 10.2k — Use it when: You make explainer or story videos and want your agent to direct and render them. — Works with: Claude Code, Codex and other agents that can run commands
 - [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) — ★ 8.2k — Use it when: You want to run the open video models below on a CPU, Apple silicon or a small GPU without ComfyUI or a Python stack. — Works with: macOS, Linux, Windows; CPU, CUDA, Metal, Vulkan, OpenCL, SYCL
 - [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) — Use it when: You want the best quality you can run yourself. — Licence: Free in the EU, UK, US and South Korea. Above $20M yearly revenue you need MiniMax's written permission; commercial products must show "MiniMax H3"
 - [Hyperflow H3](https://huggingface.co/VideoRebirthAI/hyperflow) — Use it when: You want a second H3-based model to compare. — Licence: Same licence as MiniMax H3
