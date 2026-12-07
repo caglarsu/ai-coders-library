@@ -250,7 +250,6 @@ Local speech, voice and music: engines that run audio models, and the best free 
 
 | Name | Stars | What it does | Use it when | Works with | Install |
 | ---- | ----- | ------------ | ----------- | ---------- | ------- |
-| [VoiceStudio](https://github.com/debpalash/VoiceStudio) | ★ 123.9k | Fully local voice cloning, voice design and video dubbing. AGPL. | Your video needs a voiceover or dub and you do not want to send audio to a cloud API. Clone only voices you have consent for. | macOS, Linux, Windows | `brew install --cask debpalash/tap/voicestudio` |
 | [Voicebox](https://github.com/jamiepine/voicebox) | ★ 61.9k | Open-source AI voice studio: clone, dictate and create voiceovers locally. | You want a desktop app for voiceovers. Clone only voices you have consent for. | macOS, Windows | Download from voicebox.sh |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | ★ 55.9k | Local speech-to-text: OpenAI's Whisper models in C/C++, fast on CPU and Apple silicon, no Python. | You need transcripts or subtitles from recordings without sending audio to a cloud API. Pair it with Whisper small below. | macOS, Linux, Windows; CPU, Metal, CUDA, Vulkan | `brew install whisper-cpp`, then `whisper-cli -m ggml-small.bin -f audio.wav` (16 kHz WAV: `ffmpeg -i in.mp3 -ar 16000 -ac 1 -c:a pcm_s16le audio.wav`) |
 | [OpenWhispr](https://github.com/OpenWhispr/openwhispr) | ★ 12.7k | Hotkey voice dictation: speak and the text appears at your cursor, transcribed on your machine with Whisper or Parakeet, or by a cloud model with your own key. Also meeting transcription, notes and an MCP server. On-device use is free with no account; MIT. | You want to talk your prompts into a coding agent instead of typing them. | Any app with a text field; macOS, Windows, Linux | `brew install --cask openwhispr` or download from [releases](https://github.com/OpenWhispr/openwhispr/releases) |
@@ -259,7 +258,7 @@ Local speech, voice and music: engines that run audio models, and the best free 
 
 ### Best free voice models
 
-Text-to-speech models with open weights and a licence that allows commercial use. Ranks are from the [Artificial Analysis speech arena](https://artificialanalysis.ai/text-to-speech/leaderboard), read on 2026-11-25; check the live board before you commit. Fish Audio Drama 3 (#9) and Breeze TTS 2 (#15) rank higher but are research or non-commercial only, so they are left out. audio.cpp and VoiceStudio, above, run models like these locally.
+Text-to-speech models with open weights and a licence that allows commercial use. Ranks are from the [Artificial Analysis speech arena](https://artificialanalysis.ai/text-to-speech/leaderboard), read on 2026-11-25; check the live board before you commit. Fish Audio Drama 3 (#9) and Breeze TTS 2 (#15) rank higher but are research or non-commercial only, so they are left out. audio.cpp, above, runs models like these locally.
 
 | Model | Maker | Rank | Licence | Use it when | Run |
 | ----- | ----- | ---- | ------- | ----------- | --- |

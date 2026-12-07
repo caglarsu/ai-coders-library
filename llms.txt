@@ -1,6 +1,6 @@
 # AI Coder's Library
 
-> 205 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
+> 204 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
 
 Each line below gives an entry's link, stars, when to use it and what it works with: enough to shortlist. Then open the section file for the shortlisted entries' install steps, or read everything in one file: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/llms-full.txt
 
@@ -186,10 +186,9 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 - [LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) — Use it when: You want video and audio generated together in one pass. — Licence: Free for companies under $10M yearly revenue; paid licence above
 - [Wan 2.2](https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B) — Use it when: You need a licence with no conditions at all. — Licence: Apache-2.0: free for any use, no revenue cap, region or attribution rule
 
-## Audio (15 entries)
+## Audio (14 entries)
 Covers: local speech, voice and music engines, and the best free voice and speech-to-text models
 Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/catalog/audio.md
-- [VoiceStudio](https://github.com/debpalash/VoiceStudio) — ★ 123.9k — Use it when: Your video needs a voiceover or dub and you do not want to send audio to a cloud API. Clone only voices you have consent for. — Works with: macOS, Linux, Windows
 - [Voicebox](https://github.com/jamiepine/voicebox) — ★ 61.9k — Use it when: You want a desktop app for voiceovers. Clone only voices you have consent for. — Works with: macOS, Windows
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) — ★ 55.9k — Use it when: You need transcripts or subtitles from recordings without sending audio to a cloud API. Pair it with Whisper small below. — Works with: macOS, Linux, Windows; CPU, Metal, CUDA, Vulkan
 - [OpenWhispr](https://github.com/OpenWhispr/openwhispr) — ★ 12.7k — Use it when: You want to talk your prompts into a coding agent instead of typing them. — Works with: Any app with a text field; macOS, Windows, Linux
