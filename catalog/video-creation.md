@@ -106,6 +106,14 @@ Use it when: You record a demo, a bug repro or a walkthrough of what your agent 
 Works with: macOS, Windows; self-host with Docker Compose
 Install: Download from [cap.so/download](https://cap.so/download) or [releases](https://github.com/CapSoftware/Cap/releases)
 
+### Brag
+Link: https://github.com/latent-spaces/brag
+Stars: ★ 23.6k
+What it does: Agent skill that turns the project you just built into a 20-second launch video with music, motion and share copy, built on HyperFrames. A paid site, letsbrag.app, runs it for you from a link. MIT.
+Use it when: You shipped something and want a launch video without opening an editor.
+Works with: Claude Code, Codex, Cursor, Copilot, Gemini CLI, OpenCode
+Install: `/plugin marketplace add latent-spaces/brag` then `/plugin install brag@brag` in Claude Code, then run `/brag` in your project
+
 ### OpenMotion
 Link: https://github.com/nexu-io/openmotion
 Stars: ★ 18.9k
@@ -113,6 +121,14 @@ What it does: Agentic video studio from the OpenDesign team: give it a reference
 Use it when: You want a promo or social video remade in your own style without a video editor.
 Works with: Claude Code, Codex and other agents; your own image, video, music and voice API keys
 Install: `npx skills add nexu-io/openmotion --skill openmotion`
+
+### Stickman Video Director
+Link: https://github.com/kaomei/stickman-video-director
+Stars: ★ 10.2k
+What it does: Agent skill that turns a script into an animated stickman video in 20+ styles for YouTube, Shorts or TikTok: it writes the storyboard, then either renders locally with code (no video-model credits) or writes prompts for a video model. MIT.
+Use it when: You make explainer or story videos and want your agent to direct and render them.
+Works with: Claude Code, Codex and other agents that can run commands
+Install: Ask your agent: "Help me install this skill: https://github.com/kaomei/stickman-video-director"
 
 ### stable-diffusion.cpp
 Link: https://github.com/leejet/stable-diffusion.cpp
