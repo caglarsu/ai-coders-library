@@ -2,7 +2,7 @@
 
 ### LLMs from Scratch
 Link: https://github.com/rasbt/LLMs-from-scratch
-Stars: ★ 109.6k
+Stars: ★ 109.7k
 What it does: Builds a ChatGPT-like model in PyTorch, step by step.
 Use it when: You want to understand how LLMs work.
 Works with: Python, PyTorch
@@ -18,7 +18,7 @@ Start: Read on GitHub
 
 ### AI Agents for Beginners
 Link: https://github.com/microsoft/ai-agents-for-beginners
-Stars: ★ 82k
+Stars: ★ 82.3k
 What it does: Microsoft's 18-lesson course on building AI agents.
 Use it when: You are new to building agents.
 Works with: Python
@@ -26,7 +26,7 @@ Start: Read on GitHub
 
 ### AI Engineering from Scratch
 Link: https://github.com/rohitg00/ai-engineering-from-scratch
-Stars: ★ 81.8k
+Stars: ★ 82k
 What it does: 542 lessons in 20 phases: build model internals, retrieval pipelines and agent runtimes yourself, in Python, TypeScript, Rust, Julia and Go.
 Use it when: You want to understand AI engineering by building it, not just calling APIs.
 Works with: Website, your coding agent, or local code
@@ -42,7 +42,7 @@ Start: Read on GitHub
 
 ### Awesome Claude Skills
 Link: https://github.com/ComposioHQ/awesome-claude-skills
-Stars: ★ 81.1k
+Stars: ★ 81.2k
 What it does: Curated list of Claude skills and resources.
 Use it when: You are looking for a skill this library does not list.
 Works with: Claude Code
@@ -66,7 +66,7 @@ Start: Read on GitHub
 
 ### Awesome Claude Code
 Link: https://github.com/hesreallyhim/awesome-claude-code
-Stars: ★ 59.5k
+Stars: ★ 59.6k
 What it does: Curated list of Claude Code resources.
 Use it when: You want more Claude Code tools than this library lists.
 Works with: Claude Code

@@ -4,7 +4,7 @@ Local speech, voice and music: engines that run audio models, and the best free 
 
 ### Voicebox
 Link: https://github.com/jamiepine/voicebox
-Stars: ★ 61.9k
+Stars: ★ 62k
 What it does: Open-source AI voice studio: clone, dictate and create voiceovers locally.
 Use it when: You want a desktop app for voiceovers. Clone only voices you have consent for.
 Works with: macOS, Windows
@@ -12,7 +12,7 @@ Install: Download from voicebox.sh
 
 ### whisper.cpp
 Link: https://github.com/ggml-org/whisper.cpp
-Stars: ★ 55.9k
+Stars: ★ 56k
 What it does: Local speech-to-text: OpenAI's Whisper models in C/C++, fast on CPU and Apple silicon, no Python.
 Use it when: You need transcripts or subtitles from recordings without sending audio to a cloud API. Pair it with Whisper small below.
 Works with: macOS, Linux, Windows; CPU, Metal, CUDA, Vulkan
@@ -28,7 +28,7 @@ Install: `brew install --cask openwhispr` or download from [releases](https://gi
 
 ### Piper
 Link: https://github.com/OHF-Voice/piper1-gpl
-Stars: ★ 6.5k
+Stars: ★ 6.6k
 What it does: Fast local neural text-to-speech that runs on a CPU, with voices in many languages. Maintained by the Open Home Foundation; GPL-3.0.
 Use it when: You need quick, light offline speech, for example in a Home Assistant voice pipeline. Each voice has its own licence.
 Works with: Linux, macOS, Windows; Python

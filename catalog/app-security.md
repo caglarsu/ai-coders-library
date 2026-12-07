@@ -4,7 +4,7 @@ Run the AI pentesters (PentAGI, HexStrike AI, Strix, ARTEX, Claude BugHunter) an
 
 ### Security Audit Skill
 Link: https://github.com/cloudflare/security-audit-skill
-Stars: ★ 82.7k
+Stars: ★ 83k
 What it does: Cloudflare's skill for multi-phase security audits with independently verified, machine-readable findings.
 Use it when: You want your agent to audit your own code with fewer false positives.
 Works with: Claude Code and other agents
@@ -12,7 +12,7 @@ Install: `npx skills add https://github.com/cloudflare/security-audit-skill`
 
 ### Strix
 Link: https://github.com/usestrix/strix
-Stars: ★ 79.3k
+Stars: ★ 79.5k
 What it does: AI agents that pentest your app, confirm findings with proof-of-concepts and suggest fixes.
 Use it when: You want an AI pentest of your own app before release.
 Works with: Local code or URL; Docker
@@ -20,7 +20,7 @@ Install: `curl -sSL https://strix.ai/install | bash`, then `strix --target ./app
 
 ### Shannon
 Link: https://github.com/KeygraphHQ/shannon
-Stars: ★ 52.7k
+Stars: ★ 52.8k
 What it does: Autonomous AI pentester for web apps and APIs: reads your source, finds attack paths and runs real exploits to prove each finding. AGPL; Keygraph sells paid tiers.
 Use it when: You want proof-backed findings on an app you own before it ships.
 Works with: Anthropic, OpenAI, Bedrock and other providers; Docker, Node 22+
@@ -34,21 +34,29 @@ Use it when: Your assistant adds dependencies or writes Dockerfiles and Terrafor
 Works with: Repos, images, K8s, IaC, CI
 Install: `brew install trivy`
 
+### Claude BugHunter
+Link: https://github.com/elementalsouls/Claude-BugHunter
+Stars: ★ 36.2k
+What it does: 84 skills and 15 commands for bug hunting and red-team work, built from 681 disclosed reports.
+Use it when: You do authorised bug bounty or red-team work with Claude Code.
+Works with: Claude Code
+Install: `/plugin marketplace add elementalsouls/Claude-BugHunter` then `/plugin install claude-bughunter@elementalsouls`
+
 ### PentAGI
 Link: https://github.com/vxcontrol/pentagi
-Stars: ★ 35.8k
+Stars: ★ 35.9k
 What it does: Fully autonomous multi-agent penetration testing system with its own web UI and toolset.
 Use it when: You run security assessments and want an autonomous agent team doing the legwork.
 Works with: Docker; OpenAI, Anthropic, Ollama, Bedrock and others
 Install: Download its `docker-compose.yml` and `.env`, then `docker compose up -d`
 
-### Claude BugHunter
-Link: https://github.com/elementalsouls/Claude-BugHunter
-Stars: ★ 35.7k
-What it does: 84 skills and 15 commands for bug hunting and red-team work, built from 681 disclosed reports.
-Use it when: You do authorised bug bounty or red-team work with Claude Code.
-Works with: Claude Code
-Install: `/plugin marketplace add elementalsouls/Claude-BugHunter` then `/plugin install claude-bughunter@elementalsouls`
+### ARTEX
+Link: https://github.com/BaaRai/ARTEX
+Stars: ★ 34k
+What it does: Self-hosted, model-agnostic autonomous pentesting system with evidence-backed findings. AGPL.
+Use it when: You want an autonomous pentest of your own systems with proof for every finding.
+Works with: Docker; any model provider
+Install: `git clone https://github.com/BaaRai/ARTEX.git` then `docker compose up -d --build`
 
 ### Nuclei
 Link: https://github.com/projectdiscovery/nuclei
@@ -58,17 +66,9 @@ Use it when: You want to check a deployed app against thousands of community-wri
 Works with: Any target you are authorised to scan
 Install: `brew install nuclei`
 
-### ARTEX
-Link: https://github.com/BaaRai/ARTEX
-Stars: ★ 33.1k
-What it does: Self-hosted, model-agnostic autonomous pentesting system with evidence-backed findings. AGPL.
-Use it when: You want an autonomous pentest of your own systems with proof for every finding.
-Works with: Docker; any model provider
-Install: `git clone https://github.com/BaaRai/ARTEX.git` then `docker compose up -d --build`
-
 ### MobSF
 Link: https://github.com/MobSF/Mobile-Security-Framework-MobSF
-Stars: ★ 22.4k
+Stars: ★ 22.5k
 What it does: Static and dynamic security analysis of Android, iOS and Windows apps.
 Use it when: You ship a mobile app and want its build checked before release.
 Works with: APK, IPA, APPX
@@ -92,7 +92,7 @@ Install: `docker run -t zaproxy/zap-stable zap-baseline.py -t https://your.app`
 
 ### HexStrike AI
 Link: https://github.com/0x4m4/hexstrike-ai
-Stars: ★ 14.2k
+Stars: ★ 14.3k
 What it does: MCP server that lets your AI agent run 150+ security tools for pentesting and bug bounty work.
 Use it when: You want Claude or another MCP client to drive nmap, sqlmap and similar tools for you.
 Works with: Any MCP client
@@ -108,7 +108,7 @@ Install: `npx bla-agents harden .`, then `--apply` to replace the build
 
 ### Opengrep
 Link: https://github.com/opengrep/opengrep
-Stars: ★ 3.4k
+Stars: ★ 3.5k
 What it does: Open fork of the Semgrep engine for finding security issues in code.
 Use it when: You want Semgrep-style rules with a fully open engine.
 Works with: 30+ languages, CI
