@@ -2,14 +2,6 @@
 
 Local speech, voice and music: engines that run audio models, and the best free models to run in them.
 
-### VoiceStudio
-Link: https://github.com/debpalash/VoiceStudio
-Stars: ★ 123.9k
-What it does: Fully local voice cloning, voice design and video dubbing. AGPL.
-Use it when: Your video needs a voiceover or dub and you do not want to send audio to a cloud API. Clone only voices you have consent for.
-Works with: macOS, Linux, Windows
-Install: `brew install --cask debpalash/tap/voicestudio`
-
 ### Voicebox
 Link: https://github.com/jamiepine/voicebox
 Stars: ★ 61.9k
@@ -52,7 +44,7 @@ Install: `brew tap 0xShug0/audio-cpp`, `brew trust 0xShug0/audio-cpp`, then `bre
 
 ### Best free voice models
 
-Text-to-speech models with open weights and a licence that allows commercial use. Ranks are from the [Artificial Analysis speech arena](https://artificialanalysis.ai/text-to-speech/leaderboard), read on 2026-11-25; check the live board before you commit. Fish Audio Drama 3 (#9) and Breeze TTS 2 (#15) rank higher but are research or non-commercial only, so they are left out. audio.cpp and VoiceStudio, above, run models like these locally.
+Text-to-speech models with open weights and a licence that allows commercial use. Ranks are from the [Artificial Analysis speech arena](https://artificialanalysis.ai/text-to-speech/leaderboard), read on 2026-11-25; check the live board before you commit. Fish Audio Drama 3 (#9) and Breeze TTS 2 (#15) rank higher but are research or non-commercial only, so they are left out. audio.cpp, above, runs models like these locally.
 
 ### Ming-3.0-tts
 Link: https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B
