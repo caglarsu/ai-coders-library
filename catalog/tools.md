@@ -448,6 +448,14 @@ Use it when: Your team wants agents working in governed cloud workspaces instead
 Works with: Any IDE or agent; Docker, Kubernetes, cloud VMs
 Install: `curl -fsSL https://coder.com/install.sh | sh`
 
+### turbovec
+Link: https://github.com/RyanCodrai/turbovec
+Stars: ★ 17.6k
+What it does: In-process vector index that stores embeddings at 2 or 4 bits each with Google's TurboQuant: about 8x less RAM than float32 and faster than FAISS at matching recall. A library, not a server.
+Use it when: You need vector search for RAG inside your app, without running a database, or your embeddings no longer fit in memory.
+Works with: Python, Rust; LangChain, LlamaIndex, Haystack
+Install: `pip install turbovec`
+
 ### OpenChamber
 Link: https://github.com/openchamber/openchamber
 Stars: ★ 13.6k
