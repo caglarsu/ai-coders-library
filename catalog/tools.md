@@ -532,6 +532,14 @@ Licence: Apache-2.0
 Use it when: You want a dense model with image input for coding and reasoning, and have a 24 GB GPU or a Mac with 32 GB.
 Run: `ollama run qwen3.8:27b`
 
+### Qwen4-35B-A3B
+Link: https://huggingface.co/Qwen/Qwen4-35B-A3B
+Maker: Qwen (Alibaba)
+Size: 35B total, 3B active (MoE), plus 20B n-gram embeddings; 37 GB
+Licence: Apache-2.0
+Use it when: You want the newest open Qwen, built for long agentic tasks, with image input and a 1M-token context, and have a Mac with 48 GB or a 48 GB GPU; only 3B active parameters keep replies fast.
+Run: `ollama run qwen4:35b-a3b`
+
 ### Qwen3.8-Flash-Next
 Link: https://huggingface.co/Qwen/Qwen3.8-Flash-Next
 Maker: Qwen (Alibaba)
