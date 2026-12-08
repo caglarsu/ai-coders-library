@@ -344,6 +344,14 @@ Use it when: You want camera alerts for people, cars or packages without sending
 Works with: Docker; Home Assistant
 Install: Docker, following docs.frigate.video
 
+### Laya
+Link: https://github.com/NandhaKishorM/laya
+Stars: ★ 36.2k
+What it does: Open-weights decision engine: one forward pass turns text, images, audio or video into a typed choice, score or yes/no with calibrated probabilities and an abstain flag, in 100+ languages. The default reader is Qwen3.5-0.8B (Apache-2.0); the optional Gemma reader is under Google's Gemma terms.
+Use it when: Your agent or workflow needs a fast, local, calibrated decision (route, classify, gate) instead of prompting an LLM and parsing its answer.
+Works with: Python 3.10+, CLI; Hugging Face checkpoints, runs offline after the first download
+Install: `pip install -U laya`
+
 ### Qdrant
 Link: https://github.com/qdrant/qdrant
 Stars: ★ 35.9k
