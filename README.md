@@ -1,3 +1,26 @@
+<p align="center">
+  <img src="assets/header.png" alt="AI Coder's Library: vetted skills, tools, agents and models for AI-assisted coding" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/caglarsu/ai-coders-library/blob/main/LICENSE"><img src="https://img.shields.io/github/license/caglarsu/ai-coders-library?color=0f3b3a" alt="License: MIT"></a>
+  <a href="https://github.com/caglarsu/ai-coders-library/stargazers"><img src="https://img.shields.io/github/stars/caglarsu/ai-coders-library?style=flat&label=stars&color=0f3b3a" alt="GitHub stars"></a>
+  <a href="https://github.com/caglarsu/ai-coders-library/actions/workflows/stars.yml"><img src="https://img.shields.io/github/actions/workflow/status/caglarsu/ai-coders-library/stars.yml?label=star%20counts" alt="Star counts update daily"></a>
+  <a href="https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/llms.txt"><img src="https://img.shields.io/badge/AI--readable-llms.txt-b5553c" alt="AI-readable: llms.txt"></a>
+  <a href="https://caglarsu.github.io/ai-coders-library/"><img src="https://img.shields.io/badge/website-GitHub%20Pages-c9963a" alt="Website on GitHub Pages"></a>
+</p>
+
+<p align="center">
+  <a href="#ask-your-ai-what-fits-you">Ask your AI</a> ·
+  <a href="#coding-agents">Coding agents</a> ·
+  <a href="#skills">Skills</a> ·
+  <a href="#tools">Tools</a> ·
+  <a href="#free-local-llms">Free models</a> ·
+  <a href="#contributing">Contribute</a>
+</p>
+
+---
+
 # AI Coder's Library
 
 A curated directory of skills, tools, agents and models for developers who build with AI coding assistants.
