@@ -4,7 +4,7 @@ Run open models on your phone, offline.
 
 ### MNN
 Link: https://github.com/alibaba/MNN
-Stars: ★ 16.7k
+Stars: ★ 16.8k
 What it does: Alibaba's on-device inference engine; its MNN Chat app runs LLMs, multimodal and diffusion models offline on a phone.
 Use it when: You want fast offline models on Android, or an engine to ship models inside your own app.
 Works with: Android (MNN Chat); iOS app builds from source

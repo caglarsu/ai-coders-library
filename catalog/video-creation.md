@@ -4,7 +4,7 @@ Most tools here have more than 30,000 stars. Smaller agent skills for video, suc
 
 ### ComfyUI
 Link: https://github.com/Comfy-Org/ComfyUI
-Stars: ★ 150.5k
+Stars: ★ 150.7k
 What it does: Node-graph GUI and API for running diffusion models, including the open video models below.
 Use it when: You want to run open-weights video models on your own GPU, or chain generation steps.
 Works with: NVIDIA, AMD, Apple silicon
@@ -12,7 +12,7 @@ Install: Desktop app from comfy.org, or clone and `pip install -r requirements.t
 
 ### MoneyPrinterTurbo
 Link: https://github.com/harry0703/MoneyPrinterTurbo
-Stars: ★ 148.4k
+Stars: ★ 148.5k
 What it does: Generates a finished short video (script, stock footage, voice, subtitles, music) from a topic.
 Use it when: You need many short vertical videos fast and stock footage is acceptable.
 Works with: Docker; OpenAI, DeepSeek, Ollama and others
@@ -20,11 +20,19 @@ Install: `git clone https://github.com/harry0703/MoneyPrinterTurbo.git`, then `d
 
 ### OpenCut
 Link: https://github.com/OpenCut-app/OpenCut
-Stars: ★ 100.1k
+Stars: ★ 100.2k
 What it does: Open-source CapCut alternative video editor.
 Use it when: You want a free, simple editor for cutting and captioning clips.
 Works with: Browser; self-hostable
 Install: See its README
+
+### HyperFrames
+Link: https://github.com/heygen-com/hyperframes
+Stars: ★ 97.9k
+What it does: HeyGen's open-source video editor: your agent writes HTML compositions and renders them to MP4.
+Use it when: You want Claude Code or Codex to make promos, explainers or captioned clips from a prompt, a URL or your footage.
+Works with: Claude Code, Codex; Node
+Install: `npx skills add heygen-com/hyperframes`, then `npx hyperframes init my-video`
 
 ### Manim
 Link: https://github.com/3b1b/manim
@@ -34,17 +42,9 @@ Use it when: You explain an algorithm or concept and want exact, code-defined an
 Works with: Python
 Install: `pip install manimgl`
 
-### HyperFrames
-Link: https://github.com/heygen-com/hyperframes
-Stars: ★ 97.4k
-What it does: HeyGen's open-source video editor: your agent writes HTML compositions and renders them to MP4.
-Use it when: You want Claude Code or Codex to make promos, explainers or captioned clips from a prompt, a URL or your footage.
-Works with: Claude Code, Codex; Node
-Install: `npx skills add heygen-com/hyperframes`, then `npx hyperframes init my-video`
-
 ### OpenMontage
 Link: https://github.com/OpenMontageInc/OpenMontage
-Stars: ★ 86.3k
+Stars: ★ 86.6k
 What it does: Agentic video production system with production pipelines, tools and agent skills. AGPL.
 Use it when: You want an agent to run a whole production: script, assets, edit, render.
 Works with: Claude Code and other agents
@@ -60,7 +60,7 @@ Install: `brew install --cask obs`
 
 ### Remotion
 Link: https://github.com/remotion-dev/remotion
-Stars: ★ 78.4k
+Stars: ★ 78.6k
 What it does: Make videos programmatically with React components.
 Use it when: You know React and want data-driven or templated videos rendered in code or CI. Companies above 3 people need a paid licence.
 Works with: Node, React; agent skills at `remotion-dev/skills`
@@ -84,7 +84,7 @@ Install: `brew install ffmpeg`
 
 ### LosslessCut
 Link: https://github.com/mifi/lossless-cut
-Stars: ★ 46.8k
+Stars: ★ 46.9k
 What it does: Trims and splits video without re-encoding, so it is instant and keeps full quality.
 Use it when: You need to cut a long recording into clips quickly.
 Works with: macOS, Windows, Linux
@@ -116,7 +116,7 @@ Install: `/plugin marketplace add latent-spaces/brag` then `/plugin install brag
 
 ### OpenMotion
 Link: https://github.com/nexu-io/openmotion
-Stars: ★ 19.2k
+Stars: ★ 19.4k
 What it does: Agentic video studio from the OpenDesign team: give it a reference video or link and your agent rebuilds the shots in HTML with your brand, then you edit timing and render MP4. The default setup uses their hosted MCP; self-hosting is documented.
 Use it when: You want a promo or social video remade in your own style without a video editor.
 Works with: Claude Code, Codex and other agents; your own image, video, music and voice API keys
@@ -124,7 +124,7 @@ Install: `npx skills add nexu-io/openmotion --skill openmotion`
 
 ### Stickman Video Director
 Link: https://github.com/kaomei/stickman-video-director
-Stars: ★ 10.5k
+Stars: ★ 10.8k
 What it does: Agent skill that turns a script into an animated stickman video in 20+ styles for YouTube, Shorts or TikTok: it writes the storyboard, then either renders locally with code (no video-model credits) or writes prompts for a video model. MIT.
 Use it when: You make explainer or story videos and want your agent to direct and render them.
 Works with: Claude Code, Codex and other agents that can run commands
@@ -132,7 +132,7 @@ Install: Ask your agent: "Help me install this skill: https://github.com/kaomei/
 
 ### stable-diffusion.cpp
 Link: https://github.com/leejet/stable-diffusion.cpp
-Stars: ★ 8.2k
+Stars: ★ 8.3k
 What it does: Image and video diffusion in plain C/C++ with no Python: SD, Flux, Wan, LTX-2.5 and MiniMax H3, with a CLI, a server and a web UI.
 Use it when: You want to run the open video models below on a CPU, Apple silicon or a small GPU without ComfyUI or a Python stack.
 Works with: macOS, Linux, Windows; CPU, CUDA, Metal, Vulkan, OpenCL, SYCL
