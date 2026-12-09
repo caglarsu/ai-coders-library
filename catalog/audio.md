@@ -42,6 +42,14 @@ Use it when: You want one local tool for many audio models instead of a Python e
 Works with: macOS, Linux, Windows; CPU, CUDA, Metal, Vulkan, HIP, SYCL; browser via WebGPU
 Install: `brew tap 0xShug0/audio-cpp`, `brew trust 0xShug0/audio-cpp`, then `brew install audio-cpp`; or prebuilt binaries from its releases
 
+### Mimvox
+Link: https://github.com/tarpetos/mimvox
+Stars: ★ 1.7k
+What it does: Desktop app that clones your own voice locally, then speaks any text in 60+ languages and dubs videos into another language in your voice. No account, no telemetry, offline after setup. New project (November 2026), early version; PolyForm Noncommercial code and CC BY-NC voice models, so personal non-commercial use only.
+Use it when: You want text-to-speech or dubbing in your own voice without uploading recordings. Clone only voices you have consent for.
+Works with: Windows, Linux, macOS (Apple Silicon); NVIDIA GPU with 8 GB+ recommended
+Install: Download from the [Releases page](https://github.com/tarpetos/mimvox/releases/latest)
+
 ### Best free voice models
 
 Text-to-speech models with open weights and a licence that allows commercial use. Ranks are from the [Artificial Analysis speech arena](https://artificialanalysis.ai/text-to-speech/leaderboard), read on 2026-11-25; check the live board before you commit. Fish Audio Drama 3 (#9) and Breeze TTS 2 (#15) rank higher but are research or non-commercial only, so they are left out. audio.cpp, above, runs models like these locally.
