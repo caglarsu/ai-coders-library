@@ -496,6 +496,14 @@ Use it when: You build a mobile app and want your agent to test it on a real dev
 Works with: Claude Code, Codex and other agents; iPhone through macOS iPhone Mirroring, Android over adb
 Install: `uv tool install --python 3.12 phone-harness`, then `phone-harness doctor`
 
+### Openverse
+Link: https://github.com/WordPress/openverse
+Stars: ★ 1k
+What it does: WordPress's search engine and free API for openly licensed images and audio, including CC0 sound effects from Freesound. Each result carries its licence and a ready-made credit line. MIT.
+Use it when: Your agent needs real images or recorded sounds it may reuse, with the licence and credit attached.
+Works with: Any agent that can call an HTTP API; browser at openverse.org
+Install: `curl "https://api.openverse.org/v1/audio/?q=whoosh&license_type=commercial"`; no key needed for light use
+
 ### SwarmChat
 Link: https://github.com/Pranjal2041/swarmchat
 Stars: ★ 259
