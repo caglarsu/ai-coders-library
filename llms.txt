@@ -1,6 +1,6 @@
 # AI Coder's Library
 
-> 208 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
+> 210 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
 
 Each line below gives an entry's link, stars, when to use it and what it works with: enough to shortlist. Then open the section file for the shortlisted entries' install steps, or read everything in one file: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/llms-full.txt
 
@@ -90,7 +90,7 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 - [Orkas](https://github.com/Orkas-AI/Orkas) — ★ 7.7k — Use it when: You want code changes and the research or release notes that go with them to use the same project files and context. — Works with: macOS, Windows; supported local Claude Code, Codex and OpenCode; managed models or your own provider
 - [OpenComputer](https://github.com/diggerhq/opencomputer) — ★ 2k — Use it when: Your team wants to hand coding tasks to an agent from Slack and get pull requests back, self-hosted. — Works with: Claude Code, Codex, OpenCode; Slack; self-host on AWS, GCP or Azure plus Cloudflare Workers
 
-## Tools (69 entries)
+## Tools (70 entries)
 Covers: CLIs and engines that sit next to your assistant, agent frameworks, and free local LLMs to run
 Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/catalog/tools.md
 - [REA](https://github.com/morluto/rea) — ★ 494.5k — Use it when: You need to understand a binary, app bundle or web app you do not have the source for. — Works with: Claude Code, Codex and other agents; MCP
@@ -155,6 +155,7 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 - [OpenChamber](https://github.com/openchamber/openchamber) — ★ 13.6k — Use it when: You use OpenCode, including with local models, and want a GUI, side-by-side model runs, or to check on sessions from your phone. — Works with: OpenCode (bundled); macOS, Windows, Linux, VS Code, iOS beta, Android
 - [Cube Sandbox](https://github.com/TencentCloud/CubeSandbox) — ★ 13.6k — Use it when: You run many agents' code at once and want hardware isolation on your own servers instead of a hosted sandbox. — Works with: Any agent or app using the E2B SDK; x86_64 or ARM64 Linux with KVM
 - [Phone Harness](https://github.com/phone-harness/phone-harness) — ★ 7.1k — Use it when: You build a mobile app and want your agent to test it on a real device, or to run phone tasks for you. It can tap anything, purchases included, so use a test phone or watch it. — Works with: Claude Code, Codex and other agents; iPhone through macOS iPhone Mirroring, Android over adb
+- [Openverse](https://github.com/WordPress/openverse) — ★ 1k — Use it when: Your agent needs real images or recorded sounds it may reuse, with the licence and credit attached. — Works with: Any agent that can call an HTTP API; browser at openverse.org
 - [SwarmChat](https://github.com/Pranjal2041/swarmchat) — ★ 259 — Use it when: Several agents need to talk to each other and you want to watch the conversation. — Works with: Claude Code and any agent with a shell; Python 3.9+, no dependencies
 - [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) — Size: 21B total, 3.6B active (MoE); 14 GB — Use it when: You want a fast reasoning model with tool use on a 16 GB GPU or a Mac with 16 GB or more. — Licence: Apache-2.0
 - [Gemma 4 26B-A4B](https://huggingface.co/google/gemma-4-26B-A4B) — Size: 26B total, 4B active (MoE); 16 GB as the official QAT build — Use it when: You want text and image input with fast replies for its size; the QAT build keeps quality at 4-bit. A 16 GB card is tight, 24 GB is comfortable. — Licence: Apache-2.0
@@ -189,12 +190,13 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 - [LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) — Use it when: You want video and audio generated together in one pass. — Licence: Free for companies under $10M yearly revenue; paid licence above
 - [Wan 2.2](https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B) — Use it when: You need a licence with no conditions at all. — Licence: Apache-2.0: free for any use, no revenue cap, region or attribution rule
 
-## Audio (15 entries)
+## Audio (16 entries)
 Covers: local speech, voice and music engines, and the best free voice and speech-to-text models
 Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/catalog/audio.md
 - [Voicebox](https://github.com/jamiepine/voicebox) — ★ 62.3k — Use it when: You want a desktop app for voiceovers. Clone only voices you have consent for. — Works with: macOS, Windows
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) — ★ 56.1k — Use it when: You need transcripts or subtitles from recordings without sending audio to a cloud API. Pair it with Whisper small below. — Works with: macOS, Linux, Windows; CPU, Metal, CUDA, Vulkan
 - [OpenWhispr](https://github.com/OpenWhispr/openwhispr) — ★ 12.9k — Use it when: You want to talk your prompts into a coding agent instead of typing them. — Works with: Any app with a text field; macOS, Windows, Linux
+- [earshot](https://github.com/Leonxlnx/earshot) — ★ 6.9k — Use it when: Your agent builds an app, game or video and needs UI sounds, foley or ambience without a stock-audio licence. — Works with: Claude Code and other agents; MCP; Python
 - [Piper](https://github.com/OHF-Voice/piper1-gpl) — ★ 6.6k — Use it when: You need quick, light offline speech, for example in a Home Assistant voice pipeline. Each voice has its own licence. — Works with: Linux, macOS, Windows; Python
 - [audio.cpp](https://github.com/0xShug0/audio.cpp) — ★ 4.7k — Use it when: You want one local tool for many audio models instead of a Python environment per model. Each model keeps its own licence; check its licence list before commercial use. — Works with: macOS, Linux, Windows; CPU, CUDA, Metal, Vulkan, HIP, SYCL; browser via WebGPU
 - [Mimvox](https://github.com/tarpetos/mimvox) — ★ 1.8k — Use it when: You want text-to-speech or dubbing in your own voice without uploading recordings. Clone only voices you have consent for. — Works with: Windows, Linux, macOS (Apple Silicon); NVIDIA GPU with 8 GB+ recommended
