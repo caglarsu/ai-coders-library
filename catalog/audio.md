@@ -4,7 +4,7 @@ Local speech, voice and music: engines that run audio models, and the best free 
 
 ### Voicebox
 Link: https://github.com/jamiepine/voicebox
-Stars: ★ 62.3k
+Stars: ★ 62.5k
 What it does: Open-source AI voice studio: clone, dictate and create voiceovers locally.
 Use it when: You want a desktop app for voiceovers. Clone only voices you have consent for.
 Works with: macOS, Windows
@@ -20,7 +20,7 @@ Install: `brew install whisper-cpp`, then `whisper-cli -m ggml-small.bin -f audi
 
 ### OpenWhispr
 Link: https://github.com/OpenWhispr/openwhispr
-Stars: ★ 12.9k
+Stars: ★ 13k
 What it does: Hotkey voice dictation: speak and the text appears at your cursor, transcribed on your machine with Whisper or Parakeet, or by a cloud model with your own key. Also meeting transcription, notes and an MCP server. On-device use is free with no account; MIT.
 Use it when: You want to talk your prompts into a coding agent instead of typing them.
 Works with: Any app with a text field; macOS, Windows, Linux
@@ -52,7 +52,7 @@ Install: `brew tap 0xShug0/audio-cpp`, `brew trust 0xShug0/audio-cpp`, then `bre
 
 ### Mimvox
 Link: https://github.com/tarpetos/mimvox
-Stars: ★ 1.8k
+Stars: ★ 1.9k
 What it does: Desktop app that clones your own voice locally, then speaks any text in 60+ languages and dubs videos into another language in your voice. No account, no telemetry, offline after setup. New project (November 2026), early version; PolyForm Noncommercial code and CC BY-NC voice models, so personal non-commercial use only.
 Use it when: You want text-to-speech or dubbing in your own voice without uploading recordings. Clone only voices you have consent for.
 Works with: Windows, Linux, macOS (Apple Silicon); NVIDIA GPU with 8 GB+ recommended

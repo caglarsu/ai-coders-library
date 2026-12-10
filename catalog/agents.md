@@ -2,7 +2,7 @@
 
 ### OpenClaw
 Link: https://github.com/openclaw/openclaw
-Stars: ★ 395.9k
+Stars: ★ 396k
 What it does: Personal AI assistant that runs on your machine and acts across your apps and chat platforms.
 Use it when: You want an always-on agent that does tasks for you outside the editor.
 Works with: Any OS; bring your own model
@@ -10,7 +10,7 @@ Install: `npm install -g openclaw@latest` then `openclaw onboard --install-daemo
 
 ### Hermes Agent
 Link: https://github.com/NousResearch/hermes-agent
-Stars: ★ 269.6k
+Stars: ★ 270.1k
 What it does: Nous Research's terminal agent with configurable tools and model providers that learns as you use it.
 Use it when: You want an open-source CLI agent and the freedom to pick your own model.
 Works with: macOS, Linux; many model providers
@@ -18,7 +18,7 @@ Install: `curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash`
 
 ### Paperclip
 Link: https://github.com/paperclipai/paperclip
-Stars: ★ 120.7k
+Stars: ★ 120.9k
 What it does: App for managing a team of AI agents at work: roles, tasks and oversight.
 Use it when: You run several agents on real business work and need to organise them.
 Works with: Claude Code, Codex and others
@@ -26,7 +26,7 @@ Install: `npx paperclipai@latest onboard --yes`
 
 ### OpenDesign
 Link: https://github.com/nexu-io/open-design
-Stars: ★ 111.7k
+Stars: ★ 111.8k
 What it does: Collaborative AI design workspace: start from a brief and let your coding agent build prototypes, websites and motion that follow your design system. A paid cloud plan also exists.
 Use it when: You want design work done by the coding agent you already use, with templates and design systems.
 Works with: Claude Code, Codex and other agent CLIs it finds on your machine; macOS, Windows, Linux from source
@@ -42,7 +42,7 @@ Install: `git clone https://github.com/666ghj/MiroFish.git`, `cp .env.example .e
 
 ### career-ops
 Link: https://github.com/career-ops-hq/career-ops
-Stars: ★ 87.6k
+Stars: ★ 87.8k
 What it does: Job search agent: scans boards, scores each job against your CV, tailors resume and cover letter, tracks applications.
 Use it when: You are job hunting and want your coding assistant to do the legwork. You still press Submit.
 Works with: Claude Code, Codex, OpenCode
@@ -50,7 +50,7 @@ Install: `npx @santifer/career-ops init`
 
 ### Ruflo
 Link: https://github.com/ruvnet/ruflo
-Stars: ★ 83.7k
+Stars: ★ 84k
 What it does: Agent harness for Claude Code and Codex: runs swarms of agents on one task, with plugins and an MCP server.
 Use it when: You want several agents to split up and work through a big task together.
 Works with: Claude Code, Codex; Node
@@ -58,7 +58,7 @@ Install: `npx ruflo@latest init` in your project, then give Claude Code a task
 
 ### AI Job Search
 Link: https://github.com/ai-job-search-dev/ai-job-search
-Stars: ★ 75.2k
+Stars: ★ 75.4k
 What it does: Job application framework on Claude Code: scrapes postings, ranks the fits, tailors your CV and cover letters, and prepares interviews.
 Use it when: You are job hunting and want a structured, local workflow. Keep your copy private: `/setup` writes your personal data into tracked files.
 Works with: Claude Code; Python 3.10+, Bun, LaTeX
@@ -66,7 +66,7 @@ Install: Clone it into a private repo (steps in its README), then run `claude` a
 
 ### DeepTutor
 Link: https://github.com/HKUDS/DeepTutor
-Stars: ★ 66.6k
+Stars: ★ 66.8k
 What it does: Personal AI tutor: chat about your own documents, solve problems step by step, generate questions, and track what you have learned.
 Use it when: You learn from papers, books or course material and want a tutor that remembers you.
 Works with: Hosted and local models; desktop app (macOS, Windows), Docker or pip
@@ -74,7 +74,7 @@ Install: `docker run --rm -p 127.0.0.1:3782:3782 -v deeptutor-data:/app/data ghc
 
 ### Multica
 Link: https://github.com/multica-ai/multica
-Stars: ★ 59.8k
+Stars: ★ 60k
 What it does: Workspace where you assign issues to coding agents like teammates: they pick up work, report progress, raise blockers and hand it back for review. Apache-2.0 with extra terms: hosting it for others needs a paid licence, and the branding must stay.
 Use it when: You run several agent CLIs and want one board to give them work and track it.
 Works with: Claude Code, Codex and other agent CLIs; desktop app or self-host
@@ -98,7 +98,7 @@ Install: `git clone https://github.com/trycompai/crm.git && cd crm`, `cp .env.ex
 
 ### Cloudflare OS
 Link: https://github.com/cloudflare/cloudflare-os
-Stars: ★ 11.9k
+Stars: ★ 12k
 What it does: Cloudflare's internal AI workspace: agent chat with company context, sandboxed mini-apps and guardrails.
 Use it when: You want to give a whole company safe AI agents and build your own version of it.
 Works with: Cloudflare Workers; pnpm
@@ -122,7 +122,7 @@ Install: Desktop app from [GitHub releases](https://github.com/Orkas-AI/Orkas/re
 
 ### OpenComputer
 Link: https://github.com/diggerhq/opencomputer
-Stars: ★ 2k
+Stars: ★ 2.1k
 What it does: Open-source alternative to Devin: mention `@Computer` in a Slack thread and a coding agent works on the task on its own machine while your team watches and steers. A paid cloud also exists.
 Use it when: Your team wants to hand coding tasks to an agent from Slack and get pull requests back, self-hosted.
 Works with: Claude Code, Codex, OpenCode; Slack; self-host on AWS, GCP or Azure plus Cloudflare Workers
