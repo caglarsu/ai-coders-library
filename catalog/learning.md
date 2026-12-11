@@ -45,7 +45,7 @@ Link: https://github.com/ComposioHQ/awesome-claude-skills
 Stars: ★ 81.4k
 What it does: Curated list of Claude skills and resources.
 Use it when: You are looking for a skill this library does not list.
-Works with: Claude Code
+Works with: Claude Code and any agent with skills support
 Start: Read on GitHub
 
 ### Prompt Engineering Guide

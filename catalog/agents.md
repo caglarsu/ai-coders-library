@@ -53,7 +53,7 @@ Link: https://github.com/ruvnet/ruflo
 Stars: ★ 84k
 What it does: Agent harness for Claude Code and Codex: runs swarms of agents on one task, with plugins and an MCP server.
 Use it when: You want several agents to split up and work through a big task together.
-Works with: Claude Code, Codex; Node
+Works with: Claude Code, Codex; Needs: Node
 Install: `npx ruflo@latest init` in your project, then give Claude Code a task
 
 ### AI Job Search
@@ -61,7 +61,7 @@ Link: https://github.com/ai-job-search-dev/ai-job-search
 Stars: ★ 75.4k
 What it does: Job application framework on Claude Code: scrapes postings, ranks the fits, tailors your CV and cover letters, and prepares interviews.
 Use it when: You are job hunting and want a structured, local workflow. Keep your copy private: `/setup` writes your personal data into tracked files.
-Works with: Claude Code; Python 3.10+, Bun, LaTeX
+Works with: Claude Code; Needs: Python 3.10+, Bun, LaTeX
 Install: Clone it into a private repo (steps in its README), then run `claude` and `/setup`
 
 ### DeepTutor

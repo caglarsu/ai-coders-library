@@ -31,7 +31,7 @@ Link: https://github.com/heygen-com/hyperframes
 Stars: ★ 98.3k
 What it does: HeyGen's open-source video editor: your agent writes HTML compositions and renders them to MP4.
 Use it when: You want Claude Code or Codex to make promos, explainers or captioned clips from a prompt, a URL or your footage.
-Works with: Claude Code, Codex; Node
+Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more); Needs: Node
 Install: `npx skills add heygen-com/hyperframes`, then `npx hyperframes init my-video`
 
 ### Manim
@@ -47,7 +47,7 @@ Link: https://github.com/OpenMontageInc/OpenMontage
 Stars: ★ 86.8k
 What it does: Agentic video production system with production pipelines, tools and agent skills. AGPL.
 Use it when: You want an agent to run a whole production: script, assets, edit, render.
-Works with: Claude Code and other agents
+Works with: Any agent that reads files and runs Python (Claude Code, Codex, Cursor, Copilot, Windsurf and more)
 Install: `git clone https://github.com/OpenMontageInc/OpenMontage.git`, then follow its README
 
 ### OBS Studio
@@ -119,7 +119,7 @@ Link: https://github.com/nexu-io/openmotion
 Stars: ★ 19.5k
 What it does: Agentic video studio from the OpenDesign team: give it a reference video or link and your agent rebuilds the shots in HTML with your brand, then you edit timing and render MP4. The default setup uses their hosted MCP; self-hosting is documented.
 Use it when: You want a promo or social video remade in your own style without a video editor.
-Works with: Claude Code, Codex and other agents; your own image, video, music and voice API keys
+Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more); Needs: your own image, video, music and voice API keys
 Install: `npx skills add nexu-io/openmotion --skill openmotion`
 
 ### Stickman Video Director
@@ -127,7 +127,7 @@ Link: https://github.com/kaomei/stickman-video-director
 Stars: ★ 11.1k
 What it does: Agent skill that turns a script into an animated stickman video in 20+ styles for YouTube, Shorts or TikTok: it writes the storyboard, then either renders locally with code (no video-model credits) or writes prompts for a video model. MIT.
 Use it when: You make explainer or story videos and want your agent to direct and render them.
-Works with: Claude Code, Codex and other agents that can run commands
+Works with: Any agent with skills support that can run commands
 Install: Ask your agent: "Help me install this skill: https://github.com/kaomei/stickman-video-director"
 
 ### stable-diffusion.cpp
