@@ -2,7 +2,7 @@
 
 ### Matt Pocock's skills
 Link: https://github.com/mattpocock/skills
-Stars: ★ 344.3k
+Stars: ★ 345k
 What it does: Matt Pocock's own engineering skills, straight from his agent setup.
 Use it when: You want battle-tested everyday skills from a well-known TypeScript educator.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more)
@@ -10,7 +10,7 @@ Install: `claude plugin install mattpocock-skills@claude-plugins-official`; othe
 
 ### Superpowers
 Link: https://github.com/obra/superpowers
-Stars: ★ 335.9k
+Stars: ★ 336.4k
 What it does: Skills framework that makes the agent brainstorm, plan, write tests first, debug systematically and verify before claiming done.
 Use it when: Your assistant jumps straight to code, skips tests, or says "fixed" without checking.
 Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor
@@ -18,7 +18,7 @@ Install: `/plugin install superpowers@claude-plugins-official`
 
 ### ECC
 Link: https://github.com/affaan-m/ECC
-Stars: ★ 320.8k
+Stars: ★ 321.3k
 What it does: Agent harness pack: skills, instincts, memory, security checks and research-first development.
 Use it when: You want one install that tunes your whole agent setup rather than single skills.
 Works with: Claude Code, Codex, OpenCode, Cursor
@@ -26,7 +26,7 @@ Install: `npx ecc-universal@2.2.3 setup`
 
 ### Karpathy Skills
 Link: https://github.com/multica-ai/andrej-karpathy-skills
-Stars: ★ 239.9k
+Stars: ★ 240.1k
 What it does: One CLAUDE.md that counters the LLM coding pitfalls Andrej Karpathy described.
 Use it when: You want a single drop-in file that makes the agent more careful.
 Works with: Claude Code and any agent that reads CLAUDE.md
@@ -34,7 +34,7 @@ Install: `curl -o CLAUDE.md https://raw.githubusercontent.com/forrestchang/andre
 
 ### Ponytail
 Link: https://github.com/DietrichGebert/ponytail
-Stars: ★ 208.4k
+Stars: ★ 209.2k
 What it does: Makes the agent take the simplest solution that works: stdlib before dependencies, one line before fifty.
 Use it when: Your assistant over-engineers: extra abstractions, new dependencies, boilerplate "for later".
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more)
@@ -42,7 +42,7 @@ Install: `/plugin marketplace add DietrichGebert/ponytail` then `/plugin install
 
 ### Anthropic Skills
 Link: https://github.com/anthropics/skills
-Stars: ★ 206.7k
+Stars: ★ 207.1k
 What it does: Anthropic's official agent skills: documents, design, testing and more, plus examples to copy.
 Use it when: You want the reference skills, or a template for writing your own.
 Works with: Claude Code, Claude apps, API
@@ -50,7 +50,7 @@ Install: `/plugin marketplace add anthropics/skills`
 
 ### Agency Agents
 Link: https://github.com/msitarzewski/agency-agents
-Stars: ★ 174k
+Stars: ★ 174.2k
 What it does: 230+ ready-made specialist agent personas (frontend developer, security engineer, marketer, sales and more), each a markdown file with its role, rules and deliverables. An optional desktop app browses and installs them.
 Use it when: You want a specialist subagent for a job your coding agent handles poorly as a generalist.
 Works with: Claude Code, Codex, Cursor, Gemini CLI, Copilot, OpenCode, Aider, Windsurf and more
@@ -58,7 +58,7 @@ Install: `git clone https://github.com/msitarzewski/agency-agents && cd agency-a
 
 ### UI UX Pro Max
 Link: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
-Stars: ★ 162.1k
+Stars: ★ 162.6k
 What it does: Design intelligence skill for professional UI across web and mobile.
 Use it when: Your agent's interfaces look amateur and you want design rules applied.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more)
@@ -66,7 +66,7 @@ Install: `/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill` then `/p
 
 ### Graphify
 Link: https://github.com/Graphify-Labs/graphify
-Stars: ★ 159.5k
+Stars: ★ 159.9k
 What it does: Turns a codebase, docs, SQL schemas and PDFs into a queryable knowledge graph using local AST parsing, no vector store.
 Use it when: Your repo is large and the agent burns tokens grepping and reading files to find its way.
 Works with: Claude Code, Cursor, Codex, Gemini CLI
@@ -74,7 +74,7 @@ Install: `uv tool install graphifyy`, then `/graphify` in your assistant
 
 ### Spec Kit
 Link: https://github.com/github/spec-kit
-Stars: ★ 155k
+Stars: ★ 155.2k
 What it does: GitHub's toolkit for spec-driven development: write the spec, then let the agent build to it.
 Use it when: Your agent drifts on larger features and you want a spec it must follow.
 Works with: Copilot, Claude Code, Gemini CLI and others
@@ -82,7 +82,7 @@ Install: `uv tool install specify-cli`, then `specify init my-project`
 
 ### gstack
 Link: https://github.com/garrytan/gstack
-Stars: ★ 143.4k
+Stars: ★ 143.6k
 What it does: Garry Tan's Claude Code setup: slash commands acting as CEO, eng manager, designer, reviewer, QA with a real browser, security officer and release engineer.
 Use it when: You ship a product alone and want product, design, QA and release roles, not just a coder.
 Works with: Claude Code (other agents partly); Needs: Git, Bun
@@ -90,7 +90,7 @@ Install: `git clone --single-branch --depth 1 https://github.com/garrytan/gstack
 
 ### Awesome DESIGN.md
 Link: https://github.com/VoltAgent/awesome-design-md
-Stars: ★ 138.6k
+Stars: ★ 139.1k
 What it does: DESIGN.md files distilled from well-known brands' design systems.
 Use it when: You want your agent to build UI in a specific, consistent visual style.
 Works with: Any agent
@@ -98,7 +98,7 @@ Install: Copy a DESIGN.md into your project
 
 ### Taste Skill
 Link: https://github.com/Leonxlnx/taste-skill
-Stars: ★ 127.9k
+Stars: ★ 128.3k
 What it does: Gives agents design taste: art direction, reference images and a browser check.
 Use it when: You want pages that do not look like generic AI output.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more)
@@ -106,7 +106,7 @@ Install: `/plugin marketplace add Leonxlnx/taste-skill` then `/plugin install ta
 
 ### Caveman
 Link: https://github.com/JuliusBrussee/caveman
-Stars: ★ 126k
+Stars: ★ 126.2k
 What it does: Skill and local proxy for shorter answers and smaller tool output, with every original recoverable.
 Use it when: You want to cut token spend and wordy replies.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more)
@@ -114,7 +114,7 @@ Install: `npx skills add JuliusBrussee/caveman -g`
 
 ### Impeccable
 Link: https://github.com/pbakaus/impeccable
-Stars: ★ 125k
+Stars: ★ 125.4k
 What it does: Design vocabulary for your agent: commands to polish, critique and audit UI, and a detector for AI-slop design.
 Use it when: Your agent builds UI that looks generic and you want it to look designed.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more); Chrome or Edge for page scans
@@ -122,7 +122,7 @@ Install: `npx impeccable install`
 
 ### Addy Osmani's agent skills
 Link: https://github.com/addyosmani/agent-skills
-Stars: ★ 124k
+Stars: ★ 124.2k
 What it does: 26 production-grade engineering skills, such as code review, testing and performance.
 Use it when: You want a broad, well-maintained set of engineering habits for your agent.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more)
@@ -130,7 +130,7 @@ Install: `npx skills add addyosmani/agent-skills`
 
 ### Archify
 Link: https://github.com/tt-a1i/archify
-Stars: ★ 107.4k
+Stars: ★ 107.9k
 What it does: Turns an idea, plan or codebase into a validated interactive architecture diagram.
 Use it when: You need architecture, sequence or data-flow diagrams that are checked before you see them.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more)
@@ -138,7 +138,7 @@ Install: `npx skills use tt-a1i/archify@archify --agent codex` (swap the agent n
 
 ### Understand Anything
 Link: https://github.com/Egonex-AI/Understand-Anything
-Stars: ★ 96.1k
+Stars: ★ 96.2k
 What it does: Builds an interactive knowledge graph of your code with guided tours, a dashboard and Q&A.
 Use it when: You are new to a codebase, or onboarding someone, and want to see its architecture.
 Works with: Claude Code, Codex, Cursor, Copilot, Gemini CLI, OpenCode, Antigravity, Devin and more
@@ -146,7 +146,7 @@ Install: `/plugin marketplace add Egonex-AI/Understand-Anything` then `/plugin i
 
 ### last30days
 Link: https://github.com/mvanhorn/last30days-skill
-Stars: ★ 83.2k
+Stars: ★ 83.5k
 What it does: Researches a topic across Reddit, X, YouTube, Hacker News, Polymarket and the web, then writes a grounded summary.
 Use it when: You need to know what people are saying about a tool or topic right now.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more)
@@ -154,7 +154,7 @@ Install: `/plugin marketplace add mvanhorn/last30days-skill` then `/plugin insta
 
 ### Diagram Design
 Link: https://github.com/cathrynlavery/diagram-design
-Stars: ★ 81.3k
+Stars: ★ 81.5k
 What it does: 52 editorial diagram types as self-contained HTML and SVG, styled to match your site.
 Use it when: You want diagrams for docs or a blog that look like they belong there, not like Mermaid.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more)
@@ -162,7 +162,7 @@ Install: `npx skills add cathrynlavery/diagram-design`
 
 ### Humanizer
 Link: https://github.com/blader/humanizer
-Stars: ★ 79.2k
+Stars: ★ 79.6k
 What it does: Removes the tell-tale signs of AI-generated writing from text.
 Use it when: Your docs, posts or emails read like a chatbot wrote them.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more)
@@ -178,7 +178,7 @@ Install: `npm install -g @fission-ai/openspec@latest`
 
 ### CLI-Anything
 Link: https://github.com/HKUDS/CLI-Anything
-Stars: ★ 72.5k
+Stars: ★ 72.7k
 What it does: Generates agent-friendly CLIs for desktop software (CAD, 3D, office, media) and hosts a hub of community-built ones.
 Use it when: You want your agent to drive an app that has no API or CLI of its own.
 Works with: Claude Code, any agent that runs shell commands
@@ -186,7 +186,7 @@ Install: `/plugin marketplace add HKUDS/CLI-Anything` then `/plugin install cli-
 
 ### Hallmark
 Link: https://github.com/Nutlope/hallmark
-Stars: ★ 69.2k
+Stars: ★ 69.5k
 What it does: Design skill from Together AI that keeps pages from looking AI-generated: 50 themes, layouts built around what the visitor came to do, and checks for contrast, focus, motion and phone layout in a real browser.
 Use it when: Your agent builds landing pages or UIs that all look the same.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more); Needs: Node 18+
@@ -194,7 +194,7 @@ Install: `npx skills add nutlope/hallmark -g`, or in Claude Code `/plugin market
 
 ### i-have-adhd
 Link: https://github.com/ayghri/i-have-adhd
-Stars: ★ 66k
+Stars: ★ 66.1k
 What it does: Makes the agent lead with the next action, number steps and stop burying the answer.
 Use it when: Long agent replies lose you, or you want answers you can act on at a glance.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more)
@@ -202,7 +202,7 @@ Install: `claude plugin marketplace add ayghri/i-have-adhd` then `claude plugin 
 
 ### Marketing Skills
 Link: https://github.com/coreyhaines31/marketingskills
-Stars: ★ 65.6k
+Stars: ★ 65.8k
 What it does: Marketing skills: conversion, copywriting, SEO, analytics and growth engineering.
 Use it when: You built the product and now need landing pages, copy and growth work done well.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more)
@@ -210,7 +210,7 @@ Install: `npx skills add coreyhaines31/marketingskills`
 
 ### Emil Kowalski's skills
 Link: https://github.com/emilkowalski/skills
-Stars: ★ 64.4k
+Stars: ★ 64.7k
 What it does: UI and animation skills from a designer-engineer who worked at Vercel and Linear: they list the small mistakes agents make, like the wrong easing or a solid border where a soft shadow belongs, and how to fix them.
 Use it when: You want animations and interface details that feel right, not just work.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more)
@@ -218,7 +218,7 @@ Install: `npx skills@latest add emilkowalski/skills`
 
 ### Academic Research Skills
 Link: https://github.com/Imbad0202/academic-research-skills
-Stars: ★ 60.4k
+Stars: ★ 60.5k
 What it does: Claude Code skills for the whole academic paper pipeline: research, literature review, writing, peer review and revision. Non-commercial licence (CC BY-NC 4.0).
 Use it when: You write papers or literature reviews and want a guided, checked process.
 Works with: Claude Code, claude.ai and Claude Desktop (paid plans)
@@ -226,7 +226,7 @@ Install: `/plugin marketplace add Imbad0202/academic-research-skills`, then `/pl
 
 ### Scientific Agent Skills
 Link: https://github.com/K-Dense-AI/scientific-agent-skills
-Stars: ★ 60.2k
+Stars: ★ 60.3k
 What it does: 177 skills that turn an agent into a research assistant for science: databases, analysis libraries such as scanpy, and lab workflows.
 Use it when: You use an agent for scientific research or data analysis.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more)
@@ -234,7 +234,7 @@ Install: `npx skills add K-Dense-AI/scientific-agent-skills`
 
 ### Obsidian Skills
 Link: https://github.com/obsidianmd/obsidian-skills
-Stars: ★ 57.9k
+Stars: ★ 58.1k
 What it does: Teaches your agent Obsidian and open formats: Markdown, Bases, JSON Canvas.
 Use it when: You keep notes or docs in Obsidian and want the agent to edit them properly.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more)
@@ -250,7 +250,7 @@ Install: `npx bmad-method install`
 
 ### rust-anything
 Link: https://github.com/erkamyaman/rust-anything
-Stars: ★ 15.9k
+Stars: ★ 16.1k
 What it does: Rewrites an app in Rust one piece at a time, checking each step against the original's recorded behaviour.
 Use it when: You want to port a TypeScript or Python CLI, server or library to Rust without breaking it.
 Works with: Claude Code, Codex, Cursor, Gemini CLI, OpenCode and any MCP client; Needs: Rust toolchain
@@ -266,7 +266,7 @@ Install: `npx @opengsd/gsd-core@latest`
 
 ### App Store Compliance
 Link: https://github.com/mjmirza/app-store-compliance
-Stars: ★ 11.7k
+Stars: ★ 11.8k
 What it does: Pre-submission guard with 124 documented App Store and Google Play rejection patterns and fixes. Free under $20M yearly revenue.
 Use it when: You are about to submit a mobile app and want to avoid a rejection.
 Works with: Any agent that reads files
@@ -282,7 +282,7 @@ Install: `npx skills add openfilm/openfilm` (Node 22.2+, ffmpeg), or the desktop
 
 ### Blender Skills
 Link: https://github.com/EL4CTEO/blender-skills
-Stars: ★ 5.6k
+Stars: ★ 5.7k
 What it does: 28 tested Blender skills for the whole 3D pipeline: modeling, UVs, texturing, baking, rigging, animation, rendering, simulation and export to game engines. Works through a Blender MCP server or runs Blender in the background.
 Use it when: Your agent builds or edits 3D assets in Blender.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more); Needs: Blender 5.2 or newer
