@@ -7,7 +7,7 @@ Link: https://github.com/cloudflare/security-audit-skill
 Stars: ★ 84.1k
 What it does: Cloudflare's skill for multi-phase security audits with independently verified, machine-readable findings.
 Use it when: You want your agent to audit your own code with fewer false positives.
-Works with: Claude Code and other agents
+Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more)
 Install: `npx skills add https://github.com/cloudflare/security-audit-skill`
 
 ### Strix
@@ -39,7 +39,7 @@ Link: https://github.com/elementalsouls/Claude-BugHunter
 Stars: ★ 37.3k
 What it does: 84 skills and 15 commands for bug hunting and red-team work, built from 681 disclosed reports.
 Use it when: You do authorised bug bounty or red-team work with Claude Code.
-Works with: Claude Code
+Works with: Claude Code, Codex, OpenCode, Hermes Agent, Antigravity (plain SKILL.md skills)
 Install: `/plugin marketplace add elementalsouls/Claude-BugHunter` then `/plugin install claude-bughunter@elementalsouls`
 
 ### ARTEX
@@ -103,7 +103,7 @@ Link: https://github.com/qybaihe/bla
 Stars: ★ 8.6k
 What it does: MCP server and CLI that hardens release builds (JS/TS bundles, Electron ASAR, WASM, Python, native binaries, model files) against AI reverse-engineering agents with decoys and obfuscation. Launched October 2026; its benchmarks are the authors' own.
 Use it when: You ship closed-source builds and want AI agents to struggle to clone your logic. Run your own tests on the hardened output before shipping.
-Works with: Claude Code, Codex, Cursor and any MCP client; Node 22+
+Works with: Claude Code, Codex, Cursor and any MCP client; Needs: Node 22+
 Install: `npx bla-agents harden .`, then `--apply` to replace the build
 
 ### Opengrep

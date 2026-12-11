@@ -5,7 +5,7 @@ Link: https://github.com/morluto/rea
 Stars: ★ 495.6k
 What it does: Reverse engineering with agents, from app behaviour down to native binaries.
 Use it when: You need to understand a binary, app bundle or web app you do not have the source for.
-Works with: Claude Code, Codex and other agents; MCP
+Works with: Any MCP client (Claude Code, Codex, Cursor and more)
 Install: `npx rea-agents setup`
 
 ### Firecrawl
@@ -93,7 +93,7 @@ Link: https://github.com/thedotmack/claude-mem
 Stars: ★ 122.5k
 What it does: Captures what your agent does, compresses it, and brings the relevant parts back next session.
 Use it when: Your agent forgets everything between sessions.
-Works with: Claude Code and other agents
+Works with: Claude Code, Codex, Cursor, OpenCode, Antigravity CLI and more
 Install: `npx claude-mem install`
 
 ### Agent-Reach
@@ -101,7 +101,7 @@ Link: https://github.com/Panniantong/Agent-Reach
 Stars: ★ 119.3k
 What it does: One CLI for your agent to read and search X, Reddit, YouTube, GitHub and more without API fees.
 Use it when: Your agent needs social and video sites as sources.
-Works with: Claude Code and other agents
+Works with: Any agent that runs shell commands (Claude Code, Codex, OpenClaw, Hermes Agent and more)
 Install: See its README
 
 ### Playwright
@@ -173,8 +173,8 @@ Link: https://github.com/hugohe3/ppt-master
 Stars: ★ 83.8k
 What it does: Turns a document or topic into a native PowerPoint deck with real shapes, transitions and animations you can edit, not pictures of slides.
 Use it when: You need editable decks from reports or notes.
-Works with: Claude Code (tested most), Codex and other agents; Python 3.10+
-Install: `/plugin marketplace add hugohe3/ppt-master`, then `/plugin install ppt-master@ppt-master`
+Works with: Any agent with skills support: Claude Code (tested most), Codex, Cursor, Gemini CLI, Antigravity and more; Needs: Python 3.10+
+Install: `/plugin marketplace add hugohe3/ppt-master`, then `/plugin install ppt-master@ppt-master`; other agents: `npx skills add hugohe3/ppt-master`
 
 ### Unsloth
 Link: https://github.com/unslothai/unsloth
@@ -213,7 +213,7 @@ Link: https://github.com/colbymchenry/codegraph
 Stars: ★ 80k
 What it does: Pre-indexed code knowledge graph that stays in sync with your code.
 Use it when: Your agent spends many turns searching a large codebase.
-Works with: Claude Code, Codex, Gemini, Cursor, OpenCode and others
+Works with: Claude Code, Cursor, Codex, OpenCode, Gemini CLI, Antigravity, Copilot, Kiro and more
 Install: `npm i -g @colbymchenry/codegraph`
 
 ### Docling
@@ -253,7 +253,7 @@ Link: https://github.com/upstash/context7
 Stars: ★ 66.2k
 What it does: Feeds agents up-to-date library documentation.
 Use it when: Your agent writes code against outdated APIs.
-Works with: Claude Code, Cursor, Codex and others; MCP
+Works with: Any MCP client (Claude Code, Codex, Cursor and more)
 Install: `npx ctx7 setup`
 
 ### LiteLLM
@@ -285,7 +285,7 @@ Link: https://github.com/MemPalace/mempalace
 Stars: ★ 60.9k
 What it does: Free open-source AI memory system with strong benchmark results.
 Use it when: You want local, free long-term memory for an agent.
-Works with: Claude Code and other agents; Python
+Works with: Any MCP client or agent with skills support (Claude Code, Gemini CLI, Antigravity and more); Needs: Python
 Install: `uv tool install mempalace`
 
 ### Open Code Review
@@ -493,7 +493,7 @@ Link: https://github.com/phone-harness/phone-harness
 Stars: ★ 7.2k
 What it does: Lets your coding agent see and use your real phone: tap, type, scroll and read the screen, with nothing installed on the phone. The company also sells hosted cloud phones.
 Use it when: You build a mobile app and want your agent to test it on a real device, or to run phone tasks for you. It can tap anything, purchases included, so use a test phone or watch it.
-Works with: Claude Code, Codex and other agents; iPhone through macOS iPhone Mirroring, Android over adb
+Works with: Any agent that runs shell commands (Claude Code, Codex and more); MCP for cloud phones; iPhone through macOS iPhone Mirroring, Android over adb
 Install: `uv tool install --python 3.12 phone-harness`, then `phone-harness doctor`
 
 ### Openverse
@@ -509,7 +509,7 @@ Link: https://github.com/Pranjal2041/swarmchat
 Stars: ★ 259
 What it does: Open-source Slack for AI agents: channels, DMs, threads and files through a CLI, plus a live browser view of every chat. `swarmchat wait` blocks until a reply arrives, so a waiting agent spends no tokens.
 Use it when: Several agents need to talk to each other and you want to watch the conversation.
-Works with: Claude Code and any agent with a shell; Python 3.9+, no dependencies
+Works with: Any agent that runs shell commands; Needs: Python 3.9+ (no other dependencies)
 Install: `pip install swarmchat`, then `swarmchat serve`
 
 ### Free local LLMs

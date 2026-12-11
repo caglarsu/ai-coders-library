@@ -31,8 +31,8 @@ Link: https://github.com/Leonxlnx/earshot
 Stars: ★ 6.9k
 What it does: Sound effects for coding agents: the agent asks in words and earshot renders a new take from 922 designs, most rebuilt in code from public-domain recordings. It can also listen to a sound file and describe it. Runs on your CPU and downloads nothing to make a sound; MCP server, Claude Code plugin and agent skills. MIT; everything it renders is yours to use, commercial too.
 Use it when: Your agent builds an app, game or video and needs UI sounds, foley or ambience without a stock-audio licence.
-Works with: Claude Code and other agents; MCP; Python
-Install: `pip install "earshot[mcp] @ git+https://github.com/Leonxlnx/earshot"`, then `claude mcp add earshot -- earshot mcp` (the PyPI name `earshot` is another project)
+Works with: Any MCP client or agent with skills support (Claude Code, Codex, Cursor and more); Needs: Python
+Install: `pip install "earshot[mcp] @ git+https://github.com/Leonxlnx/earshot"`, then `claude mcp add earshot -- earshot mcp` or `earshot mcp` in any client's MCP config (the PyPI name `earshot` is another project)
 
 ### Piper
 Link: https://github.com/OHF-Voice/piper1-gpl
