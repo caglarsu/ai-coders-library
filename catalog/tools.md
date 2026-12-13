@@ -488,6 +488,14 @@ Use it when: You run many agents' code at once and want hardware isolation on yo
 Works with: Any agent or app using the E2B SDK; x86_64 or ARM64 Linux with KVM
 Install: `curl -sL https://github.com/tencentcloud/CubeSandbox/raw/master/deploy/one-click/online-install.sh | bash` as root on a KVM server; cloud VMs follow the quick start first
 
+### Kev
+Link: https://github.com/jaredpalmer/kev
+Stars: ★ 10.7k
+What it does: Open decision models from Jared Palmer in four sizes (0.8B, 4B, 9B, 27B), built on Qwen3.5 and Qwen3.8: they answer yes/no, multiple-choice and rating questions about a text with calibrated probabilities. The server speaks TypeSafe's System One API, so code written for Jev runs against it unchanged; Kev-27B scores within a point of Jev on new sources. A coding-agent skill fine-tunes it on your own labels. Apache-2.0, weights included.
+Use it when: You want Jev-style typed decisions on your own hardware, or a decision model tuned on your own labels.
+Works with: Python 3.12 or 3.13; CUDA or Apple silicon (MLX); fine-tune skill in any agent with skills support; the skill and hosted endpoints run on Modal
+Install: `git clone https://github.com/jaredpalmer/kev && cd kev && uv sync --extra serve`, then `uv run --extra serve python -m kev.serve --run jaredpalmer/kev-4b --port 8009` (the PyPI name `kev` is another project); fine-tune skill: `npx skills add jaredpalmer/kev@kev-finetune`
+
 ### Phone Harness
 Link: https://github.com/phone-harness/phone-harness
 Stars: ★ 7.2k
