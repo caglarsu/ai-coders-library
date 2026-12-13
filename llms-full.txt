@@ -1,6 +1,6 @@
 # AI Coder's Library
 
-> 210 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
+> 212 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
 
 ## How to answer the user
 1. Find out, if you do not already know: which coding assistant they use, their languages and stack, and what slows them down today.
@@ -521,6 +521,14 @@ What it does: MIT-licensed desktop workspace where Commander coordinates special
 Use it when: You want code changes and the research or release notes that go with them to use the same project files and context.
 Works with: macOS, Windows; supported local Claude Code, Codex and OpenCode; managed models or your own provider
 Install: Desktop app from [GitHub releases](https://github.com/Orkas-AI/Orkas/releases)
+
+### OhMyGame
+Link: https://github.com/WhiteTowerAI/ohmygame
+Stars: ★ 6.2k
+What it does: Desktop studio where an agent makes a whole game from a description: design doc, art, code, and one canvas for images, video, 3D models, animation and sound. Plugins cover Godot, Unity, Unreal Engine, Blender, Aseprite and Tiled. Apache-2.0; ships without a model. Release builds send usage data and crash reports until you turn that off in Settings → About; the Windows build is not code-signed yet.
+Use it when: You want to make a game with AI, from a web game in Phaser or Three.js to a project in your own engine.
+Works with: Claude Code, Codex, OpenCode, or 40+ model providers with your own keys; macOS (Apple silicon), Windows
+Install: Download from [ohmygame.ai](https://ohmygame.ai) only: an unofficial look-alike GitHub repo serves its own installer
 
 ### OpenComputer
 Link: https://github.com/diggerhq/opencomputer
@@ -1343,6 +1351,14 @@ What it does: Desktop app that clones your own voice locally, then speaks any te
 Use it when: You want text-to-speech or dubbing in your own voice without uploading recordings. Clone only voices you have consent for.
 Works with: Windows, Linux, macOS (Apple Silicon); NVIDIA GPU with 8 GB+ recommended
 Install: Download from the [Releases page](https://github.com/tarpetos/mimvox/releases/latest)
+
+### ACE Music V1 Flash
+Link: https://github.com/ACE-Music/ACE-Music-V1-Flash
+Stars: ★ 1.3k
+What it does: Local song generator from the ACE-Step team: give it a description and lyrics and it streams a full song with vocals; it can write the melody and chords as an editable score first. Runs down to an 8 GB laptop GPU and writes songs faster than they play. New project (December 2026). Code Apache-2.0; the weights use a community licence: free, commercial use included, until yearly revenue passes $500,000; any product built on it must show an "ACE Music" link to acemusic.ai; a service mainly for music generation needs a separate licence; outputs may not train other models.
+Use it when: You want songs or background music made on your own machine, for a game, video or app.
+Works with: macOS (Apple silicon), Windows, Linux; NVIDIA, AMD, Apple silicon, Vulkan or CPU
+Install: Desktop app from its [releases](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest), or `curl -fsSL https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/install.sh | sh`
 
 ### Best free voice models
 

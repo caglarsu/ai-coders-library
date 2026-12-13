@@ -1,6 +1,6 @@
 # AI Coder's Library
 
-> 210 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
+> 212 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
 
 Each line below gives an entry's link, stars, when to use it and what it works with: enough to shortlist. Then open the section file for the shortlisted entries' install steps, or read everything in one file: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/llms-full.txt
 
@@ -70,7 +70,7 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 - [hyperresearch](https://github.com/jordan-gibbs/hyperresearch) — ★ 5.3k — Use it when: You want a cited research report from your coding agent instead of a chat answer. — Works with: Claude Code, Codex; Needs: Python 3.11+
 - [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) — ★ 2.2k — Use it when: Your AI-made videos look generic and you want motion-designer timing and typography. — Works with: Claude Code and any agent with skills support; Needs: Node 22+, Python 3, ffmpeg, Chrome
 
-## Agents (16 entries)
+## Agents (17 entries)
 Covers: standalone AI agents you run yourself
 Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/catalog/agents.md
 - [OpenClaw](https://github.com/openclaw/openclaw) — ★ 396.1k — Use it when: You want an always-on agent that does tasks for you outside the editor. — Works with: Any OS; bring your own model
@@ -88,6 +88,7 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 - [Cloudflare OS](https://github.com/cloudflare/cloudflare-os) — ★ 12k — Use it when: You want to give a whole company safe AI agents and build your own version of it. — Works with: Cloudflare Workers; pnpm
 - [Mailflare](https://github.com/hieunc229/mailflare) — ★ 9.1k — Use it when: You want your own mail and calendar that your agents can read and act on. — Works with: Cloudflare Workers, Docker or Vercel; any MCP client
 - [Orkas](https://github.com/Orkas-AI/Orkas) — ★ 7.4k — Use it when: You want code changes and the research or release notes that go with them to use the same project files and context. — Works with: macOS, Windows; supported local Claude Code, Codex and OpenCode; managed models or your own provider
+- [OhMyGame](https://github.com/WhiteTowerAI/ohmygame) — ★ 6.2k — Use it when: You want to make a game with AI, from a web game in Phaser or Three.js to a project in your own engine. — Works with: Claude Code, Codex, OpenCode, or 40+ model providers with your own keys; macOS (Apple silicon), Windows
 - [OpenComputer](https://github.com/diggerhq/opencomputer) — ★ 2.1k — Use it when: Your team wants to hand coding tasks to an agent from Slack and get pull requests back, self-hosted. — Works with: Claude Code, Codex, OpenCode; Slack; self-host on AWS, GCP or Azure plus Cloudflare Workers
 
 ## Tools (70 entries)
@@ -190,7 +191,7 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 - [LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) — Use it when: You want video and audio generated together in one pass. — Licence: Free for companies under $10M yearly revenue; paid licence above
 - [Wan 2.2](https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B) — Use it when: You need a licence with no conditions at all. — Licence: Apache-2.0: free for any use, no revenue cap, region or attribution rule
 
-## Audio (16 entries)
+## Audio (17 entries)
 Covers: local speech, voice and music engines, and the best free voice and speech-to-text models
 Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/catalog/audio.md
 - [Voicebox](https://github.com/jamiepine/voicebox) — ★ 62.7k — Use it when: You want a desktop app for voiceovers. Clone only voices you have consent for. — Works with: macOS, Windows
@@ -200,6 +201,7 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 - [Piper](https://github.com/OHF-Voice/piper1-gpl) — ★ 6.6k — Use it when: You need quick, light offline speech, for example in a Home Assistant voice pipeline. Each voice has its own licence. — Works with: Linux, macOS, Windows; Python
 - [audio.cpp](https://github.com/0xShug0/audio.cpp) — ★ 4.8k — Use it when: You want one local tool for many audio models instead of a Python environment per model. Each model keeps its own licence; check its licence list before commercial use. — Works with: macOS, Linux, Windows; CPU, CUDA, Metal, Vulkan, HIP, SYCL; browser via WebGPU
 - [Mimvox](https://github.com/tarpetos/mimvox) — ★ 2.1k — Use it when: You want text-to-speech or dubbing in your own voice without uploading recordings. Clone only voices you have consent for. — Works with: Windows, Linux, macOS (Apple Silicon); NVIDIA GPU with 8 GB+ recommended
+- [ACE Music V1 Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) — ★ 1.3k — Use it when: You want songs or background music made on your own machine, for a game, video or app. — Works with: macOS (Apple silicon), Windows, Linux; NVIDIA, AMD, Apple silicon, Vulkan or CPU
 - [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) — Use it when: You want the best free voice quality, in English, Chinese, Japanese, Korean or major European languages. — Licence: MIT
 - [Phonon 31M](https://huggingface.co/gradium/phonon-31m-en) — Use it when: You need English speech from a tiny model on modest hardware. — Licence: Apache-2.0
 - [Kokoro 82M](https://huggingface.co/hexgrad/Kokoro-82M) — Use it when: You want a small, fast, widely supported voice model for narration. — Licence: Apache-2.0

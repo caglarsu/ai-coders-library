@@ -120,6 +120,14 @@ Use it when: You want code changes and the research or release notes that go wit
 Works with: macOS, Windows; supported local Claude Code, Codex and OpenCode; managed models or your own provider
 Install: Desktop app from [GitHub releases](https://github.com/Orkas-AI/Orkas/releases)
 
+### OhMyGame
+Link: https://github.com/WhiteTowerAI/ohmygame
+Stars: ★ 6.2k
+What it does: Desktop studio where an agent makes a whole game from a description: design doc, art, code, and one canvas for images, video, 3D models, animation and sound. Plugins cover Godot, Unity, Unreal Engine, Blender, Aseprite and Tiled. Apache-2.0; ships without a model. Release builds send usage data and crash reports until you turn that off in Settings → About; the Windows build is not code-signed yet.
+Use it when: You want to make a game with AI, from a web game in Phaser or Three.js to a project in your own engine.
+Works with: Claude Code, Codex, OpenCode, or 40+ model providers with your own keys; macOS (Apple silicon), Windows
+Install: Download from [ohmygame.ai](https://ohmygame.ai) only: an unofficial look-alike GitHub repo serves its own installer
+
 ### OpenComputer
 Link: https://github.com/diggerhq/opencomputer
 Stars: ★ 2.1k

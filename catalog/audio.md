@@ -58,6 +58,14 @@ Use it when: You want text-to-speech or dubbing in your own voice without upload
 Works with: Windows, Linux, macOS (Apple Silicon); NVIDIA GPU with 8 GB+ recommended
 Install: Download from the [Releases page](https://github.com/tarpetos/mimvox/releases/latest)
 
+### ACE Music V1 Flash
+Link: https://github.com/ACE-Music/ACE-Music-V1-Flash
+Stars: ★ 1.3k
+What it does: Local song generator from the ACE-Step team: give it a description and lyrics and it streams a full song with vocals; it can write the melody and chords as an editable score first. Runs down to an 8 GB laptop GPU and writes songs faster than they play. New project (December 2026). Code Apache-2.0; the weights use a community licence: free, commercial use included, until yearly revenue passes $500,000; any product built on it must show an "ACE Music" link to acemusic.ai; a service mainly for music generation needs a separate licence; outputs may not train other models.
+Use it when: You want songs or background music made on your own machine, for a game, video or app.
+Works with: macOS (Apple silicon), Windows, Linux; NVIDIA, AMD, Apple silicon, Vulkan or CPU
+Install: Desktop app from its [releases](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest), or `curl -fsSL https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/install.sh | sh`
+
 ### Best free voice models
 
 Text-to-speech models with open weights and a licence that allows commercial use. Ranks are from the [Artificial Analysis speech arena](https://artificialanalysis.ai/text-to-speech/leaderboard), read on 2026-11-25; check the live board before you commit. Fish Audio Drama 3 (#9) and Breeze TTS 2 (#15) rank higher but are research or non-commercial only, so they are left out. audio.cpp, above, runs models like these locally.
