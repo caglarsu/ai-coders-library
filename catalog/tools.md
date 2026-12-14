@@ -512,6 +512,14 @@ Use it when: Your agent needs real images or recorded sounds it may reuse, with 
 Works with: Any agent that can call an HTTP API; browser at openverse.org
 Install: `curl "https://api.openverse.org/v1/audio/?q=whoosh&license_type=commercial"`; no key needed for light use
 
+### ClickHouse Loom
+Link: https://github.com/ClickHouse/loom
+Stars: ★ 324
+What it does: Self-hosted memory server for coding agents, from ClickHouse: lessons stay linked to the functions and files they name and are flagged when that code changes; it also serves a code index, document search and run history. Apache-2.0. Runs without keys on a small local embedding model; add an LLM key in Settings for summaries and answers. Sends daily adoption reports to ClickHouse by default (install ID, version, and active accounts per user email domain); set `LOOM_ADOPTION_TELEMETRY_ENABLED=false` to stop them.
+Use it when: Your agents relearn the same lessons about your codebase each session, or saved notes go stale after a refactor.
+Works with: Claude Code and Codex plugins (show a file's lessons before an edit); any MCP client, Cursor included; Needs: Docker with Compose v2
+Install: `curl -fsSL https://github.com/ClickHouse/loom/releases/latest/download/install.sh -o loom-install.sh && sh loom-install.sh && rm loom-install.sh`
+
 ### SwarmChat
 Link: https://github.com/Pranjal2041/swarmchat
 Stars: ★ 259
