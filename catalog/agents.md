@@ -135,3 +135,11 @@ What it does: Open-source alternative to Devin: mention `@Computer` in a Slack t
 Use it when: Your team wants to hand coding tasks to an agent from Slack and get pull requests back, self-hosted.
 Works with: Claude Code, Codex, OpenCode; Slack; self-host on AWS, GCP or Azure plus Cloudflare Workers
 Install: Cloud at app.opencomputer.dev, or self-host following docs.opencomputer.dev/self-hosting
+
+### Alook
+Link: https://github.com/alookai/alook
+Stars: ★ 1.7k
+What it does: Open-source workspace where people and the coding agents running on their own machines share rooms, channels and DMs; each agent keeps one identity across rooms. Desktop app, or the browser on a computer or phone. Apache-2.0; the hosted service at alook.ai has a free plan and paid plans. Agents run with permission prompts off (Claude Code in bypass mode, Codex with full access), so anyone in a room can have your agent run commands on your machine: invite only people you trust.
+Use it when: You and your team want to talk to and coordinate local coding agents in shared rooms alongside teammates, from desktop or mobile.
+Works with: Claude Code, Codex, Cursor, OpenCode, Pi, Grok, Antigravity; macOS, Windows, Linux; Needs: Node.js 22.12+
+Install: `npx @alook/app onboard`, or connect a local runtime at alook.ai

@@ -1,6 +1,6 @@
 # AI Coder's Library
 
-> 213 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
+> 214 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
 
 Each line below gives an entry's link, stars, when to use it and what it works with: enough to shortlist. Then open the section file for the shortlisted entries' install steps, or read everything in one file: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/llms-full.txt
 
@@ -12,7 +12,8 @@ Each line below gives an entry's link, stars, when to use it and what it works w
 5. For video and voice models, check the live leaderboards linked in the Video creation and Audio sections; the ranks in this file are a dated snapshot.
 6. For models, give the **Run** line instead of an install step.
 7. If nothing here fits, say so. Do not pad the list.
-8. Before you answer, check your picks against these groups of look-alikes and keep at most one per group; a second one from the same group is padding, not a pick. Name the runner-up in a few words instead. General agent-habit packs: Superpowers, Matt Pocock's skills, Karpathy Skills, Addy Osmani's agent skills, ECC. Planning and spec process: Spec Kit, OpenSpec, BMAD Method, Get Shit Done. UI look: UI UX Pro Max, Impeccable, Taste Skill, Hallmark, Awesome DESIGN.md. Codebase maps: Graphify, Understand Anything. Diagrams: Archify, Diagram Design. Teams of agents you manage from one place: Paperclip, Multica, Ruflo, Orkas. Sandboxes that run agent code: OpenShell, Cube Sandbox. Voice dictation: OpenWhispr, Voicebox. Screen recording: OBS Studio, Cap. Script-to-video for faceless channels: MoneyPrinterTurbo, Stickman Video Director. Voice cloning studios: Voicebox, Mimvox. Vector search: Qdrant, turbovec. Decision models: Laya, Kev. Coding agents: one at most. Treat any other two entries that do the same job the same way.
+8. Before you answer, check your picks against these groups of look-alikes and keep at most one per group; a second one from the same group is padding, not a pick. Name the runner-up in a few words instead. General agent-habit packs: Superpowers, Matt Pocock's skills, Karpathy Skills, Addy Osmani's agent skills, ECC. Planning and spec process: Spec Kit, OpenSpec, BMAD Method, Get Shit Done. UI look: UI UX Pro Max, Impeccable, Taste Skill, Hallmark, Awesome DESIGN.md. Codebase maps: Graphify, Understand Anything. Diagrams: Archify, Diagram Design. Teams of agents you manage from one place: Paperclip, Multica, Ruflo, Orkas, Alook. Sandboxes that run agent code: OpenShell, Cube Sandbox. Voice dictation: OpenWhispr, Voicebox. Screen recording: OBS Studio, Cap. Script-to-video for faceless channels: MoneyPrinterTurbo, Stickman Video Director. Voice cloning studios: Voicebox, Mimvox. Vector search: Qdrant, turbovec. Decision models: Laya, Kev. Coding agents: one at most. Treat any other two entries that do the same job the same way.
+9. Before you recommend an entry, read its **What it does** in the section file and pass on any caution it gives, in one short line: agents that run without permission prompts, usage data sent by default, a required sign-in or paid plan, an unsigned build, or an unofficial look-alike to avoid.
 
 ## Coding agents (10 entries)
 Covers: the agents themselves, in terminal, IDE and editor
@@ -70,7 +71,7 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 - [hyperresearch](https://github.com/jordan-gibbs/hyperresearch) — ★ 5.3k — Use it when: You want a cited research report from your coding agent instead of a chat answer. — Works with: Claude Code, Codex; Needs: Python 3.11+
 - [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) — ★ 2.2k — Use it when: Your AI-made videos look generic and you want motion-designer timing and typography. — Works with: Claude Code and any agent with skills support; Needs: Node 22+, Python 3, ffmpeg, Chrome
 
-## Agents (17 entries)
+## Agents (18 entries)
 Covers: standalone AI agents you run yourself
 Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/catalog/agents.md
 - [OpenClaw](https://github.com/openclaw/openclaw) — ★ 396.1k — Use it when: You want an always-on agent that does tasks for you outside the editor. — Works with: Any OS; bring your own model
@@ -90,6 +91,7 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 - [Orkas](https://github.com/Orkas-AI/Orkas) — ★ 7.4k — Use it when: You want code changes and the research or release notes that go with them to use the same project files and context. — Works with: macOS, Windows; supported local Claude Code, Codex and OpenCode; managed models or your own provider
 - [OhMyGame](https://github.com/WhiteTowerAI/ohmygame) — ★ 6.3k — Use it when: You want to make a game with AI, from a web game in Phaser or Three.js to a project in your own engine. — Works with: Claude Code, Codex, OpenCode, or 40+ model providers with your own keys; macOS (Apple silicon), Windows
 - [OpenComputer](https://github.com/diggerhq/opencomputer) — ★ 2.1k — Use it when: Your team wants to hand coding tasks to an agent from Slack and get pull requests back, self-hosted. — Works with: Claude Code, Codex, OpenCode; Slack; self-host on AWS, GCP or Azure plus Cloudflare Workers
+- [Alook](https://github.com/alookai/alook) — ★ 1.7k — Use it when: You and your team want to talk to and coordinate local coding agents in shared rooms alongside teammates, from desktop or mobile. — Works with: Claude Code, Codex, Cursor, OpenCode, Pi, Grok, Antigravity; macOS, Windows, Linux; Needs: Node.js 22.12+
 
 ## Tools (71 entries)
 Covers: CLIs and engines that sit next to your assistant, agent frameworks, and free local LLMs to run
