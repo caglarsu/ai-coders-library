@@ -248,6 +248,14 @@ Use it when: You want a full agile process run by agents, from brief to stories 
 Works with: Claude Code, Cursor and others
 Install: `npx bmad-method install`
 
+### Context Mode
+Link: https://github.com/mksglu/context-mode
+Stars: ★ 41.7k
+What it does: Plugin that runs your agent's file reads, commands and fetches in a local sandbox, keeps the full output in a local SQLite index and passes the agent only the part it asks for. Free under the source-available Elastic License 2.0, no telemetry; a separate paid hosted Gateway also exists.
+Use it when: Long sessions fill your agent's context with command output, logs and fetched pages.
+Works with: Claude Code, Codex, Gemini CLI, Qwen Code, Pi, OpenCode, Copilot CLI, Kiro, VS Code and more; Needs: Node 24.15+
+Install: Claude Code: `claude plugin marketplace add mksglu/context-mode`, then `claude plugin install context-mode@context-mode`; other agents: `npm i -g context-mode`, then the README's steps for your agent
+
 ### rust-anything
 Link: https://github.com/erkamyaman/rust-anything
 Stars: ★ 17k
@@ -279,6 +287,14 @@ What it does: Open-source AI video agent: your coding agent finds footage, music
 Use it when: You want an agent to make a whole video and then change it yourself on a timeline.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more); desktop app for macOS and Windows
 Install: `npx skills add openfilm/openfilm` (Node 22.2+, ffmpeg), or the desktop app from its releases
+
+### Game-Anything
+Link: https://github.com/HKUDS/Game-Anything
+Stars: ★ 8k
+What it does: Skills and a CLI from HKUDS that have your coding assistant turn a topic into a browser game you learn by playing, then play-test and review it in headless Chromium. MIT. New project (December 2026).
+Use it when: You want to teach or learn a subject, from algorithms to music theory, through a game instead of a quiz.
+Works with: Claude Code, Codex, Cursor, Gemini CLI, Antigravity, OpenCode, Copilot and more; Needs: Node.js 20.10+ (setup fetches Chromium, Python and FFmpeg)
+Install: `npx --yes game-anything@latest init` in a new folder, then ask your assistant to "Use `ga-start` to make a game about …"
 
 ### Blender Skills
 Link: https://github.com/EL4CTEO/blender-skills

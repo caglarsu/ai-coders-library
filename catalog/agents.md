@@ -88,6 +88,22 @@ Use it when: You want your own small assistant on a laptop or cheap server.
 Works with: Hosted and local model providers; Python 3.11+
 Install: `curl -fsSL https://raw.githubusercontent.com/HKUDS/nanobot/main/scripts/install.sh | sh`
 
+### OpenMAIC
+Link: https://github.com/THU-MAIC/OpenMAIC
+Stars: ★ 47.6k
+What it does: Tsinghua University's open-source multi-agent classroom: give it a topic or a document and AI teachers and classmates run a lesson with slides, whiteboard and discussion, or guide you through a project milestone by milestone. MIT; brings no model of its own.
+Use it when: You want to learn a subject, or build a course, as an interactive class rather than a chat.
+Works with: Your own provider key, or local models through Ollama or Lemonade; Docker, or Node.js 22.19+ with pnpm
+Install: Try the [live demo](https://open.maic.chat/), or self-host: clone the repo, add a key to `.env.local`, then `docker compose up --build`
+
+### Freefall
+Link: https://github.com/walidboulanouar/freefall
+Stars: ★ 16k
+What it does: Voice and screen agent for macOS: you talk, it watches your screen and clicks and types for you, with a safety check before risky actions. MIT. New project (December 2026). Your whole screen goes to the model provider you pick, so use a local model for private work; the app is not signed with an Apple Developer ID yet.
+Use it when: You want to control your Mac by voice, or hand an agent tasks in apps that have no API.
+Works with: OpenAI, Anthropic, Gemini, OpenRouter, Ollama or LM Studio, or your ChatGPT plan through Codex; macOS 14+ on Apple silicon (Windows and Linux in preview)
+Install: `curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh`
+
 ### Comp AI CRM
 Link: https://github.com/trycompai/crm
 Stars: ★ 12.5k
@@ -103,6 +119,14 @@ What it does: Cloudflare's internal AI workspace: agent chat with company contex
 Use it when: You want to give a whole company safe AI agents and build your own version of it.
 Works with: Cloudflare Workers; pnpm
 Install: Clone, then `pnpm run-local`
+
+### Sellbird
+Link: https://github.com/ethanplusai/sellbird
+Stars: ★ 11.6k
+What it does: Outreach agent (formerly Harvey) that finds companies that fit your customer, finds the person who decides, verifies their email, writes and sends personal cold emails and handles replies. AGPL-3.0; runs on your machine, and nothing is sent until you approve it. Cold email is regulated (CAN-SPAM, GDPR, PECR and others), so check the rules where you send.
+Use it when: You sell to businesses and want an agent to run cold outreach from your own mailbox.
+Works with: Claude Code on a Claude Pro or Max plan, or Codex on a ChatGPT plan; Needs: Python 3.11+ and a mailbox
+Install: `git clone https://github.com/ethanplusai/sellbird && cd sellbird && claude`, then say "set up Sellbird for me"
 
 ### Mailflare
 Link: https://github.com/hieunc229/mailflare

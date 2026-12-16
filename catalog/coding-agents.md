@@ -79,3 +79,11 @@ What it does: Extensible open-source agent that installs, runs, edits and tests 
 Use it when: You want a general local agent with MCP extensions beyond coding.
 Works with: Any provider; desktop app and CLI
 Install: `curl -fsSL https://github.com/aaif-goose/goose/releases/download/stable/download_cli.sh | bash`
+
+### jcode
+Link: https://github.com/1jehuang/jcode
+Stars: ★ 22.6k
+What it does: Coding agent harness in Rust built for running many agents at once: about 3 MB of RAM per extra session, near-instant start, and video input. MIT; almost all commits come from one developer.
+Use it when: You run several coding agents in parallel and Claude Code or Codex uses too much memory.
+Works with: Claude and ChatGPT/Codex sign-in, plus many other providers; macOS, Linux, Windows
+Install: `curl -fsSL https://jcode.sh/install | bash` (Windows: `irm https://jcode.sh/install.ps1 | iex`)

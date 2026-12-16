@@ -392,13 +392,13 @@ Use it when: You want your agent to do SEO research and audits with real data in
 Works with: Claude Code, Codex, ChatGPT, OpenClaw, Hermes and other MCP clients; self-host on Cloudflare or Docker
 Install: `npm install -g everyapp` then `everyapp install https://github.com/every-app/open-seo`, add your DataForSEO key, then connect the MCP server
 
-### Forma
-Link: https://github.com/wrong-nebula/forma
+### Sculta
+Link: https://github.com/wrong-nebula/sculta
 Stars: ★ 29.5k
-What it does: Pure-Rust headless 3D modeling engine built for AI agents, as a 2 MB binary or WASM: a short pipe language for shapes and booleans, GLB/OBJ/STL import and export, and studio renders without a GPU, with a CLI and MCP server. Replaces headless Blender for mesh modeling, not for animation or rendering. New project (December 2026). GPL-3.0.
+What it does: Pure-Rust headless 3D modeling engine built for AI agents, as a 1.2 MB binary or WASM: a short pipe language for shapes and booleans, GLB/OBJ/STL import and export, and studio renders without a GPU, with a CLI and MCP server. Replaces headless Blender for mesh modeling, not for animation or rendering. New project (December 2026); renamed from Forma, and the old `forma-3d` npm package is deprecated. GPL-3.0.
 Use it when: Your agent needs to model simple 3D parts or props fast, without installing Blender.
 Works with: Claude Code, Codex, Cursor and other MCP clients; macOS, Linux, Windows, browser
-Install: `npx -y forma-3d eval --out part.glb --render part.png`, or `cargo build --release` from the repo
+Install: `npx -y sculta-3d eval --out part.glb --render part.png`, or `cargo build --release` from the repo
 
 ### Harness²
 Link: https://github.com/google-research/harness2
@@ -423,6 +423,14 @@ What it does: Compact, human-readable replacement for JSON in prompts: drops rep
 Use it when: You send lists of records or tabular data to a model and want a smaller bill and context.
 Works with: TypeScript/JS library and CLI; ports in other languages
 Install: `npm install @toon-format/toon`
+
+### gpu-unlock
+Link: https://github.com/Zagitta/gpu-unlock
+Stars: ★ 24.1k
+What it does: Linux kernel module that lifts NVIDIA's half-rate cap on FP16, BF16 and TF32 tensor math in GeForce cards at boot, before the stock driver loads: about 25-55% faster LLM prefill, fine-tuning and image generation; token generation and quantized GGUF models barely change. GPL-2.0. It adds a module to your boot image; RTX 30 is stable, RTX 40 and 20 experimental. Windows installers that claim to be it are not from the author.
+Use it when: You run local models, fine-tuning or image generation on an RTX 20, 30 or 40 card and want more speed from the same GPU.
+Works with: Linux with an NVIDIA GeForce RTX 20, 30 or 40 (not RTX 50)
+Install: `git clone https://github.com/Zagitta/gpu-unlock && cd gpu-unlock && make install`, then add `gpu_unlock.targets=all` to your kernel command line
 
 ### Google ADK
 Link: https://github.com/google/adk-python
@@ -455,6 +463,14 @@ What it does: Generative UI framework: the AI answers with a screen built only f
 Use it when: You want an AI feature that returns UI instead of a paragraph of text.
 Works with: React, React Native, shadcn
 Install: `npm install @json-render/core @json-render/react`
+
+### xtool
+Link: https://github.com/xtool-org/xtool
+Stars: ★ 18.5k
+What it does: Cross-platform Xcode replacement: build iOS apps with SwiftPM, sign them and install them on your iPhone from Linux, Windows (WSL) or macOS. Not an AI tool, but it lets an agent on a Linux box or in a sandbox build and ship iOS apps without a Mac. MIT.
+Use it when: You or your agent build iOS apps but have no Mac, or want to skip the Xcode build system.
+Works with: Linux, Windows through WSL, macOS; Needs: Swift 6.4, an Apple ID and a downloaded Xcode.xip (on macOS, Xcode itself)
+Install: macOS: `brew install xtool-org/tap/xtool`; Linux: download `xtool-$(uname -m).AppImage` from [releases](https://github.com/xtool-org/xtool/releases/latest), then `xtool setup`
 
 ### Coder
 Link: https://github.com/coder/coder
