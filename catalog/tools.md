@@ -456,6 +456,14 @@ Use it when: You need agents whose answers your code can trust as typed data.
 Works with: Python; most model providers
 Install: `uv add pydantic-ai`
 
+### Auto Ontology
+Link: https://github.com/NVIDIA/auto-ontology
+Stars: ★ 20.7k
+What it does: NVIDIA's open library that drafts a business ontology from your database schemas, metadata and query history, then serves it to agents over MCP, CLI and API so their text-to-SQL answers use the right definitions; each answer comes with its SQL and steps. Leads the BIRD-Interact and BEAVER text-to-SQL benchmarks. Apache-2.0. The draft still needs an expert to check business rules.
+Use it when: Your agent answers questions from a company database and gets metrics, joins or definitions wrong.
+Works with: MCP clients (Claude Desktop, Cursor and more); PostgreSQL, MySQL, Oracle, Snowflake, Databricks, BigQuery, ClickHouse, Trino and more; Needs: Docker with Compose v2, uv, and an NVIDIA API key or OpenAI-compatible endpoints
+Install: `git clone https://github.com/NVIDIA/auto-ontology && cd auto-ontology && cp .env.example .env`, add your keys, then `docker compose up -d --build`
+
 ### json-render
 Link: https://github.com/vercel-labs/json-render
 Stars: ★ 20.2k

@@ -1,6 +1,6 @@
 # AI Coder's Library
 
-> 224 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
+> 225 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
 
 Each line below gives an entry's link, stars, when to use it and what it works with: enough to shortlist. Then open the section file for the shortlisted entries' install steps, or read everything in one file: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/llms-full.txt
 
@@ -99,7 +99,7 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 - [OpenComputer](https://github.com/diggerhq/opencomputer) — ★ 2.1k — Use it when: Your team wants to hand coding tasks to an agent from Slack and get pull requests back, self-hosted. — Works with: Claude Code, Codex, OpenCode; Slack; self-host on AWS, GCP or Azure plus Cloudflare Workers
 - [Alook](https://github.com/alookai/alook) — ★ 1.7k — Use it when: You and your team want to talk to and coordinate local coding agents in shared rooms alongside teammates, from desktop or mobile. — Works with: Claude Code, Codex, Cursor, OpenCode, Pi, Grok, Antigravity; macOS, Windows, Linux; Needs: Node.js 22.12+
 
-## Tools (74 entries)
+## Tools (75 entries)
 Covers: CLIs and engines that sit next to your assistant, agent frameworks, and free local LLMs to run
 Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/catalog/tools.md
 - [REA](https://github.com/morluto/rea) — ★ 505.1k — Use it when: You need to understand a binary, app bundle or web app you do not have the source for. — Works with: Any MCP client (Claude Code, Codex, Cursor and more)
@@ -159,6 +159,7 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 - [Google ADK](https://github.com/google/adk-python) — ★ 22.7k — Use it when: You build agents in Python and want evals and deployment included. — Works with: Python; Gemini and other models
 - [OpenShell](https://github.com/ai-openshell/openshell) — ★ 22.6k — Use it when: You let agents run unattended and want them fenced off from the rest of your system. — Works with: Any agent
 - [Pydantic AI](https://github.com/pydantic/pydantic-ai) — ★ 21.8k — Use it when: You need agents whose answers your code can trust as typed data. — Works with: Python; most model providers
+- [Auto Ontology](https://github.com/NVIDIA/auto-ontology) — ★ 20.7k — Use it when: Your agent answers questions from a company database and gets metrics, joins or definitions wrong. — Works with: MCP clients (Claude Desktop, Cursor and more); PostgreSQL, MySQL, Oracle, Snowflake, Databricks, BigQuery, ClickHouse, Trino and more; Needs: Docker with Compose v2, uv, and an NVIDIA API key or OpenAI-compatible endpoints
 - [json-render](https://github.com/vercel-labs/json-render) — ★ 20.2k — Use it when: You want an AI feature that returns UI instead of a paragraph of text. — Works with: React, React Native, shadcn
 - [xtool](https://github.com/xtool-org/xtool) — ★ 19.1k — Use it when: You or your agent build iOS apps but have no Mac, or want to skip the Xcode build system. — Works with: Linux, Windows through WSL, macOS; Needs: Swift 6.4, an Apple ID and a downloaded Xcode.xip (on macOS, Xcode itself)
 - [Coder](https://github.com/coder/coder) — ★ 17.7k — Use it when: Your team wants agents working in governed cloud workspaces instead of laptops. — Works with: Any IDE or agent; Docker, Kubernetes, cloud VMs
