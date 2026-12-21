@@ -1,6 +1,6 @@
 # AI Coder's Library
 
-> 223 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
+> 224 curated skills, tools, agents, models and workflows for developers who build with AI coding assistants. Each entry has what it does, when to use it, what it works with, how to install it and its GitHub stars (updated daily).
 
 Each line below gives an entry's link, stars, when to use it and what it works with: enough to shortlist. Then open the section file for the shortlisted entries' install steps, or read everything in one file: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/llms-full.txt
 
@@ -231,7 +231,7 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 - [PocketPal](https://github.com/a-ghorbani/pocketpal-ai) — ★ 10.5k — Use it when: You want a private chat model on your phone that works with no connection and no account. — Works with: iOS, Android
 - [ChatterUI](https://github.com/Vali-98/ChatterUI) — ★ 3.1k — Use it when: You want fine-grained control over chats on your phone, on-device or against your own server. — Works with: Android
 
-## App security (17 entries)
+## App security (18 entries)
 Covers: scanners and AI pentesters for the code your assistant writes, and compliance automation
 Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/catalog/app-security.md
 - [Security Audit Skill](https://github.com/cloudflare/security-audit-skill) — ★ 89.1k — Use it when: You want your agent to audit your own code with fewer false positives. — Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more)
@@ -242,6 +242,7 @@ Install steps and full details: https://raw.githubusercontent.com/caglarsu/ai-co
 - [Claude BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — ★ 39.8k — Use it when: You do authorised bug bounty or red-team work with Claude Code. — Works with: Claude Code, Codex, OpenCode, Hermes Agent, Antigravity (plain SKILL.md skills)
 - [PentAGI](https://github.com/vxcontrol/pentagi) — ★ 36.6k — Use it when: You run security assessments and want an autonomous agent team doing the legwork. — Works with: Docker; OpenAI, Anthropic, Ollama, Bedrock and others
 - [Nuclei](https://github.com/projectdiscovery/nuclei) — ★ 33.9k — Use it when: You want to check a deployed app against thousands of community-written exploit templates. — Works with: Any target you are authorised to scan
+- [SkillSpector](https://github.com/NVIDIA/SkillSpector) — ★ 30.2k — Use it when: You want to check a skill, plugin or MCP server before you install it. — Works with: Skills for Claude Code, Codex, Gemini CLI and other agents, and MCP servers; its own MCP server works in any MCP client; Needs: Python 3.13, or Docker
 - [MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) — ★ 22.6k — Use it when: You ship a mobile app and want its build checked before release. — Works with: APK, IPA, APPX
 - [Semgrep](https://github.com/semgrep/semgrep) — ★ 18.4k — Use it when: You want a pre-merge check on AI-written code, or to hunt every variant of a bug you just fixed. — Works with: 30+ languages, CI
 - [ZAP](https://github.com/zaproxy/zaproxy) — ★ 16.5k — Use it when: You want to scan a running web app for XSS, injection and header issues. — Works with: Any web app; Docker, CI

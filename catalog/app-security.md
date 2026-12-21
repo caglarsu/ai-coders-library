@@ -66,6 +66,14 @@ Use it when: You want to check a deployed app against thousands of community-wri
 Works with: Any target you are authorised to scan
 Install: `brew install nuclei`
 
+### SkillSpector
+Link: https://github.com/NVIDIA/SkillSpector
+Stars: ★ 30.2k
+What it does: NVIDIA's security scanner for agent skills and MCP servers: 71 patterns for prompt injection, data exfiltration, privilege escalation, tool poisoning and supply-chain risks, as fast static checks plus an optional LLM review. Apache-2.0; part of NVIDIA's Verified Skills pipeline. Static mode needs no model but still sends dependency names and versions to OSV.dev; the LLM review sends skill files to the provider you pick (Ollama keeps them local).
+Use it when: You want to check a skill, plugin or MCP server before you install it.
+Works with: Skills for Claude Code, Codex, Gemini CLI and other agents, and MCP servers; its own MCP server works in any MCP client; Needs: Python 3.13, or Docker
+Install: `uv tool install --python 3.13 skillspector`, then `skillspector scan https://github.com/user/my-skill --no-llm`
+
 ### MobSF
 Link: https://github.com/MobSF/Mobile-Security-Framework-MobSF
 Stars: ★ 22.6k
