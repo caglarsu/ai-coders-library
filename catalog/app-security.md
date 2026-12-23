@@ -4,7 +4,7 @@ Run the AI pentesters (PentAGI, HexStrike AI, Strix, ARTEX, Claude BugHunter) an
 
 ### Security Audit Skill
 Link: https://github.com/cloudflare/security-audit-skill
-Stars: ★ 89.5k
+Stars: ★ 89.8k
 What it does: Cloudflare's skill for multi-phase security audits with independently verified, machine-readable findings.
 Use it when: You want your agent to audit your own code with fewer false positives.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more)
@@ -12,7 +12,7 @@ Install: `npx skills add https://github.com/cloudflare/security-audit-skill`
 
 ### Strix
 Link: https://github.com/usestrix/strix
-Stars: ★ 81.6k
+Stars: ★ 81.8k
 What it does: AI agents that pentest your app, confirm findings with proof-of-concepts and suggest fixes.
 Use it when: You want an AI pentest of your own app before release.
 Works with: Local code or URL; Docker
@@ -28,7 +28,7 @@ Install: `npx @keygraph/shannon@latest`
 
 ### ARTEX
 Link: https://github.com/BaaRai/ARTEX
-Stars: ★ 49.3k
+Stars: ★ 50.3k
 What it does: Self-hosted, model-agnostic autonomous pentesting system with evidence-backed findings. AGPL.
 Use it when: You want an autonomous pentest of your own systems with proof for every finding.
 Works with: Docker; any model provider
@@ -44,7 +44,7 @@ Install: `brew install trivy`
 
 ### Claude BugHunter
 Link: https://github.com/elementalsouls/Claude-BugHunter
-Stars: ★ 40.3k
+Stars: ★ 40.5k
 What it does: 84 skills and 15 commands for bug hunting and red-team work, built from 681 disclosed reports.
 Use it when: You do authorised bug bounty or red-team work with Claude Code.
 Works with: Claude Code, Codex, OpenCode, Hermes Agent, Antigravity (plain SKILL.md skills)
@@ -52,7 +52,7 @@ Install: `/plugin marketplace add elementalsouls/Claude-BugHunter` then `/plugin
 
 ### PentAGI
 Link: https://github.com/vxcontrol/pentagi
-Stars: ★ 36.7k
+Stars: ★ 36.8k
 What it does: Fully autonomous multi-agent penetration testing system with its own web UI and toolset.
 Use it when: You run security assessments and want an autonomous agent team doing the legwork.
 Works with: Docker; OpenAI, Anthropic, Ollama, Bedrock and others
@@ -68,7 +68,7 @@ Install: `brew install nuclei`
 
 ### SkillSpector
 Link: https://github.com/NVIDIA/SkillSpector
-Stars: ★ 30.3k
+Stars: ★ 30.4k
 What it does: NVIDIA's security scanner for agent skills and MCP servers: 71 patterns for prompt injection, data exfiltration, privilege escalation, tool poisoning and supply-chain risks, as fast static checks plus an optional LLM review. Apache-2.0; part of NVIDIA's Verified Skills pipeline. Static mode needs no model but still sends dependency names and versions to OSV.dev; the LLM review sends skill files to the provider you pick (Ollama keeps them local).
 Use it when: You want to check a skill, plugin or MCP server before you install it.
 Works with: Skills for Claude Code, Codex, Gemini CLI and other agents, and MCP servers; its own MCP server works in any MCP client; Needs: Python 3.13, or Docker
@@ -100,7 +100,7 @@ Install: `docker run -t zaproxy/zap-stable zap-baseline.py -t https://your.app`
 
 ### HexStrike AI
 Link: https://github.com/0x4m4/hexstrike-ai
-Stars: ★ 16.3k
+Stars: ★ 16.5k
 What it does: MCP server that lets your AI agent run 150+ security tools for pentesting and bug bounty work.
 Use it when: You want Claude or another MCP client to drive nmap, sqlmap and similar tools for you.
 Works with: Any MCP client
@@ -108,7 +108,7 @@ Install: `git clone https://github.com/0x4m4/hexstrike-ai.git` then `pip install
 
 ### BLA
 Link: https://github.com/qybaihe/bla
-Stars: ★ 9.1k
+Stars: ★ 9.2k
 What it does: MCP server and CLI that hardens release builds (JS/TS bundles, Electron ASAR, WASM, Python, native binaries, model files) against AI reverse-engineering agents with decoys and obfuscation. Launched October 2026; its benchmarks are the authors' own.
 Use it when: You ship closed-source builds and want AI agents to struggle to clone your logic. Run your own tests on the hardened output before shipping.
 Works with: Claude Code, Codex, Cursor and any MCP client; Needs: Node 22+
