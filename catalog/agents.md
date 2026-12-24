@@ -10,7 +10,7 @@ Install: `npm install -g openclaw@latest` then `openclaw onboard --install-daemo
 
 ### Hermes Agent
 Link: https://github.com/NousResearch/hermes-agent
-Stars: ★ 275.6k
+Stars: ★ 275.9k
 What it does: Nous Research's terminal agent with configurable tools and model providers that learns as you use it.
 Use it when: You want an open-source CLI agent and the freedom to pick your own model.
 Works with: macOS, Linux; many model providers
@@ -18,7 +18,7 @@ Install: `curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash`
 
 ### Paperclip
 Link: https://github.com/paperclipai/paperclip
-Stars: ★ 123.9k
+Stars: ★ 124.1k
 What it does: App for managing a team of AI agents at work: roles, tasks and oversight.
 Use it when: You run several agents on real business work and need to organise them.
 Works with: Claude Code, Codex and others
@@ -26,7 +26,7 @@ Install: `npx paperclipai@latest onboard --yes`
 
 ### OpenDesign
 Link: https://github.com/nexu-io/open-design
-Stars: ★ 113.2k
+Stars: ★ 113.4k
 What it does: Collaborative AI design workspace: start from a brief and let your coding agent build prototypes, websites and motion that follow your design system. A paid cloud plan also exists.
 Use it when: You want design work done by the coding agent you already use, with templates and design systems.
 Works with: Claude Code, Codex and other agent CLIs it finds on your machine; macOS, Windows, Linux from source
@@ -34,7 +34,7 @@ Install: Desktop app from open-design.ai or its GitHub releases
 
 ### career-ops
 Link: https://github.com/career-ops-hq/career-ops
-Stars: ★ 90.2k
+Stars: ★ 90.4k
 What it does: Job search agent: scans boards, scores each job against your CV, tailors resume and cover letter, tracks applications.
 Use it when: You are job hunting and want your coding assistant to do the legwork. You still press Submit.
 Works with: Claude Code, Codex, OpenCode
@@ -50,7 +50,7 @@ Install: `git clone https://github.com/666ghj/MiroFish.git`, `cp .env.example .e
 
 ### Ruflo
 Link: https://github.com/ruvnet/ruflo
-Stars: ★ 85k
+Stars: ★ 85.1k
 What it does: Agent harness for Claude Code and Codex: runs swarms of agents on one task, with plugins and an MCP server.
 Use it when: You want several agents to split up and work through a big task together.
 Works with: Claude Code, Codex; Needs: Node
@@ -58,7 +58,7 @@ Install: `npx ruflo@latest init` in your project, then give Claude Code a task
 
 ### AI Job Search
 Link: https://github.com/ai-job-search-dev/ai-job-search
-Stars: ★ 76.9k
+Stars: ★ 77k
 What it does: Job application framework on Claude Code: scrapes postings, ranks the fits, tailors your CV and cover letters, and prepares interviews.
 Use it when: You are job hunting and want a structured, local workflow. Keep your copy private: `/setup` writes your personal data into tracked files.
 Works with: Claude Code; Needs: Python 3.10+, Bun, LaTeX
@@ -66,7 +66,7 @@ Install: Clone it into a private repo (steps in its README), then run `claude` a
 
 ### DeepTutor
 Link: https://github.com/HKUDS/DeepTutor
-Stars: ★ 68.9k
+Stars: ★ 69k
 What it does: Personal AI tutor: chat about your own documents, solve problems step by step, generate questions, and track what you have learned.
 Use it when: You learn from papers, books or course material and want a tutor that remembers you.
 Works with: Hosted and local models; desktop app (macOS, Windows), Docker or pip
@@ -74,7 +74,7 @@ Install: `docker run --rm -p 127.0.0.1:3782:3782 -v deeptutor-data:/app/data ghc
 
 ### Multica
 Link: https://github.com/multica-ai/multica
-Stars: ★ 61.5k
+Stars: ★ 61.6k
 What it does: Workspace where you assign issues to coding agents like teammates: they pick up work, report progress, raise blockers and hand it back for review. Apache-2.0 with extra terms: hosting it for others needs a paid licence, and the branding must stay.
 Use it when: You run several agent CLIs and want one board to give them work and track it.
 Works with: Claude Code, Codex and other agent CLIs; desktop app or self-host
@@ -82,7 +82,7 @@ Install: Desktop app from multica.ai/download, or self-host: `curl -fsSL https:/
 
 ### nanobot
 Link: https://github.com/HKUDS/nanobot
-Stars: ★ 50.9k
+Stars: ★ 51k
 What it does: Lightweight, self-hosted personal AI agent in Python: chat from the browser, terminal or chat apps, with files, memory, tools and scheduled tasks.
 Use it when: You want your own small assistant on a laptop or cheap server.
 Works with: Hosted and local model providers; Python 3.11+
@@ -90,7 +90,7 @@ Install: `curl -fsSL https://raw.githubusercontent.com/HKUDS/nanobot/main/script
 
 ### OpenMAIC
 Link: https://github.com/THU-MAIC/OpenMAIC
-Stars: ★ 48.9k
+Stars: ★ 49k
 What it does: Tsinghua University's open-source multi-agent classroom: give it a topic or a document and AI teachers and classmates run a lesson with slides, whiteboard and discussion, or guide you through a project milestone by milestone. MIT; brings no model of its own.
 Use it when: You want to learn a subject, or build a course, as an interactive class rather than a chat.
 Works with: Your own provider key, or local models through Ollama or Lemonade; Docker, or Node.js 22.19+ with pnpm
@@ -98,7 +98,7 @@ Install: Try the [live demo](https://open.maic.chat/), or self-host: clone the r
 
 ### Freefall
 Link: https://github.com/walidboulanouar/freefall
-Stars: ★ 41k
+Stars: ★ 42.2k
 What it does: Voice and screen agent for macOS: you talk, it watches your screen and clicks and types for you, with a safety check before risky actions. MIT. New project (December 2026). Your whole screen goes to the model provider you pick, so use a local model for private work; the app is not signed with an Apple Developer ID yet.
 Use it when: You want to control your Mac by voice, or hand an agent tasks in apps that have no API.
 Works with: OpenAI, Anthropic, Gemini, OpenRouter, Ollama or LM Studio, or your ChatGPT plan through Codex; macOS 14+ on Apple silicon (Windows and Linux in preview)
@@ -114,7 +114,7 @@ Install: `git clone https://github.com/trycompai/crm.git && cd crm`, `cp .env.ex
 
 ### Sellbird
 Link: https://github.com/ethanplusai/sellbird
-Stars: ★ 12.3k
+Stars: ★ 12.5k
 What it does: Outreach agent (formerly Harvey) that finds companies that fit your customer, finds the person who decides, verifies their email, writes and sends personal cold emails and handles replies. AGPL-3.0; runs on your machine, and nothing is sent until you approve it. Cold email is regulated (CAN-SPAM, GDPR, PECR and others), so check the rules where you send.
 Use it when: You sell to businesses and want an agent to run cold outreach from your own mailbox.
 Works with: Claude Code on a Claude Pro or Max plan, or Codex on a ChatGPT plan; Needs: Python 3.11+ and a mailbox
@@ -146,7 +146,7 @@ Install: Download from [ohmygame.ai](https://ohmygame.ai) only: an unofficial lo
 
 ### Orkas
 Link: https://github.com/Orkas-AI/Orkas
-Stars: ★ 6.5k
+Stars: ★ 5.4k
 What it does: MIT-licensed desktop workspace where Commander coordinates specialist agents and supported coding assistants around a project goal. The packaged app needs sign-in and gives 500 free credits for its built-in model; after that, buy credits, take a paid plan or use your own keys.
 Use it when: You want code changes and the research or release notes that go with them to use the same project files and context.
 Works with: macOS, Windows; supported local Claude Code, Codex and OpenCode; managed models or your own provider
