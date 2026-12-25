@@ -536,6 +536,14 @@ Use it when: Your agent needs real images or recorded sounds it may reuse, with 
 Works with: Any agent that can call an HTTP API; browser at openverse.org
 Install: `curl "https://api.openverse.org/v1/audio/?q=whoosh&license_type=commercial"`; no key needed for light use
 
+### Lusor
+Link: https://github.com/lusor-ai/lusor
+Stars: ★ 920
+What it does: Lets your agent control a real iPhone or Android, or an emulator: tap, type, scroll, read and scrape the screen. MIT. The local runner needs no account; the hosted MCP server and the iPhone pairing app need a Lusor account, and hosted cloud phones cost $40 a month.
+Use it when: You build or test a mobile app and want your agent to drive it on a device, or pull structured data from app screens. It can tap anything, purchases included, so use a test phone or watch it.
+Works with: Claude Code, Codex, Cursor and any MCP client; Android over adb (Wi-Fi, USB or emulator); iPhone through WebDriverAgent on a Mac, or the iOS Simulator
+Install: `npx lusor-ai doctor`
+
 ### ClickHouse Loom
 Link: https://github.com/ClickHouse/loom
 Stars: ★ 400
