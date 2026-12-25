@@ -10,7 +10,7 @@ Start: Read on GitHub
 
 ### Awesome MCP Servers
 Link: https://github.com/punkpeye/awesome-mcp-servers
-Stars: ★ 99.5k
+Stars: ★ 99.6k
 What it does: Large list of MCP servers.
 Use it when: You are looking for an MCP server for a specific service.
 Works with: Any MCP client
@@ -18,7 +18,7 @@ Start: Read on GitHub
 
 ### AI Engineering from Scratch
 Link: https://github.com/rohitg00/ai-engineering-from-scratch
-Stars: ★ 84k
+Stars: ★ 84.1k
 What it does: 542 lessons in 20 phases: build model internals, retrieval pipelines and agent runtimes yourself, in Python, TypeScript, Rust, Julia and Go.
 Use it when: You want to understand AI engineering by building it, not just calling APIs.
 Works with: Website, your coding agent, or local code
@@ -26,7 +26,7 @@ Start: aiengineeringfromscratch.com, or `npx skills add rohitg00/ai-engineering-
 
 ### AI Agents for Beginners
 Link: https://github.com/microsoft/ai-agents-for-beginners
-Stars: ★ 84k
+Stars: ★ 84.1k
 What it does: Microsoft's 18-lesson course on building AI agents.
 Use it when: You are new to building agents.
 Works with: Python
@@ -58,7 +58,7 @@ Start: Read on GitHub
 
 ### Claude Code Best Practice
 Link: https://github.com/shanraisshan/claude-code-best-practice
-Stars: ★ 75.6k
+Stars: ★ 75.8k
 What it does: Practices for moving from vibe coding to agentic engineering with Claude Code.
 Use it when: You use Claude Code daily and want better habits.
 Works with: Claude Code
@@ -74,7 +74,7 @@ Start: Read on GitHub
 
 ### Claude Cookbooks
 Link: https://github.com/anthropics/claude-cookbooks
-Stars: ★ 56.7k
+Stars: ★ 56.8k
 What it does: Anthropic's notebooks and recipes for using Claude.
 Use it when: You build with the Claude API and want working examples.
 Works with: Python, Claude API
