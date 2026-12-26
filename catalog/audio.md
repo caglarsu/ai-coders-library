@@ -4,7 +4,7 @@ Local speech, voice and music: engines that run audio models, and the best free 
 
 ### Voicebox
 Link: https://github.com/jamiepine/voicebox
-Stars: ★ 63.7k
+Stars: ★ 63.8k
 What it does: Open-source AI voice studio: clone, dictate and create voiceovers locally.
 Use it when: You want a desktop app for voiceovers. Clone only voices you have consent for.
 Works with: macOS, Windows
@@ -12,7 +12,7 @@ Install: Download from voicebox.sh
 
 ### whisper.cpp
 Link: https://github.com/ggml-org/whisper.cpp
-Stars: ★ 56.4k
+Stars: ★ 56.5k
 What it does: Local speech-to-text: OpenAI's Whisper models in C/C++, fast on CPU and Apple silicon, no Python.
 Use it when: You need transcripts or subtitles from recordings without sending audio to a cloud API. Pair it with Whisper small below.
 Works with: macOS, Linux, Windows; CPU, Metal, CUDA, Vulkan
@@ -20,7 +20,7 @@ Install: `brew install whisper-cpp`, then `whisper-cli -m ggml-small.bin -f audi
 
 ### OpenWhispr
 Link: https://github.com/OpenWhispr/openwhispr
-Stars: ★ 14.1k
+Stars: ★ 14.2k
 What it does: Hotkey voice dictation: speak and the text appears at your cursor, transcribed on your machine with Whisper or Parakeet, or by a cloud model with your own key. Also meeting transcription, notes and an MCP server. On-device use is free with no account; MIT.
 Use it when: You want to talk your prompts into a coding agent instead of typing them.
 Works with: Any app with a text field; macOS, Windows, Linux
@@ -36,7 +36,7 @@ Install: Desktop app from its [releases](https://github.com/ACE-Music/ACE-Music-
 
 ### earshot
 Link: https://github.com/Leonxlnx/earshot
-Stars: ★ 7.8k
+Stars: ★ 7.9k
 What it does: Sound effects for coding agents: the agent asks in words and earshot renders a new take from 922 designs, most rebuilt in code from public-domain recordings. It can also listen to a sound file and describe it. Runs on your CPU and downloads nothing to make a sound; MCP server, Claude Code plugin and agent skills. MIT; everything it renders is yours to use, commercial too.
 Use it when: Your agent builds an app, game or video and needs UI sounds, foley or ambience without a stock-audio licence.
 Works with: Any MCP client or agent with skills support (Claude Code, Codex, Cursor and more); Needs: Python
@@ -44,7 +44,7 @@ Install: `pip install "earshot[mcp] @ git+https://github.com/Leonxlnx/earshot"`,
 
 ### Piper
 Link: https://github.com/OHF-Voice/piper1-gpl
-Stars: ★ 6.7k
+Stars: ★ 6.8k
 What it does: Fast local neural text-to-speech that runs on a CPU, with voices in many languages. Maintained by the Open Home Foundation; GPL-3.0.
 Use it when: You need quick, light offline speech, for example in a Home Assistant voice pipeline. Each voice has its own licence.
 Works with: Linux, macOS, Windows; Python
@@ -52,7 +52,7 @@ Install: `pip install piper-tts`, `python3 -m piper.download_voices en_US-lessac
 
 ### audio.cpp
 Link: https://github.com/0xShug0/audio.cpp
-Stars: ★ 5.1k
+Stars: ★ 5.2k
 What it does: All-in-one C++ engine for local audio models: text-to-speech, voice cloning, speech recognition, music generation, voice conversion and separation, across 150+ model families, with a CLI, a server API and a web UI.
 Use it when: You want one local tool for many audio models instead of a Python environment per model. Each model keeps its own licence; check its licence list before commercial use.
 Works with: macOS, Linux, Windows; CPU, CUDA, Metal, Vulkan, HIP, SYCL; browser via WebGPU
