@@ -28,7 +28,7 @@ Install: `brew install --cask openwhispr` or download from [releases](https://gi
 
 ### ACE Music V1 Flash
 Link: https://github.com/ACE-Music/ACE-Music-V1-Flash
-Stars: ★ 8.1k
+Stars: ★ 8.3k
 What it does: Local song generator from the ACE-Step team: give it a description and lyrics and it streams a full song with vocals; it can write the melody and chords as an editable score first. Runs down to an 8 GB laptop GPU and writes songs faster than they play. New project (December 2026). Code Apache-2.0; the weights use a community licence: free, commercial use included, until yearly revenue passes $500,000; any product built on it must show an "ACE Music" link to acemusic.ai; a service mainly for music generation needs a separate licence; outputs may not train other models.
 Use it when: You want songs or background music made on your own machine, for a game, video or app.
 Works with: macOS (Apple silicon), Windows, Linux; NVIDIA, AMD, Apple silicon, Vulkan or CPU
