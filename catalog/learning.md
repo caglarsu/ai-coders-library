@@ -10,7 +10,7 @@ Start: Read on GitHub
 
 ### Awesome MCP Servers
 Link: https://github.com/punkpeye/awesome-mcp-servers
-Stars: ★ 99.6k
+Stars: ★ 99.7k
 What it does: Large list of MCP servers.
 Use it when: You are looking for an MCP server for a specific service.
 Works with: Any MCP client
@@ -26,7 +26,7 @@ Start: aiengineeringfromscratch.com, or `npx skills add rohitg00/ai-engineering-
 
 ### AI Agents for Beginners
 Link: https://github.com/microsoft/ai-agents-for-beginners
-Stars: ★ 84.2k
+Stars: ★ 84.3k
 What it does: Microsoft's 18-lesson course on building AI agents.
 Use it when: You are new to building agents.
 Works with: Python
@@ -34,7 +34,7 @@ Start: Read on GitHub
 
 ### Awesome Claude Skills
 Link: https://github.com/ComposioHQ/awesome-claude-skills
-Stars: ★ 82.3k
+Stars: ★ 82.4k
 What it does: Curated list of Claude skills and resources.
 Use it when: You are looking for a skill this library does not list.
 Works with: Claude Code and any agent with skills support
@@ -50,7 +50,7 @@ Start: Read on GitHub
 
 ### Prompt Engineering Guide
 Link: https://github.com/dair-ai/Prompt-Engineering-Guide
-Stars: ★ 81k
+Stars: ★ 81.1k
 What it does: Guides and papers on prompting, context engineering, RAG and agents.
 Use it when: You want the techniques behind good prompts and context.
 Works with: Any model
@@ -58,7 +58,7 @@ Start: Read on GitHub
 
 ### Claude Code Best Practice
 Link: https://github.com/shanraisshan/claude-code-best-practice
-Stars: ★ 76.3k
+Stars: ★ 76.6k
 What it does: Practices for moving from vibe coding to agentic engineering with Claude Code.
 Use it when: You use Claude Code daily and want better habits.
 Works with: Claude Code
