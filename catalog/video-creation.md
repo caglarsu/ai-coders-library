@@ -4,7 +4,7 @@ Most tools here have more than 30,000 stars. Smaller agent skills for video, suc
 
 ### ComfyUI
 Link: https://github.com/Comfy-Org/ComfyUI
-Stars: ★ 153.6k
+Stars: ★ 153.7k
 What it does: Node-graph GUI and API for running diffusion models, including the open video models below.
 Use it when: You want to run open-weights video models on your own GPU, or chain generation steps.
 Works with: NVIDIA, AMD, Apple silicon
@@ -12,7 +12,7 @@ Install: Desktop app from comfy.org, or clone and `pip install -r requirements.t
 
 ### MoneyPrinterTurbo
 Link: https://github.com/harry0703/MoneyPrinterTurbo
-Stars: ★ 151.1k
+Stars: ★ 151.3k
 What it does: Generates a finished short video (script, stock footage, voice, subtitles, music) from a topic.
 Use it when: You need many short vertical videos fast and stock footage is acceptable.
 Works with: Docker; OpenAI, DeepSeek, Ollama and others
@@ -20,7 +20,7 @@ Install: `git clone https://github.com/harry0703/MoneyPrinterTurbo.git`, then `d
 
 ### HyperFrames
 Link: https://github.com/heygen-com/hyperframes
-Stars: ★ 115.4k
+Stars: ★ 116k
 What it does: HeyGen's open-source video editor: your agent writes HTML compositions and renders them to MP4.
 Use it when: You want Claude Code or Codex to make promos, explainers or captioned clips from a prompt, a URL or your footage.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more); Needs: Node
@@ -28,7 +28,7 @@ Install: `npx skills add heygen-com/hyperframes`, then `npx hyperframes init my-
 
 ### OpenCut
 Link: https://github.com/OpenCut-app/OpenCut
-Stars: ★ 101.2k
+Stars: ★ 101.3k
 What it does: Open-source CapCut alternative video editor.
 Use it when: You want a free, simple editor for cutting and captioning clips.
 Works with: Browser; self-hostable
@@ -36,7 +36,7 @@ Install: See its README
 
 ### Manim
 Link: https://github.com/3b1b/manim
-Stars: ★ 98.2k
+Stars: ★ 98.3k
 What it does: 3Blue1Brown's engine for precise animated maths and diagrams.
 Use it when: You explain an algorithm or concept and want exact, code-defined animation.
 Works with: Python
@@ -44,7 +44,7 @@ Install: `pip install manimgl`
 
 ### OpenMontage
 Link: https://github.com/OpenMontageInc/OpenMontage
-Stars: ★ 91.6k
+Stars: ★ 91.8k
 What it does: Agentic video production system with production pipelines, tools and agent skills. AGPL.
 Use it when: You want an agent to run a whole production: script, assets, edit, render.
 Works with: Any agent that reads files and runs Python (Claude Code, Codex, Cursor, Copilot, Windsurf and more)
@@ -52,7 +52,7 @@ Install: `git clone https://github.com/OpenMontageInc/OpenMontage.git`, then fol
 
 ### Remotion
 Link: https://github.com/remotion-dev/remotion
-Stars: ★ 82k
+Stars: ★ 82.2k
 What it does: Make videos programmatically with React components.
 Use it when: You know React and want data-driven or templated videos rendered in code or CI. Companies above 3 people need a paid licence.
 Works with: Node, React; agent skills at `remotion-dev/skills`
@@ -68,7 +68,7 @@ Install: `brew install --cask obs`
 
 ### anime.js
 Link: https://github.com/juliangarnier/anime
-Stars: ★ 76.6k
+Stars: ★ 76.7k
 What it does: Lightweight JavaScript animation engine.
 Use it when: You need motion graphics inside an HTML or web composition (HyperFrames supports it).
 Works with: Browser, Node
@@ -76,7 +76,7 @@ Install: `npm install animejs`
 
 ### FFmpeg
 Link: https://github.com/FFmpeg/FFmpeg
-Stars: ★ 70.9k
+Stars: ★ 71k
 What it does: The encoder, decoder and filter engine underneath almost every tool here.
 Use it when: Your agent needs to cut, convert, resize, subtitle or stitch video from the command line.
 Works with: Every OS
@@ -84,7 +84,7 @@ Install: `brew install ffmpeg`
 
 ### LosslessCut
 Link: https://github.com/mifi/lossless-cut
-Stars: ★ 47.7k
+Stars: ★ 47.8k
 What it does: Trims and splits video without re-encoding, so it is instant and keeps full quality.
 Use it when: You need to cut a long recording into clips quickly.
 Works with: macOS, Windows, Linux
@@ -92,7 +92,7 @@ Install: `brew install --cask losslesscut`
 
 ### Pixelle-Video
 Link: https://github.com/ATH-MaaS/Pixelle-Video
-Stars: ★ 31.1k
+Stars: ★ 31.2k
 What it does: Fully automated short-video engine with AI-generated visuals.
 Use it when: You want topic-to-video like MoneyPrinterTurbo but with generated images and clips instead of stock footage.
 Works with: Python, FFmpeg, ComfyUI
@@ -100,7 +100,7 @@ Install: `git clone https://github.com/ATH-MaaS/Pixelle-Video.git`, then `uv run
 
 ### Cap
 Link: https://github.com/CapSoftware/Cap
-Stars: ★ 27.2k
+Stars: ★ 27.3k
 What it does: Open-source alternative to Loom: record your screen, edit locally, then share a link with comments, transcripts and AI titles, summaries and chapters. Keep recordings local, use your own S3 bucket or self-host the whole platform; the hosted Cap Cloud has paid plans. AGPL-3.0.
 Use it when: You record a demo, a bug repro or a walkthrough of what your agent built and want a shareable link.
 Works with: macOS, Windows; self-host with Docker Compose
@@ -108,7 +108,7 @@ Install: Download from [cap.so/download](https://cap.so/download) or [releases](
 
 ### Brag
 Link: https://github.com/latent-spaces/brag
-Stars: ★ 25k
+Stars: ★ 25.1k
 What it does: Agent skill that turns the project you just built into a 20-second launch video with music, motion and share copy, built on HyperFrames. A paid site, letsbrag.app, runs it for you from a link. MIT.
 Use it when: You shipped something and want a launch video without opening an editor.
 Works with: Claude Code, Codex, Cursor, Copilot, Gemini CLI, OpenCode
@@ -116,7 +116,7 @@ Install: `/plugin marketplace add latent-spaces/brag` then `/plugin install brag
 
 ### OpenMotion
 Link: https://github.com/nexu-io/openmotion
-Stars: ★ 21.2k
+Stars: ★ 21.4k
 What it does: Agentic video studio from the OpenDesign team: give it a reference video or link and your agent rebuilds the shots in HTML with your brand, then you edit timing and render MP4. The default setup uses their hosted MCP; self-hosting is documented.
 Use it when: You want a promo or social video remade in your own style without a video editor.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more); Needs: your own image, video, music and voice API keys
@@ -124,7 +124,7 @@ Install: `npx skills add nexu-io/openmotion --skill openmotion`
 
 ### Stickman Video Director
 Link: https://github.com/kaomei/stickman-video-director
-Stars: ★ 15.1k
+Stars: ★ 15.4k
 What it does: Agent skill that turns a script into an animated stickman video in 20+ styles for YouTube, Shorts or TikTok: it writes the storyboard, then either renders locally with code (no video-model credits) or writes prompts for a video model. MIT.
 Use it when: You make explainer or story videos and want your agent to direct and render them.
 Works with: Any agent with skills support that can run commands
