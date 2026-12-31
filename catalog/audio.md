@@ -4,7 +4,7 @@ Local speech, voice and music: engines that run audio models, and the best free 
 
 ### Voicebox
 Link: https://github.com/jamiepine/voicebox
-Stars: ★ 64.1k
+Stars: ★ 64.2k
 What it does: Open-source AI voice studio: clone, dictate and create voiceovers locally.
 Use it when: You want a desktop app for voiceovers. Clone only voices you have consent for.
 Works with: macOS, Windows
@@ -20,7 +20,7 @@ Install: `brew install whisper-cpp`, then `whisper-cli -m ggml-small.bin -f audi
 
 ### OpenWhispr
 Link: https://github.com/OpenWhispr/openwhispr
-Stars: ★ 14.4k
+Stars: ★ 14.5k
 What it does: Hotkey voice dictation: speak and the text appears at your cursor, transcribed on your machine with Whisper or Parakeet, or by a cloud model with your own key. Also meeting transcription, notes and an MCP server. On-device use is free with no account; MIT.
 Use it when: You want to talk your prompts into a coding agent instead of typing them.
 Works with: Any app with a text field; macOS, Windows, Linux
@@ -28,7 +28,7 @@ Install: `brew install --cask openwhispr` or download from [releases](https://gi
 
 ### ACE Music V1 Flash
 Link: https://github.com/ACE-Music/ACE-Music-V1-Flash
-Stars: ★ 8.4k
+Stars: ★ 8.9k
 What it does: Local song generator from the ACE-Step team: give it a description and lyrics and it streams a full song with vocals; it can write the melody and chords as an editable score first. Runs down to an 8 GB laptop GPU and writes songs faster than they play. New project (December 2026). Code Apache-2.0; the weights use a community licence: free, commercial use included, until yearly revenue passes $500,000; any product built on it must show an "ACE Music" link to acemusic.ai; a service mainly for music generation needs a separate licence; outputs may not train other models.
 Use it when: You want songs or background music made on your own machine, for a game, video or app.
 Works with: macOS (Apple silicon), Windows, Linux; NVIDIA, AMD, Apple silicon, Vulkan or CPU
@@ -36,7 +36,7 @@ Install: Desktop app from its [releases](https://github.com/ACE-Music/ACE-Music-
 
 ### earshot
 Link: https://github.com/Leonxlnx/earshot
-Stars: ★ 8.2k
+Stars: ★ 8.3k
 What it does: Sound effects for coding agents: the agent asks in words and earshot renders a new take from 922 designs, most rebuilt in code from public-domain recordings. It can also listen to a sound file and describe it. Runs on your CPU and downloads nothing to make a sound; MCP server, Claude Code plugin and agent skills. MIT; everything it renders is yours to use, commercial too.
 Use it when: Your agent builds an app, game or video and needs UI sounds, foley or ambience without a stock-audio licence.
 Works with: Any MCP client or agent with skills support (Claude Code, Codex, Cursor and more); Needs: Python
@@ -60,7 +60,7 @@ Install: `brew tap 0xShug0/audio-cpp`, `brew trust 0xShug0/audio-cpp`, then `bre
 
 ### Mimvox
 Link: https://github.com/tarpetos/mimvox
-Stars: ★ 2.8k
+Stars: ★ 2.9k
 What it does: Desktop app that clones your own voice locally, then speaks any text in 60+ languages and dubs videos into another language in your voice. No account, no telemetry, offline after setup. New project (November 2026), early version; PolyForm Noncommercial code and CC BY-NC voice models, so personal non-commercial use only.
 Use it when: You want text-to-speech or dubbing in your own voice without uploading recordings. Clone only voices you have consent for.
 Works with: Windows, Linux, macOS (Apple Silicon); NVIDIA GPU with 8 GB+ recommended
