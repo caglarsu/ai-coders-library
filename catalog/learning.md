@@ -2,7 +2,7 @@
 
 ### LLMs from Scratch
 Link: https://github.com/rasbt/LLMs-from-scratch
-Stars: ★ 110.8k
+Stars: ★ 110.9k
 What it does: Builds a ChatGPT-like model in PyTorch, step by step.
 Use it when: You want to understand how LLMs work.
 Works with: Python, PyTorch
@@ -26,7 +26,7 @@ Start: aiengineeringfromscratch.com, or `npx skills add rohitg00/ai-engineering-
 
 ### AI Agents for Beginners
 Link: https://github.com/microsoft/ai-agents-for-beginners
-Stars: ★ 84.5k
+Stars: ★ 84.6k
 What it does: Microsoft's 18-lesson course on building AI agents.
 Use it when: You are new to building agents.
 Works with: Python
@@ -58,7 +58,7 @@ Start: Read on GitHub
 
 ### Claude Code Best Practice
 Link: https://github.com/shanraisshan/claude-code-best-practice
-Stars: ★ 77.3k
+Stars: ★ 77.5k
 What it does: Practices for moving from vibe coding to agentic engineering with Claude Code.
 Use it when: You use Claude Code daily and want better habits.
 Works with: Claude Code

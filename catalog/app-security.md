@@ -4,7 +4,7 @@ Run the AI pentesters (PentAGI, HexStrike AI, Strix, ARTEX, Claude BugHunter) an
 
 ### Security Audit Skill
 Link: https://github.com/cloudflare/security-audit-skill
-Stars: ★ 91.5k
+Stars: ★ 91.6k
 What it does: Cloudflare's skill for multi-phase security audits with independently verified, machine-readable findings.
 Use it when: You want your agent to audit your own code with fewer false positives.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more)
@@ -12,7 +12,7 @@ Install: `npx skills add https://github.com/cloudflare/security-audit-skill`
 
 ### Strix
 Link: https://github.com/usestrix/strix
-Stars: ★ 83.6k
+Stars: ★ 83.7k
 What it does: AI agents that pentest your app, confirm findings with proof-of-concepts and suggest fixes.
 Use it when: You want an AI pentest of your own app before release.
 Works with: Local code or URL; Docker
@@ -20,7 +20,7 @@ Install: `curl -sSL https://strix.ai/install | bash`, then `strix --target ./app
 
 ### ARTEX
 Link: https://github.com/BaaRai/ARTEX
-Stars: ★ 60.5k
+Stars: ★ 61.4k
 What it does: Self-hosted, model-agnostic autonomous pentesting system with evidence-backed findings. AGPL.
 Use it when: You want an autonomous pentest of your own systems with proof for every finding.
 Works with: Docker; any model provider
@@ -28,7 +28,7 @@ Install: `git clone https://github.com/BaaRai/ARTEX.git` then `docker compose up
 
 ### Shannon
 Link: https://github.com/KeygraphHQ/shannon
-Stars: ★ 55.8k
+Stars: ★ 56.2k
 What it does: Autonomous AI pentester for web apps and APIs: reads your source, finds attack paths and runs real exploits to prove each finding. AGPL; Keygraph sells paid tiers.
 Use it when: You want proof-backed findings on an app you own before it ships.
 Works with: Anthropic, OpenAI, Bedrock and other providers; Docker, Node 22+
@@ -52,7 +52,7 @@ Install: `/plugin marketplace add elementalsouls/Claude-BugHunter` then `/plugin
 
 ### PentAGI
 Link: https://github.com/vxcontrol/pentagi
-Stars: ★ 37.3k
+Stars: ★ 37.4k
 What it does: Fully autonomous multi-agent penetration testing system with its own web UI and toolset.
 Use it when: You run security assessments and want an autonomous agent team doing the legwork.
 Works with: Docker; OpenAI, Anthropic, Ollama, Bedrock and others
@@ -68,7 +68,7 @@ Install: `brew install nuclei`
 
 ### SkillSpector
 Link: https://github.com/NVIDIA/SkillSpector
-Stars: ★ 31.3k
+Stars: ★ 31.4k
 What it does: NVIDIA's security scanner for agent skills and MCP servers: 71 patterns for prompt injection, data exfiltration, privilege escalation, tool poisoning and supply-chain risks, as fast static checks plus an optional LLM review. Apache-2.0; part of NVIDIA's Verified Skills pipeline. Static mode needs no model but still sends dependency names and versions to OSV.dev; the LLM review sends skill files to the provider you pick (Ollama keeps them local).
 Use it when: You want to check a skill, plugin or MCP server before you install it.
 Works with: Skills for Claude Code, Codex, Gemini CLI and other agents, and MCP servers; its own MCP server works in any MCP client; Needs: Python 3.13, or Docker
@@ -92,7 +92,7 @@ Install: `brew install semgrep` or `pip install semgrep`
 
 ### HexStrike AI
 Link: https://github.com/0x4m4/hexstrike-ai
-Stars: ★ 17.5k
+Stars: ★ 17.6k
 What it does: MCP server that lets your AI agent run 150+ security tools for pentesting and bug bounty work.
 Use it when: You want Claude or another MCP client to drive nmap, sqlmap and similar tools for you.
 Works with: Any MCP client
